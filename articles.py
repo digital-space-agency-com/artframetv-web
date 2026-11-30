@@ -14,7 +14,7 @@ ARTICLES = [
   slug="google-tv-screensaver",
   kw="android tv screensaver", vol=390, kd=2,
   updated="2026-11-30",
-  title="Change the screensaver on Google TV (2026)",
+  title="How to change the screensaver on Google TV",
   desc="Three ways to change the screensaver on Google TV or Android TV, including how to use a third-party screensaver that Ambient Mode normally blocks.",
   intro="""Google TV and Android TV handle screensavers differently, and the setting most
 people look for — pick any installed app as the screensaver — is hidden on Google TV. Here is
@@ -553,8 +553,8 @@ already own. Here is an honest split.""",
  dict(
   slug="samsung-frame-tv-alternative",
   kw="samsung frame tv alternative", vol=170, kd=4,
-  updated="2026-11-13",
-  title="Samsung Frame TV alternative: 3 cheaper ways",
+  updated="2026-11-30",
+  title="Samsung Frame TV alternatives, one of them free",
   desc="Three ways to get a Frame-style art display without buying The Frame: a clip-on bezel, an art-mode app on Google TV, or both. What each costs and what you give up.",
   intro="""The Frame is a good product with a price to match. If what you want is a television that
 looks like a framed print when it is idle, you have three realistic alternatives, and one of them
@@ -596,8 +596,8 @@ costs nothing. Here is how they compare, including the one thing none of them ca
   slug="google-tv-ambient-mode",
   kw="google tv ambient mode", vol=140, kd=6,
   updated="2026-11-30",
-  title="Change the ambient screensaver on Google TV",
-  desc="Where Ambient Mode lives on Google TV, what the three sources do, how to change the timer, and why third-party screensaver apps don't appear in the list.",
+  title="Google TV Ambient Mode settings: change or turn off",
+  desc="Find Ambient Mode settings on Google TV, change the screensaver source and timer or turn it off, and see why third-party screensaver apps are missing.",
   intro="""Ambient Mode is what Google TV shows when you stop using it. It is easy to find once you
 know where to look, and easy to get stuck on the wrong source. Here is how it works and how to change
 what it shows.""",
@@ -943,13 +943,19 @@ Here is what is safe, what is reversible, and what to leave alone.""",
  dict(
   slug="christmas-art-for-tv",
   kw="christmas tv art", vol=90, kd=0,
-  published="2026-11-22", updated="2026-11-22",
-  title="Christmas art for your TV: free paintings to show",
-  desc="Free Christmas and winter paintings in the public domain to display on your Google TV or Android TV, and how to frame them so the TV looks like a print.",
+  published="2026-11-22", updated="2026-11-30",
+  title="Free Christmas art for your TV (2026)",
+  desc="Free Christmas and winter art for Google TV and Android TV: a 20-image Christmas gallery in a free app, plus public-domain paintings to download.",
   intro="""From late November, searches for Christmas art for the TV jump several-fold. You do not need a
 subscription for it: many classic Nativity and winter paintings are in the public domain. Here is where to
 find them and how to show them well.""",
   sections=[
+   ("The quickest way: a free Christmas gallery", """<p><a href="/">Art Frame TV</a> is free on Google TV and Android TV and
+   includes a Christmas Gallery of 20 winter paintings, snowy landscapes and bauble photographs. Install it, open the
+   settings with your remote and choose <strong>Christmas Gallery</strong>. From 1 December to 5 January the app also
+   offers to switch for you. No account or subscription is needed.</p>
+   <p>Studio Unlock, a one-time purchase, adds festive frames (holly, cranberry, frosted silver and a green garland),
+   falling snow and fairy lights.</p>"""),
    ("Classic Christmas and winter paintings", """<p>These works are old enough to be in the public domain, and high-resolution
    scans are published by museums and on Wikimedia Commons:</p>
    <ul>
@@ -1062,7 +1068,7 @@ to show. Work through them in this order.""",
   slug="which-tvs-have-art-mode",
   kw="what tvs have art mode", vol=200, kd=10,
   published="2026-11-22", updated="2026-11-30",
-  title="Which TVs have an art mode, and is the art free?",
+  title="Which TVs have art mode, and which have free art?",
   desc="Which TVs ship with an art mode, what the art costs, and how to get a similar framed-art look on any Google TV or Android TV for free.",
   intro="""Art mode means the TV shows artwork when idle, ideally with a matte screen and a frame. Only a few TV lines
 are built around it, and the art supply is not always free. Here is the short version and an alternative for

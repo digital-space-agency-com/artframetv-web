@@ -1,0 +1,37 @@
+# Art Frame TV
+
+> Free art screensaver and digital photo frame app for Google TV and Android TV (Android 8.0 or newer). Shows 30 bundled public-domain artworks and a 20-image Christmas Gallery inside bevelled passe-partout mats and frames. No account, no ads, no subscription. Studio Unlock is a one-time purchase that adds your own Google Photos, all mats and mouldings, festive frames, snowfall and fairy lights.
+
+Anonymous usage statistics and crash reports can be switched off in the app.
+
+- [Website](https://getframetv.com/)
+- [Google Play](https://play.google.com/store/apps/details?id=team.dsa.artframetv)
+- [Privacy policy](https://getframetv.com/privacy.html)
+
+## Guides
+
+- [Art mode apps for Google TV and Android TV (2026)](https://getframetv.com/articles/art-mode-apps-for-google-tv): Apps that put art on a Google TV or Android TV, what each one is for, and which have in-app purchases. Includes Art Frame TV, which we make.
+- [Art mode without a Frame TV: how to get it](https://getframetv.com/articles/art-mode-without-a-frame-tv): What Samsung's The Frame actually gives you, which parts are hardware and which are software, and how close an ordinary Google TV can get.
+- [Art screensaver for TV: free ways to get one](https://getframetv.com/articles/art-screensaver-for-tv): How to put famous paintings on your TV as a screensaver: Google's Art gallery source, public-domain art, and an app that frames each painting like a print.
+- [Choosing an art screensaver for Android TV: what to look for](https://getframetv.com/articles/best-android-tv-screensaver-art): A practical checklist for choosing an art screensaver on Android TV or Google TV: where the art comes from, how it is framed, price model, privacy and whether it works as a real screensaver.
+- [Free Christmas art for your TV (2026)](https://getframetv.com/articles/christmas-art-for-tv): Free Christmas and winter art for Google TV and Android TV: a 20-image Christmas gallery in a free app, plus public-domain paintings to download.
+- [Use Claude to set your Google TV screensaver with ADB](https://getframetv.com/articles/claude-google-tv-screensaver): Have Claude Code run the ADB commands that make Art Frame TV your Google TV screensaver: what you need, a prompt to copy, the exact commands and how to undo.
+- [Debloat Google TV: remove ads and bloatware](https://getframetv.com/articles/debloat-google-tv): How to debloat a Google TV: turn off ad personalisation, disable preinstalled apps, and remove stubborn ones with ADB, plus how to undo it and what never to remove.
+- [Digital photo frame gift: use the TV they own](https://getframetv.com/articles/digital-photo-frame-gift-google-tv): A digital photo frame for grandparents or parents at Christmas, without buying hardware: set up a shared Google Photos album that shows on their Google TV or Android TV.
+- [Free Frame TV art: where to download it](https://getframetv.com/articles/free-art-for-frame-tv): Public-domain sources for free, high-resolution art you can display on a Samsung Frame TV, a Hisense Canvas, or any Google TV, without an Art Store subscription.
+- [Free art screensaver for Android TV and Google TV](https://getframetv.com/articles/free-art-screensaver-android-tv): How to get a free art screensaver on Android TV or Google TV: what free actually includes, what is a paid extra, and how to switch it on.
+- [Google Photos as a Google TV screensaver](https://getframetv.com/articles/google-photos-on-tv): Set Google Photos as your Google TV or Android TV screensaver, choose a specific album, and fix the common problem of photos not showing.
+- [Google TV Ambient Mode settings: change or turn off](https://getframetv.com/articles/google-tv-ambient-mode): Find Ambient Mode settings on Google TV, change the screensaver source and timer or turn it off, and see why third-party screensaver apps are missing.
+- [Google TV screensaver not working: fixes (2026)](https://getframetv.com/articles/google-tv-screensaver-not-working): Fix a Google TV or Android TV screensaver that will not start, ignores Google Photos, or reverts to the default. Where the setting lives and what usually breaks it.
+- [Google TV screensaver pictures: source and how to change](https://getframetv.com/articles/google-tv-screensaver-pictures): Where the Google TV screensaver images come from, who takes them, how to see photo details, and how to swap them for your own photos or framed art.
+- [How to change the screensaver on Google TV](https://getframetv.com/articles/google-tv-screensaver): Three ways to change the screensaver on Google TV or Android TV, including how to use a third-party screensaver that Ambient Mode normally blocks.
+- [Install Art Frame TV on your Google TV from your phone](https://getframetv.com/articles/install-app-on-google-tv-from-phone): Three ways to install Art Frame TV on a Google TV or Android TV: send it from your phone, search the TV's Google Play Store, or scan a QR code. Fixes for when your TV is missing from the list.
+- [Does LG TV have an art mode? (2026)](https://getframetv.com/articles/lg-tv-art-mode): LG Gallery+ is LG's art service. Which LG TVs support it, what is free, what the subscription costs, and what to do if your LG TV is older.
+- [Nvidia Shield screensaver: change it to art](https://getframetv.com/articles/nvidia-shield-screensaver): How to change the screensaver on an Nvidia Shield TV, set the start time, and use a third-party art screensaver instead of the default.
+- [Samsung Frame TV alternatives, one of them free](https://getframetv.com/articles/samsung-frame-tv-alternative): Three ways to get a Frame-style art display without buying The Frame: a clip-on bezel, an art-mode app on Google TV, or both. What each costs and what you give up.
+- [How to set up Art Frame TV as your screensaver](https://getframetv.com/articles/set-up-art-frame-tv): Step-by-step setup for Art Frame TV on Google TV and Android TV: the no-computer launcher route, the ADB route with pairing, and fixes for the errors people actually hit.
+- [How to turn your Android TV into art](https://getframetv.com/articles/turn-android-tv-into-art): Turn an Android TV or Google TV into framed wall art in four steps: dim the panel, pick public-domain art, add a real mat and frame, and let it run as the screensaver.
+- [Use your TV as a digital picture frame](https://getframetv.com/articles/tv-as-digital-photo-frame): Four ways to use a smart TV as a digital picture frame, what each one costs you in picture quality, and the TV settings that make a screen look like a print.
+- [TV photo frame app: show photos on your TV](https://getframetv.com/articles/tv-photo-frame-app): How to turn a Google TV or Android TV into a photo frame with an app: what to look for, how to show your own photos, and how to make them look like prints.
+- [What is a passe-partout? Mat board, bevels and the 18% rule](https://getframetv.com/articles/what-is-a-passe-partout): What a passe-partout is, why the bevel is cut at 45 degrees, and why framers make the bottom border wider than the top.
+- [Which TVs have art mode, and which have free art?](https://getframetv.com/articles/which-tvs-have-art-mode): Which TVs ship with an art mode, what the art costs, and how to get a similar framed-art look on any Google TV or Android TV for free.
