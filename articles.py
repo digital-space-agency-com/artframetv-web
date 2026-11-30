@@ -1053,7 +1053,7 @@ to show. Work through them in this order.""",
  dict(
   slug="which-tvs-have-art-mode",
   kw="what tvs have art mode", vol=200, kd=10,
-  published="2026-11-22", updated="2026-11-22",
+  published="2026-11-22", updated="2026-11-30",
   title="Which TVs have an art mode, and is the art free?",
   desc="Which TVs ship with an art mode, what the art costs, and how to get a similar framed-art look on any Google TV or Android TV for free.",
   intro="""Art mode means the TV shows artwork when idle, ideally with a matte screen and a frame. Only a few TV lines
@@ -1069,7 +1069,8 @@ everyone else.""",
    ("Get the look on any Google TV", """<p>Most Google TV and Android TV sets have no art mode, but you can get close:
    <a href="/">Art Frame TV</a> shows public-domain masterworks and your own photos in a bevelled mat and frame, with 30
    artworks free. See <a href="/articles/art-mode-without-a-frame-tv">art mode without a Frame TV</a> and
-   <a href="/articles/free-art-for-frame-tv">free art for your TV</a>.</p>"""),
+   <a href="/articles/free-art-for-frame-tv">free art for your TV</a>, or compare
+   <a href="/articles/art-mode-apps-for-google-tv">art mode apps for Google TV</a>.</p>"""),
    ("Make any TV look less like a TV", """<p>Lower the brightness, turn off motion smoothing, use a warm colour temperature and
    keep a dark border around the artwork. The <a href="/articles/tv-as-digital-photo-frame">digital picture frame guide</a>
    lists the settings.</p>"""),
@@ -1081,6 +1082,10 @@ everyone else.""",
     "Some art is included and a larger catalogue is a paid subscription on Samsung. Public-domain art is free from other sources."),
    ("Can I get art mode on a regular Google TV?",
     "Not as a built-in feature, but an app such as Art Frame TV shows framed artwork and works as a screensaver."),
+   ("Does LG TV have an art mode?",
+    "Some LG models include gallery-style features, so check your model. Android apps do not run on LG's own system, but a plugged-in Google TV streaming device can run them."),
+   ("Can I use art mode on a Samsung TV that is not a Frame?",
+    "Samsung's Art Mode is built for its art-style TVs. Android apps do not run on Samsung's system, but a plugged-in Google TV streaming device lets you show framed art on it."),
   ]),
  dict(
   slug="install-app-on-google-tv-from-phone",
@@ -1132,6 +1137,52 @@ you can search for it there instead. Both take about a minute.""",
     "The TV is usually signed in to a different Google account, is offline, or is not a Google TV or Android TV device."),
    ("Is Art Frame TV free?",
     "Yes. It is free to try with 30 artworks included, with no account, ads or trackers. A one-time payment unlocks the rest, with no subscription."),
+  ]),
+ dict(
+  slug="art-mode-apps-for-google-tv",
+  kw="art mode tv app", vol=0, kd=0,
+  published="2026-11-30", updated="2026-11-30",
+  title="Art mode apps for Google TV and Android TV (2026)",
+  desc="Apps that put art on a Google TV or Android TV, what each one is for, and which have in-app purchases. Includes Art Frame TV, which we make.",
+  intro="""Yes, there are apps that give an ordinary TV an art mode. On Google TV and Android TV the choice depends on what
+you want on the wall: framed classics and your own photos, a large catalogue from living artists, or Google's built-in
+slideshow. We make Art Frame TV, one of the apps below, so read this as the maker's guide rather than an independent review.""",
+  sections=[
+   ("The short answer", """<ul>
+     <li><strong>For art and photos that look framed:</strong> Art Frame TV, with bevelled mats and frames, and 30 artworks free.</li>
+     <li><strong>For photo collages, clocks and local or USB files:</strong> Gallery Mode.</li>
+     <li><strong>For a large catalogue of contemporary work:</strong> ARTSTREAM or Artcast.</li>
+     <li><strong>For nothing to install:</strong> the Art gallery source in Google TV's Ambient Mode.</li>
+   </ul>"""),
+   ("Art Frame TV", """<p><a href="/">Art Frame TV</a> mounts public-domain masterworks and your own photos in a
+   passe-partout mat and frame. Free with 30 artworks and a screensaver, no account and no ads. Studio Unlock is a one-time
+   $4.99 purchase that adds Google Photos and more mats and frames. It has no subscription. Its catalogue is much smaller
+   than the streaming services below.</p>"""),
+   ("Gallery Mode", """<p>Gallery Mode: Turn TV Into Art describes itself as an art gallery and photo frame for Android TV,
+   with 4K artwork, Google Photos albums, collage and clock layouts, background music, and local and USB files. Google Play
+   lists in-app purchases.</p>"""),
+   ("ARTSTREAM", """<p>ARTSTREAM offers more than 4,000 artworks from over 450 artists, including paintings, photography,
+   illustration and digital art, and streams with Chromecast and AirPlay. Google Play lists in-app purchases.</p>"""),
+   ("Artcast", """<p>Artcast combines a Smart TV app with a companion phone app, with classical and emerging artists and
+   playlists you curate. Google Play lists in-app purchases.</p>"""),
+   ("Google TV Ambient Mode", """<p>Already on your TV. Under <strong>Settings → System → Ambient mode</strong> you can choose
+   Google's art gallery or your Google Photos. There are no mats or frames to choose. See
+   <a href="/articles/google-tv-ambient-mode">how to change the ambient screensaver</a>.</p>"""),
+   ("How to choose", """<p>Check four things before paying: whether it runs on your TV itself or only casts from a phone,
+   whether it is a one-time purchase or a subscription, whether it can start as the screensaver, and whether it shows your own
+   photos. Details here were taken from each app's US Google Play listing on 30 November 2026 and can change.</p>"""),
+  ],
+  faq=[
+   ("Is there an app to display art on a TV?",
+    "Yes. On Google TV and Android TV, options include Art Frame TV, Gallery Mode, ARTSTREAM and Artcast, plus the built-in art gallery in Ambient Mode."),
+   ("What is the best app for displaying art on my TV?",
+    "It depends on what you want. We make Art Frame TV, which suits framed classics and your own photos with no subscription. For a large contemporary catalogue, look at ARTSTREAM or Artcast."),
+   ("Is there a free art mode app?",
+    "Art Frame TV is free with 30 artworks and a screensaver. Google TV's built-in Ambient Mode art gallery is also free."),
+   ("How do I get art mode on my TV?",
+    "On a Google TV or Android TV, install an art app from the TV's Google Play Store, open it and choose your artwork. To have it start when the TV is idle, set it as the screensaver."),
+   ("Can I turn my TV into an art TV?",
+    "Yes, for the software side: art, mats and frames. An app cannot add the matte anti-glare panel of a lifestyle TV such as Samsung The Frame."),
   ]),
 ]
 

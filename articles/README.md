@@ -25,6 +25,7 @@ Volumes are in `articles.py` next to each entry so the choices stay auditable.
 | `turn-android-tv-into-art` | turn android tv into art | n/a | n/a | Added 16 Nov 2026 for the launch. Volume not yet measured; written to the intent in the title. |
 | `free-art-screensaver-android-tv` | free art screensaver android tv | n/a | n/a | Added 16 Nov 2026. States plainly what is free and what is a one-time purchase. |
 | `best-android-tv-screensaver-art` | best android tv screensaver art | n/a | n/a | Added 16 Nov 2026. A buyer's checklist, not a ranking of other apps. |
+| `art-mode-apps-for-google-tv` | art mode tv app | n/a | n/a | Added 30 Nov 2026 because AI Overview and People-also-ask answer this with app lists. Maker's guide; competitor facts from US Google Play listings, so recheck periodically. |
 
 ## Three findings that shaped this
 
