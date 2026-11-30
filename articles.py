@@ -1083,7 +1083,7 @@ everyone else.""",
    ("Can I get art mode on a regular Google TV?",
     "Not as a built-in feature, but an app such as Art Frame TV shows framed artwork and works as a screensaver."),
    ("Does LG TV have an art mode?",
-    "Some LG models include gallery-style features, so check your model. Android apps do not run on LG's own system, but a plugged-in Google TV streaming device can run them."),
+    "Newer LG TVs have LG Gallery+, with some art free and a larger library by subscription. Android apps do not run on LG's own system, but a plugged-in Google TV streaming device can run them."),
    ("Can I use art mode on a Samsung TV that is not a Frame?",
     "Samsung's Art Mode is built for its art-style TVs. Android apps do not run on Samsung's system, but a plugged-in Google TV streaming device lets you show framed art on it."),
   ]),
@@ -1184,6 +1184,71 @@ slideshow. We make Art Frame TV, one of the apps below, so read this as the make
    ("Can I turn my TV into an art TV?",
     "Yes, for the software side: art, mats and frames. An app cannot add the matte anti-glare panel of a lifestyle TV such as Samsung The Frame."),
   ]),
+    dict(slug="google-tv-screensaver-pictures", kw="google tv screensaver images", vol=210, kd=11,
+         published="2026-11-30", updated="2026-11-30",
+         title="Google TV screensaver pictures: source and how to change",
+         desc="Where the Google TV screensaver images come from, who takes them, how to see photo details, and how to swap them for your own photos or framed art.",
+         intro="""The default Google TV screensaver pictures are Google's own rotating set, and you can
+swap them for your Google Photos, an art gallery or AI art. Here is where they come from and how to change them.""",
+         sections=[
+          ("Where the pictures come from", """<p>Many of them are not by professional photographers. Google says most are
+   snapshots by its own employees. Once a year, staff submit their best shots, a panel of volunteers picks the winners,
+   and the new photos join the rotation in January. Google explains this in its
+   <a href="https://blog.google/products-and-platforms/platforms/google-tv/google-devices-screensavers-photography/">article about the screensaver photographers</a>.</p>"""),
+          ("How to change the pictures", """<p>Go to <strong>Settings → System → Ambient mode</strong> and open
+   <strong>Source</strong>. Google lists these choices:</p>
+   <ul>
+     <li><strong>Google Photos</strong>: photos or albums from your account.</li>
+     <li><strong>Art gallery</strong>: featured photos, fine art and more.</li>
+     <li><strong>Custom AI Art</strong>: images you generate. It may not appear on every device.</li>
+   </ul>
+   <p>Names and options vary by device and software version. See
+   <a href="/articles/google-tv-ambient-mode">changing the ambient screensaver</a> for the details.</p>"""),
+          ("Showing details on screen", """<p>With Google Photos as the source, the settings include on-screen
+   information such as time, weather and <strong>Attribution</strong>, which shows or hides the owner's name and album
+   name. Google's help page does not describe a location caption for each photo.</p>"""),
+          ("Use your own photos", """<p>Choose Google Photos, confirm it is you, and select your albums. If they do
+   not show up, try <a href="/articles/google-photos-on-tv">Google Photos on Google TV</a>.</p>"""),
+          ("Prefer framed paintings?", """<p><a href="/">Art Frame TV</a>, our app, shows public-domain paintings and
+   your own photos inside a mat and frame, with 30 artworks free. Because Google TV does not list third-party apps as
+   an Ambient mode source, setting it as the screensaver takes one extra step, covered in the
+   <a href="/articles/set-up-art-frame-tv">setup guide</a>.</p>"""),
+         ],
+         faq=[
+          ("Where do Google TV screensaver pictures come from?", "Google says most are snapshots taken by its own employees, chosen once a year by a panel of volunteers."),
+          ("How do I change the screensaver pictures on Google TV?", "Open Settings, then System, then Ambient mode, then Source, and pick Google Photos, Art gallery or Custom AI Art if your device offers it."),
+          ("Can I use my own pictures as the Google TV screensaver?", "Yes. Choose Google Photos as the source and select the albums you want."),
+          ("Can I see who took the photo?", "With Google Photos as the source, the Attribution setting shows or hides the owner's name and album name."),
+         ]),
+    dict(slug="lg-tv-art-mode", kw="lg tv art mode", vol=70, kd=0,
+         published="2026-11-30", updated="2026-11-30",
+         title="Does LG TV have an art mode? (2026)",
+         desc="LG Gallery+ is LG's art service. Which LG TVs support it, what is free, what the subscription costs, and what to do if your LG TV is older.",
+         intro="""Yes, on newer models. LG's art service is called LG Gallery+. It has a small free selection and a
+paid subscription for the full library. Details below are from LG's own pages, checked in November 2026.""",
+         sections=[
+          ("Which LG TVs support Gallery+", """<p>LG says Gallery+ is supported on TVs released in 2025 or later running
+   webOS 25 or newer, and that some models may get it through a software update. Availability varies by model and
+   region, so check <a href="https://www.lg.com/us/webos/gallery-plus">LG's Gallery+ page</a>.</p>"""),
+          ("Is LG art mode free?", """<p>Partly. LG lists 100+ free pieces, updated quarterly. The full library of
+   over 5,000 pieces needs a subscription, listed at $5 a month on LG's US page. LG advertises a one-month free trial
+   that needs a payment method and converts to paid unless cancelled. Prices and offers differ by country.</p>"""),
+          ("Showing your own photos", """<p>LG says Gallery+ can display personal photos from external devices, from
+   phones connected through LG ThinQ, or from Google Photos.</p>"""),
+          ("If your LG TV does not have it", """<p>LG TVs run webOS, so Android apps cannot be installed on them. You can
+   plug a Google TV streaming device into an HDMI port and run an Android TV art app on that, such as our app,
+   <a href="/">Art Frame TV</a> (30 artworks free, one-time upgrade). The TV must stay on that HDMI input, and LG's own
+   screen saver is separate. Compare <a href="/articles/art-mode-apps-for-google-tv">art mode apps for Google TV</a>.</p>"""),
+          ("Make it look more like a picture", """<p>Lower the brightness, use a warm picture mode and show art inside a
+   mat. If your TV is an OLED, read the
+   <a href="/articles/tv-as-digital-photo-frame">burn-in advice</a> before leaving still images on for long.</p>"""),
+         ],
+         faq=[
+          ("Does LG TV have an art mode?", "Newer LG TVs have LG Gallery+. LG lists support for 2025 and later models on webOS 25 or newer, with some others possibly gaining it by update."),
+          ("Is LG Gallery+ free?", "LG offers 100+ free pieces. The full library needs a subscription, listed at $5 a month in the US."),
+          ("Can I show my own photos on LG Gallery+?", "Yes. LG lists external devices, LG ThinQ and Google Photos as sources."),
+          ("Can I get art mode on an older LG TV?", "Plug in a Google TV streaming device and use an art app on it. Android apps do not run on webOS itself."),
+         ]),
 ]
 
 HEAD = """<!doctype html>
