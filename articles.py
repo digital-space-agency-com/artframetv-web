@@ -562,7 +562,7 @@ costs nothing. Here is how they compare, including the one thing none of them ca
    matters in a bright room.</p>"""),
    ("Option 1: an art-mode app on a Google TV or Android TV", """<p>The software side of art mode, which is
    most of what people notice, runs on any Google TV. An app such as
-   <a href="https://play.google.com/store/apps/details?id=team.dsa.artframetv">Art Frame TV</a> mounts
+   <a href="https://play.google.com/store/apps/details?id=team.dsa.artframetv&amp;referrer=utm_source%3Dgetframetv%26utm_medium%3Dwebsite%26utm_campaign%3Darticle">Art Frame TV</a> mounts
    your Google Photos or public-domain art inside a rendered frame and passe-partout mat and runs it as
    the screensaver. It is free, with no account and no ads.</p>
    <p><strong>What you give up:</strong> the brightness and motion sensor, and the matte panel.</p>"""),
@@ -1094,7 +1094,7 @@ you can search for it there instead. Both take about a minute.""",
   sections=[
    ("Send it from your phone", """<ol>
    <li>On your phone, open the Google Play listing for
-   <a href="https://play.google.com/store/apps/details?id=team.dsa.artframetv">Art Frame TV</a>.</li>
+   <a href="https://play.google.com/store/apps/details?id=team.dsa.artframetv&amp;referrer=utm_source%3Dgetframetv%26utm_medium%3Dwebsite%26utm_campaign%3Darticle">Art Frame TV</a>.</li>
    <li>Tap the arrow beside the Install button, or <strong>Install on more devices</strong>, and choose your TV from the list.</li>
    <li>Tap <strong>Install</strong>. The TV downloads the app in the background, even if it is on standby, and it appears on the
    TV's home screen or in Apps when it finishes.</li>
@@ -1187,7 +1187,7 @@ NAV = """<header class="nav" id="nav">
       <li><a href="/articles/">Guides</a></li>
       <li><a href="/privacy">Privacy</a></li>
     </ul>
-    <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=team.dsa.artframetv">Get it on Google Play</a>
+    <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=team.dsa.artframetv&amp;referrer=utm_source%3Dgetframetv%26utm_medium%3Dwebsite%26utm_campaign%3Darticle">Get it on Google Play</a>
   </div>
 </header>
 """
@@ -1342,7 +1342,7 @@ for a in ARTICLES:
         <div class="callout" style="margin-top:44px">
           <p><strong>Art Frame TV</strong> puts your photos and gallery classics inside
           photorealistic frames with real passe-partout matting, on Google TV and Android TV.
-          Free, no account, no ads. <a href="https://play.google.com/store/apps/details?id=team.dsa.artframetv">Get it on Google Play →</a> · <a href="/">See how it works</a></p>
+          Free, no account, no ads. <a href="https://play.google.com/store/apps/details?id=team.dsa.artframetv&amp;referrer=utm_source%3Dgetframetv%26utm_medium%3Dwebsite%26utm_campaign%3Darticle">Get it on Google Play →</a> · <a href="/">See how it works</a></p>
         </div>
 
         <h2 id="more">More guides</h2>
