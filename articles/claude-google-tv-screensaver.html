@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use Claude to set your Google TV screensaver with ADB — Art Frame TV</title>
+<meta name="description" content="Have Claude Code run the ADB commands that make Art Frame TV your Google TV screensaver: what you need, a prompt to copy, the exact commands and how to undo.">
+<meta name="theme-color" content="#121820">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://getframetv.com/articles/claude-google-tv-screensaver">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Art Frame TV">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Use Claude to set your Google TV screensaver with ADB">
+<meta property="og:description" content="Have Claude Code run the ADB commands that make Art Frame TV your Google TV screensaver: what you need, a prompt to copy, the exact commands and how to undo.">
+<meta property="og:url" content="https://getframetv.com/articles/claude-google-tv-screensaver">
+<meta property="og:image" content="https://getframetv.com/images/social-1200x630.png?v=2">
+<meta property="og:image:alt" content="A painting hung on a TV inside a walnut frame with a cream mat">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Use Claude to set your Google TV screensaver with ADB">
+<meta name="twitter:description" content="Have Claude Code run the ADB commands that make Art Frame TV your Google TV screensaver: what you need, a prompt to copy, the exact commands and how to undo.">
+<meta name="twitter:image" content="https://getframetv.com/images/social-1200x630.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/icon-16.png?v=3">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="48x48" href="/images/icon-48.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png?v=3">
+<link rel="apple-touch-icon" href="/images/icon-180.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"Use Claude to set your Google TV screensaver with ADB","description":"Have Claude Code run the ADB commands that make Art Frame TV your Google TV screensaver: what you need, a prompt to copy, the exact commands and how to undo.",
+ "mainEntityOfPage":"https://getframetv.com/articles/claude-google-tv-screensaver","image":"https://getframetv.com/images/social-1200x630.png",
+ "datePublished":"2026-11-30","dateModified":"2026-11-30",
+ "author":{"@type":"Organization","name":"Digital Space Agency UG","url":"https://getframetv.com/"},
+ "publisher":{"@type":"Organization","name":"Art Frame TV","url":"https://getframetv.com/",
+  "logo":{"@type":"ImageObject","url":"https://getframetv.com/images/icon-192.png"}}},
+{"@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"Home","item":"https://getframetv.com/"},
+ {"@type":"ListItem","position":2,"name":"Guides","item":"https://getframetv.com/articles/"},
+ {"@type":"ListItem","position":3,"name":"Use Claude to set your Google TV screensaver with ADB"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Can Claude set my Google TV screensaver?","acceptedAnswer":{"@type":"Answer","text":"Claude Code can run the ADB commands from your computer, with your approval. The ordinary Claude chat can only guide you."}},
+{"@type":"Question","name":"Does this need root?","acceptedAnswer":{"@type":"Answer","text":"No. It writes a normal secure setting over ADB."}},
+{"@type":"Question","name":"Can I make Art Frame TV the Google TV ambient screensaver?","acceptedAnswer":{"@type":"Answer","text":"Google TV's Ambient mode source list does not include other apps. Setting the screensaver component over ADB makes Art Frame TV the screensaver instead."}},
+{"@type":"Question","name":"How do I undo it?","acceptedAnswer":{"@type":"Answer","text":"Run adb shell settings delete secure screensaver_components, or restore the value you noted before the change."}}]}
+]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="Art Frame TV, home">
+      <img class="brand-mark" src="/images/icon-192.png?v=3" width="30" height="30" alt="" aria-hidden="true">
+      <span class="brand-name">Art Frame <b>TV</b></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#craft">The framing</a></li>
+      <li><a href="/#materials">Materials</a></li>
+      <li><a href="/#photos">Your photos</a></li>
+      <li><a href="/articles/">Guides</a></li>
+      <li><a href="/privacy">Privacy</a></li>
+    </ul>
+    <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=team.dsa.artframetv&amp;referrer=utm_source%3Dgetframetv%26utm_medium%3Dwebsite%26utm_campaign%3Darticle">Get it on Google Play</a>
+  </div>
+</header>
+
+
+<main id="main" class="doc">
+  <div class="wrap">
+    <div class="doc-head">
+      <p class="eyebrow"><a href="/articles/" style="color:inherit;text-decoration:none">Guides</a></p>
+      <h1>Use Claude to set your Google TV screensaver with ADB</h1>
+      <p class="lede">People are using Claude to customise their Google TVs over ADB. You can use it to make
+Art Frame TV (getframetv.com) your screensaver, even though Google TV's Ambient mode does not offer other apps.
+You approve each command, and one command undoes it.</p>
+      <div class="doc-meta">
+        <span><strong style="color:var(--muted)">Updated</strong> <time datetime="2026-11-30">30 November 2026</time></span>
+        <span><strong style="color:var(--muted)">For</strong> Google TV &amp; Android TV</span>
+      </div>
+    </div>
+
+    <div class="doc-body">
+      <aside class="toc" aria-label="On this page">
+        <h4>On this page</h4>
+        <ol>
+          <li><a href="#what-you-need">What you need</a></li>
+          <li><a href="#a-prompt-to-copy">A prompt to copy</a></li>
+          <li><a href="#the-commands-claude-should-run">The commands Claude should run</a></li>
+          <li><a href="#how-to-undo-it">How to undo it</a></li>
+          <li><a href="#what-others-are-doing-with-claude">What others are doing with Claude</a></li>
+          <li><a href="#faq">Common questions</a></li>
+        </ol>
+      </aside>
+
+      <article class="prose">
+        <section>
+        <h2 id="what-you-need">What you need</h2>
+        <ul>
+     <li>A Google TV or Android TV on the same Wi-Fi as your computer.</li>
+     <li><a href="https://play.google.com/store/apps/details?id=team.dsa.artframetv&amp;referrer=utm_source%3Dgetframetv%26utm_medium%3Dwebsite%26utm_campaign%3Dclaude">Art Frame TV</a> installed on the TV and opened once.</li>
+     <li><strong>Claude Code</strong> on the computer. It can run terminal commands with your permission. The ordinary
+     Claude chat cannot reach your TV, but it can talk you through the same steps.</li>
+     <li><strong>Wireless debugging</strong> on: <strong>Settings → System → About</strong>, click
+     <strong>Android TV OS build</strong> seven times, then open <strong>Developer options</strong>.</li>
+   </ul>
+        </section>
+        <section>
+        <h2 id="a-prompt-to-copy">A prompt to copy</h2>
+        <pre><code>Set Art Frame TV as the screensaver on my Google TV over ADB.
+Follow https://getframetv.com/articles/claude-google-tv-screensaver
+First show me the current screensaver setting so I can restore it.
+Explain each command before running it, and do not remove or disable any app.
+I will give you the pairing address and code from the TV.</code></pre>
+   <p>On the TV, open <strong>Wireless debugging → Pair device with pairing code</strong> and give Claude the address
+   and code when it asks.</p>
+        </section>
+        <section>
+        <h2 id="the-commands-claude-should-run">The commands Claude should run</h2>
+        <p>If <code>adb</code> is missing, Claude can help install Google's
+   platform-tools. Replace the example addresses with the ones on your TV; the pairing port and the connect port differ.</p>
+   <pre><code>adb pair 192.168.1.50:37215 123456
+adb connect 192.168.1.50:41234
+adb shell settings get secure screensaver_components
+adb shell settings put secure screensaver_components team.dsa.artframetv/.service.ArtFrameDreamService
+adb shell settings put secure screensaver_enabled 1
+adb shell settings get secure screensaver_components</code></pre>
+   <p>The last line should print <code>team.dsa.artframetv/.service.ArtFrameDreamService</code>. If the screensaver
+   still does not start, for example on some TCL TVs, see the
+   <a href="/articles/set-up-art-frame-tv">setup guide</a> for the auto-start fix and other errors.</p>
+        </section>
+        <section>
+        <h2 id="how-to-undo-it">How to undo it</h2>
+        <p>Put back the value from the first check, or clear the setting:</p>
+   <pre><code>adb shell settings delete secure screensaver_components</code></pre>
+   <p>Turn Wireless debugging off when you are done. A system update can reset the screensaver; if so, run the two
+   <code>put</code> commands again.</p>
+        </section>
+        <section>
+        <h2 id="what-others-are-doing-with-claude">What others are doing with Claude</h2>
+        <p>People have shared wider TV clean-ups, for example
+   <a href="https://github.com/JohnWayneeee/cleantv" rel="nofollow noopener">CleanTV</a>, a Claude Code skill for
+   debloating, and
+   <a href="https://medium.com/@mustafagultekinn01/i-cleaned-my-android-tv-using-claude-and-its-actually-smoother-than-when-i-bought-it-cc14ef5369d0" rel="nofollow noopener">one owner's write-up</a>.
+   These are third-party projects we have not tested. Removing system apps can break a TV, so read what a script
+   does before running it. Our <a href="/articles/debloat-google-tv">debloat guide</a> starts with the safe settings.
+   Art Frame TV is not affiliated with Anthropic, the maker of Claude.</p>
+        </section>
+
+        <h2 id="faq">Common questions</h2>
+        <div class="faq" style="border-top:0">
+        <details>
+          <summary>Can Claude set my Google TV screensaver?</summary>
+          <div class="answer">Claude Code can run the ADB commands from your computer, with your approval. The ordinary Claude chat can only guide you.</div>
+        </details>
+        <details>
+          <summary>Does this need root?</summary>
+          <div class="answer">No. It writes a normal secure setting over ADB.</div>
+        </details>
+        <details>
+          <summary>Can I make Art Frame TV the Google TV ambient screensaver?</summary>
+          <div class="answer">Google TV&#x27;s Ambient mode source list does not include other apps. Setting the screensaver component over ADB makes Art Frame TV the screensaver instead.</div>
+        </details>
+        <details>
+          <summary>How do I undo it?</summary>
+          <div class="answer">Run adb shell settings delete secure screensaver_components, or restore the value you noted before the change.</div>
+        </details>
+        </div>
+
+        <div class="callout" style="margin-top:44px">
+          <p><strong>Art Frame TV</strong> puts your photos and gallery classics inside
+          photorealistic frames with real passe-partout matting, on Google TV and Android TV.
+          Free, no account, no ads. <a href="https://play.google.com/store/apps/details?id=team.dsa.artframetv&amp;referrer=utm_source%3Dgetframetv%26utm_medium%3Dwebsite%26utm_campaign%3Darticle">Get it on Google Play →</a> · <a href="/">See how it works</a></p>
+        </div>
+
+        <h2 id="more">More guides</h2>
+        <ul>
+            <li><a href="/articles/google-tv-screensaver">Change the screensaver on Google TV (2026)</a></li>
+            <li><a href="/articles/set-up-art-frame-tv">How to set up Art Frame TV as your screensaver</a></li>
+            <li><a href="/articles/google-photos-on-tv">Google Photos as a Google TV screensaver</a></li>
+            <li><a href="/articles/free-art-for-frame-tv">Free Frame TV art: where to download it</a></li>
+            <li><a href="/articles/tv-as-digital-photo-frame">Use your TV as a digital picture frame</a></li>
+            <li><a href="/articles/what-is-a-passe-partout">What is a passe-partout? Mat board, bevels and the 18% rule</a></li>
+            <li><a href="/articles/art-mode-without-a-frame-tv">Art mode without a Frame TV: how to get it</a></li>
+            <li><a href="/articles/samsung-frame-tv-alternative">Samsung Frame TV alternative: 3 cheaper ways</a></li>
+            <li><a href="/articles/google-tv-ambient-mode">Change the ambient screensaver on Google TV</a></li>
+            <li><a href="/articles/turn-android-tv-into-art">How to turn your Android TV into art</a></li>
+            <li><a href="/articles/free-art-screensaver-android-tv">Free art screensaver for Android TV and Google TV</a></li>
+            <li><a href="/articles/best-android-tv-screensaver-art">Choosing an art screensaver for Android TV: what to look for</a></li>
+            <li><a href="/articles/tv-photo-frame-app">TV photo frame app: show photos on your TV</a></li>
+            <li><a href="/articles/art-screensaver-for-tv">Art screensaver for TV: free ways to get one</a></li>
+            <li><a href="/articles/nvidia-shield-screensaver">Nvidia Shield screensaver: change it to art</a></li>
+            <li><a href="/articles/debloat-google-tv">Debloat Google TV: remove ads and bloatware</a></li>
+            <li><a href="/articles/christmas-art-for-tv">Christmas art for your TV: free paintings to show</a></li>
+            <li><a href="/articles/digital-photo-frame-gift-google-tv">Digital photo frame gift: use the TV they own</a></li>
+            <li><a href="/articles/google-tv-screensaver-not-working">Google TV screensaver not working: fixes (2026)</a></li>
+            <li><a href="/articles/which-tvs-have-art-mode">Which TVs have an art mode, and is the art free?</a></li>
+            <li><a href="/articles/install-app-on-google-tv-from-phone">Install Art Frame TV on your Google TV from your phone</a></li>
+            <li><a href="/articles/art-mode-apps-for-google-tv">Art mode apps for Google TV and Android TV (2026)</a></li>
+            <li><a href="/articles/google-tv-screensaver-pictures">Google TV screensaver pictures: source and how to change</a></li>
+            <li><a href="/articles/lg-tv-art-mode">Does LG TV have an art mode? (2026)</a></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-legal">
+      © <span id="year">2026</span> Digital Space Agency UG ·
+      <a href="/">Art Frame TV</a> · <a href="/articles/">Guides</a> ·
+      <a href="/privacy">Privacy</a> · <a href="mailto:info@dsa.team">info@dsa.team</a><br>
+      Art Frame TV is not affiliated with, endorsed by, or sponsored by Google or Samsung.
+      Google TV, Android TV and Google Photos are trademarks of Google LLC.
+    </p>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();
+const nav=document.getElementById('nav');const f=()=>{nav.dataset.stuck=String(scrollY>12)};f();addEventListener('scroll',f,{passive:true});</script>
+</body>
+</html>

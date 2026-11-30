@@ -13,7 +13,7 @@ ARTICLES = [
  dict(
   slug="google-tv-screensaver",
   kw="android tv screensaver", vol=390, kd=2,
-  updated="2026-11-05",
+  updated="2026-11-30",
   title="Change the screensaver on Google TV (2026)",
   desc="Three ways to change the screensaver on Google TV or Android TV, including how to use a third-party screensaver that Ambient Mode normally blocks.",
   intro="""Google TV and Android TV handle screensavers differently, and the setting most
@@ -49,7 +49,9 @@ what works on each, in order of how much effort it takes.""",
    <pre><code>adb shell settings put secure screensaver_components team.dsa.artframetv/.service.ArtFrameDreamService
 adb shell settings put secure screensaver_enabled 1</code></pre>
    <p>This survives reboots. It does not always survive a system update, so keep the command
-   somewhere you can find it again.</p>"""),
+   somewhere you can find it again.</p>
+   <p>Prefer to have it done for you? <a href="/articles/claude-google-tv-screensaver">Use Claude to run the ADB
+   commands</a>.</p>"""),
    ("Turning the screensaver off", """<p>On Google TV, <strong>Settings → System → Ambient mode</strong>
    and set the timer to Off, or set the source to something you do not mind seeing. On Android TV,
    <strong>Settings → Device Preferences → Screen saver → When to start</strong> and choose Never.
@@ -69,7 +71,7 @@ adb shell settings put secure screensaver_enabled 1</code></pre>
  dict(
   slug="set-up-art-frame-tv",
   kw="set up art frame tv screensaver", vol=0, kd=0,
-  updated="2026-11-06", picker=True,
+  updated="2026-11-30", picker=True,
   title="How to set up Art Frame TV as your screensaver",
   desc="Step-by-step setup for Art Frame TV on Google TV and Android TV: the no-computer launcher route, the ADB route with pairing, and fixes for the errors people actually hit.",
   intro="""Installing Art Frame TV takes a minute. Making it the screensaver takes one extra step,
@@ -86,7 +88,9 @@ with the ones that need no computer, and the fixes for the errors that stop peop
    <p>Use <strong>version 1.0.5 or later</strong>. Earlier versions close the screensaver the moment it
    starts, so update from Google Play first.</p>
    <p>You never have to set the screensaver up to use the app. It works fully from its own icon;
-   the screensaver is for when you want the frame to appear by itself once the TV goes idle.</p>"""),
+   the screensaver is for when you want the frame to appear by itself once the TV goes idle.</p>
+   <p>Prefer to have it done for you? <a href="/articles/claude-google-tv-screensaver">Use Claude to run the ADB
+   commands</a>.</p>"""),
    ("Route 1: a launcher with Screensaver Override", """<p>No computer, no terminal, and no pairing. Replacement
    launchers such as <strong>Projectivy Launcher</strong> or <strong>FLauncher</strong> add the
    screensaver choice that Google TV hides.</p>
@@ -591,7 +595,7 @@ costs nothing. Here is how they compare, including the one thing none of them ca
  dict(
   slug="google-tv-ambient-mode",
   kw="google tv ambient mode", vol=140, kd=6,
-  updated="2026-11-13",
+  updated="2026-11-30",
   title="Change the ambient screensaver on Google TV",
   desc="Where Ambient Mode lives on Google TV, what the three sources do, how to change the timer, and why third-party screensaver apps don't appear in the list.",
   intro="""Ambient Mode is what Google TV shows when you stop using it. It is easy to find once you
@@ -619,7 +623,9 @@ what it shows.""",
    list on Google TV, which is why many people think their screensaver app is broken. There are two
    working routes: a launcher that exposes the setting, or a one-time ADB command. Both are explained in
    <a href="/articles/google-tv-screensaver">how to change the screensaver on Google TV</a>, and the full
-   walkthrough for Art Frame TV is in <a href="/articles/set-up-art-frame-tv">the setup guide</a>.</p>"""),
+   walkthrough for Art Frame TV is in <a href="/articles/set-up-art-frame-tv">the setup guide</a>.</p>
+   <p>Prefer to have it done for you? <a href="/articles/claude-google-tv-screensaver">Use Claude to run the ADB
+   commands</a>.</p>"""),
   ],
   faq=[
    ("Where is Ambient Mode on Google TV?",
@@ -881,7 +887,7 @@ to put art on it.""",
  dict(
   slug="debloat-google-tv",
   kw="debloat google tv", vol=390, kd=0,
-  published="2026-11-22", updated="2026-11-22",
+  published="2026-11-22", updated="2026-11-30",
   title="Debloat Google TV: remove ads and bloatware",
   desc="How to debloat a Google TV: turn off ad personalisation, disable preinstalled apps, and remove stubborn ones with ADB, plus how to undo it and what never to remove.",
   intro="""Many Google TV owners find a home screen full of promoted rows and preinstalled apps they never
@@ -920,7 +926,9 @@ Here is what is safe, what is reversible, and what to leave alone.""",
    ("Replace the ambient screensaver while you are at it", """<p>Since you already have ADB working, it is also the way to
    use a third-party screensaver on Google TV, where Ambient Mode only lists Google's own sources. See
    <a href="/articles/google-tv-screensaver">how to change the screensaver on Google TV</a>, or install
-   <a href="/">Art Frame TV</a> for a framed art display with no ads and no account.</p>"""),
+   <a href="/">Art Frame TV</a> for a framed art display with no ads and no account.</p>
+   <p>Prefer to have it done for you? <a href="/articles/claude-google-tv-screensaver">Use Claude to run the ADB
+   commands</a>.</p>"""),
   ],
   faq=[
    ("Is it safe to debloat Google TV?",
@@ -1212,7 +1220,9 @@ swap them for your Google Photos, an art gallery or AI art. Here is where they c
           ("Prefer framed paintings?", """<p><a href="/">Art Frame TV</a>, our app, shows public-domain paintings and
    your own photos inside a mat and frame, with 30 artworks free. Because Google TV does not list third-party apps as
    an Ambient mode source, setting it as the screensaver takes one extra step, covered in the
-   <a href="/articles/set-up-art-frame-tv">setup guide</a>.</p>"""),
+   <a href="/articles/set-up-art-frame-tv">setup guide</a>.</p>
+   <p>Prefer to have it done for you? <a href="/articles/claude-google-tv-screensaver">Use Claude to run the ADB
+   commands</a>.</p>"""),
          ],
          faq=[
           ("Where do Google TV screensaver pictures come from?", "Google says most are snapshots taken by its own employees, chosen once a year by a panel of volunteers."),
@@ -1248,6 +1258,58 @@ paid subscription for the full library. Details below are from LG's own pages, c
           ("Is LG Gallery+ free?", "LG offers 100+ free pieces. The full library needs a subscription, listed at $5 a month in the US."),
           ("Can I show my own photos on LG Gallery+?", "Yes. LG lists external devices, LG ThinQ and Google Photos as sources."),
           ("Can I get art mode on an older LG TV?", "Plug in a Google TV streaming device and use an art app on it. Android apps do not run on webOS itself."),
+         ]),
+    dict(slug="claude-google-tv-screensaver", kw="claude code android tv", vol=0, kd=0,
+         published="2026-11-30", updated="2026-11-30",
+         title="Use Claude to set your Google TV screensaver with ADB",
+         desc="Have Claude Code run the ADB commands that make Art Frame TV your Google TV screensaver: what you need, a prompt to copy, the exact commands and how to undo.",
+         intro="""People are using Claude to customise their Google TVs over ADB. You can use it to make
+Art Frame TV (getframetv.com) your screensaver, even though Google TV's Ambient mode does not offer other apps.
+You approve each command, and one command undoes it.""",
+         sections=[
+          ("What you need", """<ul>
+     <li>A Google TV or Android TV on the same Wi-Fi as your computer.</li>
+     <li><a href="https://play.google.com/store/apps/details?id=team.dsa.artframetv&amp;referrer=utm_source%3Dgetframetv%26utm_medium%3Dwebsite%26utm_campaign%3Dclaude">Art Frame TV</a> installed on the TV and opened once.</li>
+     <li><strong>Claude Code</strong> on the computer. It can run terminal commands with your permission. The ordinary
+     Claude chat cannot reach your TV, but it can talk you through the same steps.</li>
+     <li><strong>Wireless debugging</strong> on: <strong>Settings → System → About</strong>, click
+     <strong>Android TV OS build</strong> seven times, then open <strong>Developer options</strong>.</li>
+   </ul>"""),
+          ("A prompt to copy", """<pre><code>Set Art Frame TV as the screensaver on my Google TV over ADB.
+Follow https://getframetv.com/articles/claude-google-tv-screensaver
+First show me the current screensaver setting so I can restore it.
+Explain each command before running it, and do not remove or disable any app.
+I will give you the pairing address and code from the TV.</code></pre>
+   <p>On the TV, open <strong>Wireless debugging → Pair device with pairing code</strong> and give Claude the address
+   and code when it asks.</p>"""),
+          ("The commands Claude should run", """<p>If <code>adb</code> is missing, Claude can help install Google's
+   platform-tools. Replace the example addresses with the ones on your TV; the pairing port and the connect port differ.</p>
+   <pre><code>adb pair 192.168.1.50:37215 123456
+adb connect 192.168.1.50:41234
+adb shell settings get secure screensaver_components
+adb shell settings put secure screensaver_components team.dsa.artframetv/.service.ArtFrameDreamService
+adb shell settings put secure screensaver_enabled 1
+adb shell settings get secure screensaver_components</code></pre>
+   <p>The last line should print <code>team.dsa.artframetv/.service.ArtFrameDreamService</code>. If the screensaver
+   still does not start, for example on some TCL TVs, see the
+   <a href="/articles/set-up-art-frame-tv">setup guide</a> for the auto-start fix and other errors.</p>"""),
+          ("How to undo it", """<p>Put back the value from the first check, or clear the setting:</p>
+   <pre><code>adb shell settings delete secure screensaver_components</code></pre>
+   <p>Turn Wireless debugging off when you are done. A system update can reset the screensaver; if so, run the two
+   <code>put</code> commands again.</p>"""),
+          ("What others are doing with Claude", """<p>People have shared wider TV clean-ups, for example
+   <a href="https://github.com/JohnWayneeee/cleantv" rel="nofollow noopener">CleanTV</a>, a Claude Code skill for
+   debloating, and
+   <a href="https://medium.com/@mustafagultekinn01/i-cleaned-my-android-tv-using-claude-and-its-actually-smoother-than-when-i-bought-it-cc14ef5369d0" rel="nofollow noopener">one owner's write-up</a>.
+   These are third-party projects we have not tested. Removing system apps can break a TV, so read what a script
+   does before running it. Our <a href="/articles/debloat-google-tv">debloat guide</a> starts with the safe settings.
+   Art Frame TV is not affiliated with Anthropic, the maker of Claude.</p>"""),
+         ],
+         faq=[
+          ("Can Claude set my Google TV screensaver?", "Claude Code can run the ADB commands from your computer, with your approval. The ordinary Claude chat can only guide you."),
+          ("Does this need root?", "No. It writes a normal secure setting over ADB."),
+          ("Can I make Art Frame TV the Google TV ambient screensaver?", "Google TV's Ambient mode source list does not include other apps. Setting the screensaver component over ADB makes Art Frame TV the screensaver instead."),
+          ("How do I undo it?", "Run adb shell settings delete secure screensaver_components, or restore the value you noted before the change."),
          ]),
 ]
 
