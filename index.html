@@ -57,6 +57,86 @@
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
 }
 </script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Which devices does it run on?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Google TV and Android TV devices on Android 8.0 (API 26) or newer — Chromecast with Google TV, Google TV Streamer, Nvidia Shield, and the built-in Android TV in Sony, Philips, TCL and Hisense sets. It is a TV app: there is no phone version, because the phone is only used to pick photos."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is it an alternative to Samsung's The Frame?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For the software side, yes. On a Google TV or Android TV you already own, it shows art and your photos in a mat and frame as the screensaver, with no Art Store subscription. It cannot give a glossy TV a matte screen. Compare Frame TV alternatives, Hisense CanvasTV and TCL NXTFRAME, or make your TV look like a Frame."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there anything for Christmas?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. A Christmas Gallery of 20 winter paintings, snowy landscapes and baubles is free, and so is a crackling fireplace screensaver. Studio Unlock adds festive frames, falling snow and fairy lights. See Christmas screensaver and art for your TV and the fireplace screensaver."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does it cost?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The app is free, and the free tier is a finished frame rather than a crippled one — the whole realism engine runs on all thirty bundled images, in Dark Walnut or frameless, on Warm Cotton White mat, with brightness on the remote. Studio Unlock is a single payment of $4.99, an early-adopter price, with no subscription and no ads ever. It adds your own Google Photos, every mat colour and moulding, all the widths and margins, the slide interval, and the fine-tuning in the Frame & Matte Studio."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I make the picture look like a real print?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Drop your TV's backlight to 25–35% and switch the picture mode to Warm or Filmmaker Mode. Real artwork does not emit light, and lowering the brightness is what finishes the illusion more than any setting inside the app. Slightly reducing contrast helps too."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I have to set it up as the screensaver?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No — and most people never do. Art Frame TV is a normal app: open it from the Apps row and the frame is up. The screensaver is a bonus for people who want the frame to appear on its own when the TV goes idle, and it is the only part that needs a launcher setting or an ADB command, because Google TV reserves idle time for its own Ambient Mode. Skipping it costs you nothing."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it see my whole Google Photos library?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Google's Photos Picker API — the only route Google has permitted since March 2025 — hands an app just the items you explicitly select in the picker, and nothing else. The access token lives on the TV, is excluded from backup, and you can revoke it at any time from your Google Account's third-party access page."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it work without an internet connection?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, once photos are on the device. Picked photos are downloaded at up to 4K and shown from local storage, so the frame and the screensaver keep running offline. The bundled masterworks stream from Wikimedia Commons and are cached."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will it burn my OLED?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The app applies a continuous, microscopic Ken Burns drift precisely so no edge sits on the same pixels, and the slide interval is adjustable from 15 seconds up. Combined with a lowered backlight, which is the recommended look anyway, static-image risk stays low."
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -464,6 +544,17 @@
           </div>
         </details>
         <details>
+          <summary>Is it an alternative to Samsung's The Frame?</summary>
+          <div class="answer">
+            For the software side, yes. On a Google TV or Android TV you already own, it shows art and your photos
+            in a mat and frame as the screensaver, with no Art Store subscription. It cannot give a glossy TV a matte
+            screen. Compare <a href="/articles/samsung-frame-tv-alternative">Frame TV alternatives</a>,
+            <a href="/articles/hisense-canvas-tv-vs-frame-tv">Hisense CanvasTV</a> and
+            <a href="/articles/tcl-nxtframe-vs-frame-tv">TCL NXTFRAME</a>, or
+            <a href="/articles/diy-frame-tv">make your TV look like a Frame</a>.
+          </div>
+        </details>
+        <details>
           <summary>Is there anything for Christmas?</summary>
           <div class="answer">
             Yes. A Christmas Gallery of 20 winter paintings, snowy landscapes and baubles is free,
@@ -561,6 +652,10 @@
         <article class="craft-cell">
           <h3 style="margin-bottom:10px"><a href="/articles/samsung-frame-tv-alternative" style="text-decoration:none">A Samsung Frame alternative</a></h3>
           <p>Frame-style art mode on the TV you already own.</p>
+        </article>
+        <article class="craft-cell">
+          <h3 style="margin-bottom:10px"><a href="/articles/diy-frame-tv" style="text-decoration:none">A DIY Frame TV</a></h3>
+          <p>A bezel, a flat mount, paper-like picture settings and framed art on the idle screen.</p>
         </article>
       </div>
     </div>

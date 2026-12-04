@@ -521,7 +521,7 @@ already own. Here is an honest split.""",
    </ul>"""),
    ("What is just software", """<ul>
      <li><strong>Displaying art when idle.</strong> Every Google TV can do this.</li>
-     <li><strong>The art library.</strong> Samsung's Art Store is a subscription. The public-domain
+     <li><strong>The art library.</strong> Samsung's <a href="/articles/samsung-art-store-alternative">Art Store</a> is a subscription. The public-domain
      works inside it are free elsewhere — see our guide to
      <a href="/articles/free-art-for-frame-tv">finding free art</a>.</li>
      <li><strong>Mats and frame styles.</strong> Entirely a rendering choice. This is the part that
@@ -533,7 +533,8 @@ already own. Here is an honest split.""",
      Mode. This is most of the gap, and it is free.</li>
      <li><strong>Mat the image</strong> rather than filling the screen or letterboxing it. A bevelled
      border with a bottom weight is what reads as "framed".</li>
-     <li><strong>Consider a stick-on bezel</strong> if the black plastic rim bothers you.</li>
+     <li><strong>Consider a stick-on bezel</strong> if the black plastic rim bothers you. The
+     <a href="/articles/diy-frame-tv">DIY Frame TV guide</a> covers bezels, mounts and cables.</li>
      <li><strong>Mind the glare.</strong> You cannot make a glossy panel matte, so place the TV
      where it is not facing a window.</li>
    </ol>
@@ -553,7 +554,7 @@ already own. Here is an honest split.""",
  dict(
   slug="samsung-frame-tv-alternative",
   kw="samsung frame tv alternative", vol=170, kd=4,
-  updated="2026-11-30",
+  updated="2026-12-04",
   title="Samsung Frame TV alternatives, one of them free",
   desc="Three ways to get a Frame-style art display without buying The Frame: a clip-on bezel, an art-mode app on Google TV, or both. What each costs and what you give up.",
   intro="""The Frame is a good product with a price to match. If what you want is a television that
@@ -574,8 +575,10 @@ costs nothing. Here is how they compare, including the one thing none of them ca
    popular TV sizes, typically from around $100. This changes how the TV looks when it is off as well as
    when it is showing art, which software cannot do. Pair it with Option 1 for the closest overall match.</p>"""),
    ("Option 3: a different art-first TV", """<p>Other makers sell lifestyle TVs with art modes and
-   matte-style panels. These close the hardware gap but cost more than a standard TV, so they only make
-   sense if you are buying a new set anyway.</p>"""),
+   matte-style panels, such as the <a href="/articles/hisense-canvas-tv-vs-frame-tv">Hisense CanvasTV</a> and
+   <a href="/articles/tcl-nxtframe-vs-frame-tv">TCL NXTFRAME</a>. These close the hardware gap but cost more than a
+   standard TV, so they only make sense if you are buying a new set anyway. Not sure? Read
+   <a href="/articles/is-the-frame-tv-worth-it">whether The Frame is worth it</a>.</p>"""),
    ("What no alternative fixes", """<p>A glossy panel reflects the room. If your TV faces a large window,
    no software setting changes that, and it is the one case where The Frame's panel earns its price.
    Everywhere else, lower the backlight to 25-35%, use a warm picture mode, and mat the image. Our guide to
@@ -1411,6 +1414,212 @@ adb shell settings get secure screensaver_components</code></pre>
           ("Does this need root?", "No. It writes a normal secure setting over ADB."),
           ("Can I make Art Frame TV the Google TV ambient screensaver?", "Google TV's Ambient mode source list does not include other apps. Setting the screensaver component over ADB makes Art Frame TV the screensaver instead."),
           ("How do I undo it?", "Run adb shell settings delete secure screensaver_components, or restore the value you noted before the change."),
+         ]),
+    # ---- Frame TV alternatives (keyword data: store/seo in the app repo, 2026-12-04) --------
+    dict(slug="hisense-canvas-tv-vs-frame-tv", kw="hisense canvas tv", vol=18100, kd=0,
+         published="2026-12-04", updated="2026-12-04",
+         title="Hisense CanvasTV vs Samsung Frame TV (2026)",
+         desc="Hisense CanvasTV vs Samsung The Frame: screen, art library, subscription and software, plus a free way to get the look on the TV you own.",
+         intro="""The Hisense CanvasTV is the most direct rival to Samsung's The Frame: a matte-screen TV that hangs flat
+and shows art when you are not watching. The biggest practical differences are the art library, whether it costs extra,
+and which operating system your region's model runs. If you already own a Google TV, you may not need either.""",
+         sections=[
+          ("The short answer", """<div class="table-wrap"><table>
+     <thead><tr><th></th><th>Hisense CanvasTV</th><th>Samsung The Frame</th><th>Google TV + Art Frame TV</th></tr></thead>
+     <tbody>
+     <tr><td>Matte anti-glare screen</td><td>Yes</td><td>Yes</td><td>Depends on your TV</td></tr>
+     <tr><td>Art library</td><td>Built in; size and pricing vary by region</td><td>Some included; full Art Store by subscription</td><td>30 public-domain works free, plus your photos</td></tr>
+     <tr><td>Operating system</td><td>Google TV (US); VIDAA (UK, Australia)</td><td>Samsung Tizen</td><td>Google TV or Android TV</td></tr>
+     <tr><td>Extra cost for art</td><td>None in the US, per Hisense's spec sheet</td><td>Subscription for the full library</td><td>Free; one-time Studio Unlock for extras</td></tr>
+     <tr><td>New TV needed</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+     </tbody></table></div>
+   <p>Pick a CanvasTV or a Frame if you are buying a new TV anyway and it will face a window. If you are not, an art app on
+   the TV you have gets you most of the look for nothing.</p>"""),
+          ("What the CanvasTV gets right", """<p>Hisense launched CanvasTV in 2024 as a lifestyle TV with a matte, anti-glare
+   panel, a flush wall mount and a magnetic frame, and added larger sizes in 2025. In the US, Hisense's own 2025 spec sheet
+   lists Google TV and over 1,000 artworks with no subscription required. That makes the US model cheaper to run than a
+   Frame with the full Art Store.</p>"""),
+          ("Where it differs by region", """<p>Outside the US the picture changes. Hisense Australia describes CanvasTV as
+   running VIDAA, and a UK review from July 2025 found VIDAA there too, with around 300 free artworks and more through a
+   paid VIDAA Art tier. VIDAA does not run Android apps, so check your region's spec sheet before you assume Google TV
+   apps will install. Features change by model year, so confirm on Hisense's site for your country.</p>"""),
+          ("What The Frame still does better", """<p>Samsung has been refining The Frame since 2017. It has the largest
+   curated art catalogue through the Samsung Art Store, a motion sensor that turns the screen off when the room is empty,
+   and the widest range of third-party bezels. The trade-off is the Art Store subscription if you want the full library.
+   See <a href="/articles/samsung-art-store-alternative">what the Art Store costs and the free alternatives</a>.</p>"""),
+          ("The option that costs nothing", """<p>If you already own a Google TV or Android TV, including a US CanvasTV,
+   <a href="/">Art Frame TV</a> (our app) shows public-domain paintings and your own photos inside a rendered mat and frame,
+   and runs as the screensaver. 30 artworks are free with no account, ads or subscription. What it cannot change is your
+   panel: a glossy TV still reflects the room. Our guide to
+   <a href="/articles/diy-frame-tv">making any TV look like a Frame TV</a> covers the settings and the bezel.</p>"""),
+         ],
+         faq=[
+          ("Is the Hisense CanvasTV better than the Samsung Frame?", "It depends on region and budget. In the US the CanvasTV runs Google TV and Hisense says its art needs no subscription. The Frame has the larger curated art library and a motion sensor, but the full Art Store is a subscription."),
+          ("Does the Hisense CanvasTV run Google TV?", "In the US, yes, according to Hisense's 2025 spec sheet. In the UK and Australia it runs Hisense's VIDAA system, which does not install Android apps."),
+          ("Does the Hisense CanvasTV need an art subscription?", "Hisense's US spec sheet lists over 1,000 artworks with no subscription required. A UK review found a smaller free selection and a paid VIDAA Art tier."),
+          ("Can I get the CanvasTV look without buying one?", "Mostly. An art app such as Art Frame TV on a Google TV shows framed art as the screensaver. You will not get the matte panel, which matters most in a bright room."),
+          ("Can I install Art Frame TV on a Hisense CanvasTV?", "On the Google TV models, yes, from the TV's Google Play Store. On VIDAA models, plug in a Google TV streaming device and install it there."),
+         ]),
+    dict(slug="tcl-nxtframe-vs-frame-tv", kw="tcl frame tv", vol=5400, kd=7,
+         published="2026-12-04", updated="2026-12-04",
+         title="TCL NXTFRAME vs Samsung Frame TV: which art TV?",
+         desc="TCL NXTFRAME is a Google TV art TV with a matte screen and free art. How it compares with Samsung's The Frame, and a cheaper route.",
+         intro="""TCL's answer to The Frame is NXTFRAME, a Google TV with a matte, anti-glare screen, a flush wall mount and a
+free art collection. Because it runs Google TV, it is also the art TV that works best with Android art apps. Here is how it
+compares, and what you can do if you do not want a new TV.""",
+         sections=[
+          ("The short answer", """<p>NXTFRAME suits someone who wants Google TV and a matte art TV without an art
+   subscription. The Frame suits someone who wants Samsung's larger curated catalogue and its motion sensor and does not mind
+   paying for the Art Store. Both cost more than an ordinary TV of the same size.</p>"""),
+          ("What NXTFRAME includes", """<ul>
+     <li><strong>Google TV.</strong> The full Google Play Store, so art and screensaver apps install as normal.</li>
+     <li><strong>Ultra matte anti-glare screen</strong> and a <strong>flush wall mount included</strong>, according to TCL's US listing.</li>
+     <li><strong>Free art.</strong> At launch in 2024, TCL said the whole collection, a few hundred works plus animated scenes
+     and clocks, was free rather than a subscription.</li>
+     <li><strong>Magnetic frames</strong> sold to change the look.</li>
+   </ul>
+   <p>9to5Google reported new NXTFRAME models in September 2026 starting at $899. Prices move a lot with sales, so check TCL or
+   a retailer before buying.</p>"""),
+          ("How it compares with The Frame", """<div class="table-wrap"><table>
+     <thead><tr><th></th><th>TCL NXTFRAME</th><th>Samsung The Frame</th></tr></thead>
+     <tbody>
+     <tr><td>Software</td><td>Google TV</td><td>Samsung Tizen</td></tr>
+     <tr><td>Android art apps</td><td>Install from Google Play</td><td>Not supported</td></tr>
+     <tr><td>Art library</td><td>Included free (per TCL at launch)</td><td>Some included; full Art Store by subscription</td></tr>
+     <tr><td>Matte screen</td><td>Yes</td><td>Yes</td></tr>
+     <tr><td>Track record</td><td>Since 2024</td><td>Since 2017</td></tr>
+     </tbody></table></div>"""),
+          ("Add framed art and your photos", """<p>On an NXTFRAME, or any Google TV, <a href="/">Art Frame TV</a> (our
+   app) mounts public-domain paintings and your own Google Photos in a bevelled passe-partout mat and frame, and runs as the
+   screensaver. 30 artworks are free. See the <a href="/articles/set-up-art-frame-tv">setup guide</a> to make it start
+   when the TV is idle.</p>"""),
+          ("Not buying a new TV?", """<p>The matte panel is the one thing software cannot copy. Everything else, framed art
+   on the idle screen, mats and a warm low-brightness picture, works on a TV you already own. Start with
+   <a href="/articles/diy-frame-tv">the DIY Frame TV guide</a> or compare
+   <a href="/articles/samsung-frame-tv-alternative">all the Frame TV alternatives</a>.</p>"""),
+         ],
+         faq=[
+          ("Is TCL NXTFRAME a good alternative to the Samsung Frame?", "Yes, if you want Google TV and free art. It has a matte anti-glare screen and a flush mount like The Frame. The Frame has the longer track record and a larger curated art store."),
+          ("Does TCL NXTFRAME run Google TV?", "Yes. TCL sells it as a Google TV, so apps from Google Play, including art apps, install on it."),
+          ("Is the art on TCL NXTFRAME free?", "At launch TCL said its whole art collection was free, unlike Samsung's subscription Art Store. Check the current model's listing."),
+          ("Can I install Art Frame TV on a TCL NXTFRAME?", "Yes. Install it from the TV's Google Play Store, then set it as the screensaver."),
+         ]),
+    dict(slug="samsung-art-store-alternative", kw="samsung art store subscription", vol=2400, kd=0,
+         published="2026-12-04", updated="2026-12-04",
+         title="Samsung Art Store: cost and free alternatives (2026)",
+         desc="What the Samsung Art Store subscription costs, what you get without it, and free ways to put framed art on a Frame TV or any Google TV.",
+         intro="""The Samsung Art Store is a subscription that unlocks Samsung's full art library on The Frame and, since 2026,
+some other Samsung TVs. Reports in late 2026 put it at $4.99 a month or $49.99 a year in the US. You do not need it to show
+art: The Frame displays your own uploads for free, and plenty of museum art is public domain.""",
+         sections=[
+          ("What the Art Store costs", """<p>SamMobile reported US pricing of $4.99 a month or $49.99 a year in October 2026.
+   Samsung's UK announcement listed £3.99 a month or £39.99 a year. Prices and trials vary by country, and Samsung's own
+   support pages do not list a price, so check the Art Store menu on your TV.</p>"""),
+          ("What you get without subscribing", """<ul>
+     <li>A small selection of included artworks, which varies by model and region.</li>
+     <li>Your own photos and images, uploaded with the SmartThings app or a USB stick.</li>
+     <li>Art Mode itself, the mats and the motion sensor. These do not need the subscription.</li>
+   </ul>"""),
+          ("Free art for a Frame TV", """<p>Major museums publish high-resolution public-domain paintings that you can
+   download and upload to The Frame at no cost. Our guide to <a href="/articles/free-art-for-frame-tv">free Frame TV
+   art</a> lists the collections and the right image size.</p>"""),
+          ("If your TV is not a Samsung", """<p>The Art Store only runs on Samsung TVs. On a Google TV or Android TV,
+   <a href="/">Art Frame TV</a> (our app) shows 30 public-domain masterworks free in a rendered mat and frame, and a one-time
+   Studio Unlock adds your Google Photos and more frames, with no subscription. Other options, some with large paid
+   catalogues, are compared in <a href="/articles/art-mode-apps-for-google-tv">art mode apps for Google TV</a>.</p>"""),
+          ("Is it worth subscribing?", """<p>If you want a rotating, curated catalogue of contemporary and licensed work on a
+   Frame, the subscription is the easiest route. If you mostly want famous paintings or family photos, you can skip it.
+   Cancel through your Samsung account before a trial renews.</p>"""),
+         ],
+         faq=[
+          ("How much is the Samsung Art Store?", "Reported US pricing in October 2026 was $4.99 a month or $49.99 a year. Samsung's UK pricing was £3.99 a month or £39.99 a year. Check the Art Store menu on your TV for your country."),
+          ("Can I use a Frame TV without the Art Store?", "Yes. Art Mode works with the included artworks and with your own photos uploaded through SmartThings or USB."),
+          ("Is there a free alternative to the Samsung Art Store?", "Yes. Public-domain paintings from museum open-access collections are free to download and upload. On Google TV, Art Frame TV shows 30 framed artworks free."),
+          ("Does the Samsung Art Store work on other TVs?", "No. It is a Samsung service. Other brands have their own art services, and Google TV can run art apps."),
+         ]),
+    dict(slug="diy-frame-tv", kw="diy frame tv", vol=2900, kd=0,
+         published="2026-12-04", updated="2026-12-04",
+         title="DIY Frame TV: make any TV look like a picture frame",
+         desc="Turn the TV you own into a Frame-style picture frame: a bezel or DIY wooden frame, a flush mount, the right picture settings, and framed art on the idle screen.",
+         intro="""You can make an ordinary TV look like a picture frame for a fraction of what an art TV costs. It takes four
+parts: a frame around the edge, a mount that pulls the TV close to the wall, a picture tuned to look like paper, and art
+that is matted and framed on screen. Only the matte panel of a real art TV is out of reach.""",
+         sections=[
+          ("What you need", """<ul>
+     <li><strong>A frame for the edge:</strong> a ready-made bezel for your TV size, or a DIY moulding frame.</li>
+     <li><strong>A low-profile or flush wall mount.</strong></li>
+     <li><strong>A way to hide the cable:</strong> an in-wall kit or a paintable raceway.</li>
+     <li><strong>An art app:</strong> on Google TV or Android TV, <a href="/">Art Frame TV</a> is free with 30 artworks.</li>
+   </ul>"""),
+          ("1. Frame the edge", """<p>Ready-made bezels clip or stick to the TV and are sold by size, typically from
+   around $100. A DIY frame is picture-frame moulding cut with mitred corners and fixed to a thin backer, not to the TV.
+   Leave a gap at the sides and top for ventilation and never cover the vents or the IR receiver.</p>"""),
+          ("2. Mount it flat", """<p>A slim or flush mount takes the TV close to the wall so it reads as a picture rather
+   than an appliance. Hang it at picture height, with the centre around eye level, not above a fireplace if you can help
+   it.</p>"""),
+          ("3. Tune the picture to look like paper", """<ul>
+     <li>Backlight or brightness at <strong>25–35%</strong>.</li>
+     <li><strong>Warm</strong> colour temperature or Filmmaker Mode.</li>
+     <li>Motion smoothing and dynamic contrast <strong>off</strong>.</li>
+   </ul>
+   <p>This step does more than any hardware. A full-brightness TV glows; a dim, warm one looks lit by the room.</p>"""),
+          ("4. Put framed art on the idle screen", """<p>Showing a painting full screen still looks like a TV. A
+   bevelled passe-partout mat with a heavier bottom border, the way framers cut them, is what makes it read as a print.
+   Art Frame TV renders that mat and frame and runs as the screensaver. See
+   <a href="/articles/what-is-a-passe-partout">what a passe-partout is</a> and the
+   <a href="/articles/set-up-art-frame-tv">setup guide</a>.</p>"""),
+          ("What DIY cannot fix", """<p>A glossy panel reflects windows and lamps. Place the TV away from direct light, or
+   if it must face a window, that is the case for a matte art TV. Compare
+   <a href="/articles/hisense-canvas-tv-vs-frame-tv">Hisense CanvasTV</a>,
+   <a href="/articles/tcl-nxtframe-vs-frame-tv">TCL NXTFRAME</a> and
+   <a href="/articles/is-the-frame-tv-worth-it">whether The Frame is worth it</a>. On an OLED, read the
+   <a href="/articles/tv-as-digital-photo-frame">burn-in advice</a> before leaving art on for hours.</p>"""),
+         ],
+         faq=[
+          ("Can I make my TV look like a Frame TV?", "Yes, mostly. Add a bezel or frame, mount it flat, lower the brightness to 25-35% with a warm picture mode, and show art in a mat and frame. Only the matte anti-glare panel cannot be copied."),
+          ("How do you put a frame around a TV?", "Use a ready-made bezel sold for your screen size, or build a mitred moulding frame on a backer. Keep the vents and the remote's IR receiver clear."),
+          ("What app makes a TV look like a picture frame?", "On Google TV and Android TV, Art Frame TV shows paintings and your photos in a rendered mat and frame and runs as the screensaver. 30 artworks are free."),
+          ("Is a DIY Frame TV cheaper than buying one?", "Usually. A bezel and an app cost far less than the price gap between an art TV and a standard TV of the same size."),
+         ]),
+    dict(slug="is-the-frame-tv-worth-it", kw="is the frame tv worth it", vol=260, kd=2,
+         published="2026-12-04", updated="2026-12-04",
+         title="Is the Samsung Frame TV worth it? An honest answer",
+         desc="When Samsung's The Frame is worth the premium over a regular TV, when it is not, and the cheaper ways to get most of the look.",
+         intro="""The Frame is worth it if your TV will face a window or bright room and you want it to vanish into the wall
+as art. It is less worth it if you mainly watch films in a dim room, or if what you want is framed art on the idle
+screen, which a cheaper TV and an app can do. We make an art app, so weigh that, but here is the trade-off.""",
+         sections=[
+          ("What you pay extra for", """<ul>
+     <li><strong>The matte anti-glare screen.</strong> The real hardware advantage. It looks like paper in a bright room.</li>
+     <li><strong>The slim design and flush mount.</strong></li>
+     <li><strong>Art Mode with a motion sensor</strong> that turns the screen off when nobody is there.</li>
+     <li><strong>The Samsung Art Store</strong>, which is an extra
+     <a href="/articles/samsung-art-store-alternative">subscription</a> for the full library.</li>
+   </ul>"""),
+          ("Frame TV vs a regular TV", """<p>For watching, a regular TV at the same price usually has the better picture,
+   because part of The Frame's price goes on design. A matte screen also lifts blacks slightly in a dark room. For showing
+   art, The Frame wins in daylight; in a dim or evening room the gap is much smaller.</p>"""),
+          ("It is worth it if", """<ul>
+     <li>The TV will hang opposite a window or in a bright living room.</li>
+     <li>It will be off or showing art most of the day.</li>
+     <li>You are buying a new TV anyway.</li>
+   </ul>"""),
+          ("It is probably not worth it if", """<ul>
+     <li>You already own a decent TV and mainly want art on it when idle.</li>
+     <li>You watch mostly in a dark room and care about contrast first.</li>
+     <li>You would not pay for the Art Store and do not want to upload your own images.</li>
+   </ul>"""),
+          ("Cheaper ways to get most of the look", """<p>Art TVs from other makers, such as the
+   <a href="/articles/hisense-canvas-tv-vs-frame-tv">Hisense CanvasTV</a> and
+   <a href="/articles/tcl-nxtframe-vs-frame-tv">TCL NXTFRAME</a>, include their art at no extra cost in some regions. Or keep
+   your TV: add a bezel, lower the brightness and run <a href="/">Art Frame TV</a> on Google TV for framed art as the
+   screensaver. The <a href="/articles/diy-frame-tv">DIY Frame TV guide</a> walks through it.</p>"""),
+         ],
+         faq=[
+          ("Is the Samsung Frame TV worth the money?", "It is worth it if the TV faces a bright room and will show art most of the day, because its matte screen hides reflections. If you mostly watch in a dim room, a regular TV gives a better picture for the price."),
+          ("What is the difference between a Frame TV and a regular TV?", "The Frame adds a matte anti-glare screen, a slim flush-mount design, Art Mode with a motion sensor and access to the Samsung Art Store. A regular TV of the same price usually has the better picture for films."),
+          ("Do you have to pay for art on the Frame TV?", "No for your own photos and the included works. The full Samsung Art Store library is a subscription."),
+          ("What is a cheaper alternative to the Frame TV?", "Hisense CanvasTV and TCL NXTFRAME are rival art TVs. To keep your current TV, add a bezel and use an art app such as Art Frame TV on Google TV."),
          ]),
 ]
 
