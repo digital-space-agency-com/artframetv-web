@@ -29,6 +29,7 @@ Volumes are in `articles.py` next to each entry so the choices stay auditable.
 | google-tv-screensaver-pictures | google tv screensaver images | 210 | 11 | also "google tv screensaver locations" (90, KD 0) |
 | lg-tv-art-mode | lg tv art mode | 70 | 0 | LG Gallery+ facts from lg.com, Nov 2026; recheck prices |
 | claude-google-tv-screensaver | claude code android tv | n/a | n/a | not researched; trend and AI-answer play |
+| new-year-screensaver-for-tv | new year screensaver | 260 | 0 | also "new year countdown on tv" (50, KD 0). OpenSEO, 4 Dec 2026; feature ships in app 1.0.20 |
 
 ## Three findings that shaped this
 
