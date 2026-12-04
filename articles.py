@@ -336,20 +336,34 @@ silently fail to appear.""",
   ]),
  dict(
   slug="free-art-for-frame-tv",
-  kw="free art for samsung frame tv", vol=70, kd=0,
-  title="Free Frame TV art: where to download it",
-  desc="Public-domain sources for free, high-resolution art you can display on a Samsung Frame TV, a Hisense Canvas, or any Google TV, without an Art Store subscription.",
-  intro="""Samsung's Art Store is a subscription. The art itself does not have to be. Millions
-of works are in the public domain and available as high-resolution files from museums that paid to
-digitise them, and nothing stops you putting those on a television.""",
+  kw="frame tv artwork", vol=3600, kd=0,
+  updated="2026-12-04",
+  title="Frame TV artwork: free art for the Samsung Frame and any TV",
+  desc="Where to get Frame TV artwork: free public-domain art, the Art Store and paid prints compared, plus the sizes and settings that make any TV look framed.",
+  intro="""Frame TV artwork does not have to come from Samsung's Art Store, which is a
+subscription. Millions of works are in the public domain and available as high-resolution files from
+museums that paid to digitise them, and nothing stops you putting those on a television, a Samsung
+Frame or otherwise.""",
   sections=[
+   ("Where Frame TV artwork comes from", """<div class="table-wrap"><table>
+     <thead><tr><th>Source</th><th>Cost</th><th>Good for</th></tr></thead>
+     <tbody>
+     <tr><td>Samsung Art Store</td><td>Monthly subscription</td><td>Curated, ready-sized art on a Samsung Frame only</td></tr>
+     <tr><td>Independent print shops (Etsy and artists' own sites)</td><td>A few dollars per image</td><td>Modern and seasonal Frame TV art, pre-cropped to 16:9</td></tr>
+     <tr><td>Museum open-access collections</td><td>Free</td><td>Old masters and classic paintings at very high resolution</td></tr>
+     <tr><td>Your own photos</td><td>Free</td><td>Family pictures, framed like prints</td></tr>
+     </tbody></table></div>
+   <p>The free sources cover most of what people actually hang. The paid ones mostly save you the
+   cropping and sizing, which is covered below. If the Art Store is the only reason you pay Samsung
+   every month, see <a href="/articles/samsung-art-store-alternative">alternatives to the Samsung
+   Art Store</a>.</p>"""),
    ("What 'public domain' actually means here", """<p>A work is in the public domain when its
    copyright has expired — in most of the world, the author's life plus 70 years. For paintings that
    generally means anything before roughly the 1900s is free to use. The museum's <em>photograph</em>
    of the painting is a separate question, but major institutions have explicitly released their
    scans: the Met, Rijksmuseum, Art Institute of Chicago and Getty all publish open-access images
    precisely so people can use them.</p>"""),
-   ("The sources worth using", """<ul>
+   ("Free Frame TV art: the sources worth using", """<ul>
      <li><strong>Wikimedia Commons</strong> — the broadest collection, and where most other sites
      source from. Search the work, then take the largest resolution offered.</li>
      <li><strong>The Met's Open Access collection</strong> — roughly 490,000 images released under
@@ -361,7 +375,7 @@ digitise them, and nothing stops you putting those on a television.""",
      <li><strong>NASA image library</strong> — not art exactly, but free of copyright and
      spectacular on a large panel.</li>
    </ul>"""),
-   ("Getting the resolution right", """<p>A 4K panel is 3840×2160. Anything smaller gets upscaled,
+   ("Sizing Frame TV art: resolution and aspect ratio", """<p>A 4K panel is 3840×2160. Anything smaller gets upscaled,
    and brush texture is the first thing to go. Aim for at least 1920 pixels on the long edge, and
    prefer 3840 where the museum offers it.</p>
    <p>Aspect ratio is the harder problem. Almost no painting is 16:9. You have three options: crop
@@ -369,16 +383,24 @@ digitise them, and nothing stops you putting those on a television.""",
    painting inside a border so the full work is visible and the leftover screen becomes mount board.
    Matting is what a real framer does, and it is the only one of the three that does not damage the
    picture.</p>"""),
-   ("Doing it without a Frame TV", """<p>None of this needs Samsung hardware. Any Google TV or
+   ("Seasonal and Christmas Frame TV art", """<p>Seasonal art is the most-bought category in
+   the print shops, and the easiest to source free: winter landscapes, snow scenes and nativity
+   paintings from the 1600s to the 1800s are all public domain. For a full list of free festive
+   works and how to rotate them through December, see <a href="/articles/christmas-art-for-tv">Christmas
+   art for your TV</a>.</p>"""),
+   ("Displaying Frame TV artwork without a Frame TV", """<p>None of this needs Samsung hardware. Any Google TV or
    Android TV can display the same files — the difference is that The Frame has a matte anti-glare
    panel and a physical bezel, while a standard TV is glossy and black-rimmed. You can close most of
    that gap in software by matting the image and dropping the backlight to 25–35%, which is the
    single biggest factor in whether a screen reads as a print.</p>
    <p><a href="/">Art Frame TV</a> does exactly this on Google TV and Android TV: it mats the image
    with a real bevelled passe-partout, and ships 30 images including seven public-domain
-   masterworks, free, with no subscription.</p>"""),
+   masterworks, free, with no subscription. To go further and put a physical frame around an
+   ordinary TV, see the <a href="/articles/diy-frame-tv">DIY Frame TV guide</a>.</p>"""),
   ],
   faq=[
+   ("Where can I get Frame TV artwork?",
+    "From the Samsung Art Store (a subscription), independent print shops that sell images pre-sized for the Frame, or free from museum open-access collections such as the Met, the Rijksmuseum and Wikimedia Commons. Your own photos work too."),
    ("Is there free art for the Samsung Frame TV?",
     "Yes. The Art Store is a paid subscription, but public-domain works from Wikimedia Commons, the Met, the Rijksmuseum, the Art Institute of Chicago and Getty are free to download and display, and the Frame can show your own uploads."),
    ("What resolution should Frame TV art be?",
