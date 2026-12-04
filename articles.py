@@ -385,8 +385,9 @@ Frame or otherwise.""",
    picture.</p>"""),
    ("Seasonal and Christmas Frame TV art", """<p>Seasonal art is the most-bought category in
    the print shops, and the easiest to source free: winter landscapes, snow scenes and nativity
-   paintings from the 1600s to the 1800s are all public domain. For a full list of free festive
-   works and how to rotate them through December, see <a href="/articles/christmas-art-for-tv">Christmas
+   paintings from the 1600s to the 1800s are all public domain. For twelve free festive paintings
+   and where to download them, see <a href="/articles/christmas-frame-tv-art">free Christmas Frame TV
+   art</a>; for a ready-made Christmas gallery, see <a href="/articles/christmas-art-for-tv">Christmas
    art for your TV</a>.</p>"""),
    ("Displaying Frame TV artwork without a Frame TV", """<p>None of this needs Samsung hardware. Any Google TV or
    Android TV can display the same files — the difference is that The Frame has a matte anti-glare
@@ -1012,7 +1013,8 @@ find them and how to show them well.""",
    </ul>
    <p>Check the licence note on each source page before you download, since a museum's photograph can carry its own terms
    even when the painting is public domain. Our guide to <a href="/articles/free-art-for-frame-tv">free art for your TV</a>
-   lists the best sources.</p>"""),
+   lists the best sources, and our list of <a href="/articles/christmas-frame-tv-art">free Christmas
+   Frame TV art</a> has twelve paintings to start with.</p>"""),
    ("Show them as framed art, not a slideshow", """<p>A winter painting looks best inside a mat and frame, with the TV
    dimmed. Turn the backlight down to about 25 to 35% and use a Warm picture mode, then follow
    <a href="/articles/turn-android-tv-into-art">how to turn your Android TV into art</a>. A warm wood frame suits the
@@ -1035,6 +1037,71 @@ find them and how to show them well.""",
     "Dim the backlight to 25 to 35 percent, use a warm picture mode and put the image inside a mat and frame instead of stretching it."),
    ("Can I show my Christmas photos on Google TV?",
     "Yes. Google Photos in Ambient Mode shows full-screen photos, and Art Frame TV can show them framed with Studio Unlock."),
+  ]),
+ dict(
+  slug="christmas-frame-tv-art",
+  kw="christmas frame tv art", vol=320, kd=0,
+  published="2026-12-04", updated="2026-12-04",
+  title="Free Christmas Frame TV art: 12 public-domain paintings",
+  desc="Free Christmas Frame TV art: 12 public-domain Nativity and snow paintings, where to download them in high resolution, and how to show them on any TV.",
+  intro="""Christmas Frame TV art sells for a few dollars an image on Etsy, but the best festive
+paintings ever made cost nothing. They are centuries old, out of copyright, and the museums that own
+them publish high-resolution scans. Here are twelve that work on a Samsung Frame or any other TV, and
+how to put them on the screen.""",
+  sections=[
+   ("12 free Christmas and winter paintings for your Frame TV", """<div class="table-wrap"><table>
+     <thead><tr><th>Painting</th><th>Artist</th><th>Mood</th></tr></thead>
+     <tbody>
+     <tr><td>Hunters in the Snow (1565)</td><td>Pieter Bruegel the Elder</td><td>Classic winter landscape</td></tr>
+     <tr><td>The Census at Bethlehem (1566)</td><td>Pieter Bruegel the Elder</td><td>Snowy village, Nativity story</td></tr>
+     <tr><td>Winter Landscape with Ice Skaters (c. 1608)</td><td>Hendrick Avercamp</td><td>Busy, cheerful, Dutch frozen river</td></tr>
+     <tr><td>Mystic Nativity (c. 1500)</td><td>Sandro Botticelli</td><td>Angels, gold, traditional</td></tr>
+     <tr><td>Nativity at Night (c. 1490)</td><td>Geertgen tot Sint Jans</td><td>Dark, glowing, candlelit</td></tr>
+     <tr><td>Adoration of the Shepherds (1622)</td><td>Gerard van Honthorst</td><td>Warm candlelight</td></tr>
+     <tr><td>Winter Landscape with Church (1811)</td><td>Caspar David Friedrich</td><td>Quiet, romantic, misty</td></tr>
+     <tr><td>The Magpie (1868–69)</td><td>Claude Monet</td><td>Bright fresh snow, minimal</td></tr>
+     <tr><td>Snow at Louveciennes (1878)</td><td>Alfred Sisley</td><td>Soft, muted, calm</td></tr>
+     <tr><td>Rooftops in the Snow (1878)</td><td>Gustave Caillebotte</td><td>Grey Paris winter</td></tr>
+     <tr><td>The Boulevard Montmartre on a Winter Morning (1897)</td><td>Camille Pissarro</td><td>City street in winter</td></tr>
+     <tr><td>Winter scenes (1800s prints)</td><td>Currier &amp; Ives</td><td>Sleighs and farmhouses, nostalgic</td></tr>
+     </tbody></table></div>
+   <p>The Nativity scenes suit Christmas week; the snow landscapes carry on through January, which is
+   why they are worth the download. For a ready-made selection, the free
+   <a href="/articles/christmas-art-for-tv">Christmas gallery in Art Frame TV</a> includes 20 festive
+   paintings and photographs.</p>"""),
+   ("Where to download them in high resolution", """<p>Search the title on <strong>Wikimedia
+   Commons</strong> first and take the largest file offered. For the best scans go to the owner's
+   open-access collection: the <strong>Rijksmuseum</strong> (Avercamp), the <strong>Met</strong>
+   (Pissarro and Currier &amp; Ives prints) and the <strong>National Gallery, London</strong>
+   (Botticelli, Geertgen). Check the licence line on each page, since a museum's photograph can carry
+   its own terms even when the painting is out of copyright. Our <a href="/articles/free-art-for-frame-tv">Frame
+   TV artwork guide</a> covers the sources in more detail.</p>"""),
+   ("Sizing Christmas art for a Frame TV", """<p>The Frame and most TVs are 3840×2160, a 16:9
+   landscape. Very few of these paintings are 16:9: the Botticelli is nearly square and the Nativity
+   panels are portrait. Cropping a Nativity to fit cuts off the figures, so mat it instead: put the
+   whole painting inside a border and let the rest of the screen become the mount board. A warm cream
+   or deep green mat suits Christmas; a cool white suits the Monet and Sisley snow.</p>"""),
+   ("Putting it on a Samsung Frame TV", """<p>Save the images to your phone, open the SmartThings
+   app, choose your Frame, then Art Mode, and add them from your phone's gallery. The Frame lets you
+   pick a mat style and colour for each image, and you can group them into a collection that rotates.
+   Nothing here needs an Art Store subscription; if that is the only reason you pay it, see
+   <a href="/articles/samsung-art-store-alternative">alternatives to the Samsung Art Store</a>.</p>"""),
+   ("Christmas Frame TV art on any other TV", """<p>You do not need a Samsung Frame. On a Google TV
+   or Android TV, <a href="/">Art Frame TV</a> shows the same paintings in a bevelled passe-partout and
+   a choice of frames, as a screensaver or full-time display. Its free Christmas Gallery switches on from
+   1 December, and Studio Unlock adds festive frames, falling snow and fairy lights. Drop the backlight to
+   25–35% and use a warm picture mode, and a glossy TV reads much more like a print. For an evening
+   alternative, try the <a href="/articles/fireplace-screensaver-for-tv">fireplace screensaver</a>.</p>"""),
+  ],
+  faq=[
+   ("Where can I get free Christmas Frame TV art?",
+    "Public-domain Christmas and winter paintings, such as Bruegel's Hunters in the Snow, Botticelli's Mystic Nativity and Monet's The Magpie, are free to download from Wikimedia Commons and museum open-access collections like the Rijksmuseum, the Met and the National Gallery."),
+   ("What size should Christmas Frame TV art be?",
+    "3840×2160 pixels (16:9) for a 4K Frame. Most paintings are not 16:9, so add a mat around them rather than cropping, especially portrait Nativity scenes."),
+   ("How do I put Christmas art on my Samsung Frame TV?",
+    "Save the images to your phone, open the SmartThings app, select the Frame, go to Art Mode and add them from your gallery. No Art Store subscription is needed for your own images."),
+   ("Can I show Christmas Frame TV art on a TV that is not a Frame?",
+    "Yes. Any Google TV or Android TV can display the same images. Art Frame TV mats and frames them and has a free Christmas gallery."),
   ]),
  dict(
   slug="fireplace-screensaver-for-tv",
