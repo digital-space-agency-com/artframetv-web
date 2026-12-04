@@ -1001,13 +1001,13 @@ Here is what is safe, what is reversible, and what to leave alone.""",
   ]),
  dict(
   slug="christmas-art-for-tv",
-  kw="christmas screensaver for tv", vol=260, kd=2,
+  kw="christmas screensaver", vol=5400, kd=4,
   published="2026-11-22", updated="2026-12-04",
-  title="Free Christmas screensaver and art for your TV (2026)",
-  desc="A free Christmas screensaver for Google TV and Android TV: 20 festive paintings in a frame, falling snow, fairy lights and a crackling fireplace.",
-  intro="""From late November, searches for Christmas art for the TV jump several-fold. You do not need a
-subscription for it: many classic Nativity and winter paintings are in the public domain. Here is where to
-find them and how to show them well.""",
+  title="Free Christmas Screensaver for TV: art, snow and fireplace (2026)",
+  desc="A free Christmas screensaver for your TV: 20 festive paintings in a frame, falling snow, fairy lights and a crackling fireplace, on Google TV and Android TV.",
+  intro="""A Christmas screensaver turns an idle TV into festive art instead of a black rectangle. You do not need
+a subscription or a ten-hour YouTube video for it: a free app can do it on Google TV and Android TV, and many classic
+Nativity and winter paintings are in the public domain. Here is how to set one up and how to make it look its best.""",
   sections=[
    ("The quickest way: a free Christmas gallery", """<p><a href="/">Art Frame TV</a> is free on Google TV and Android TV and
    includes a Christmas Gallery of 20 winter paintings, snowy landscapes and bauble photographs. Install it, open the
@@ -1015,7 +1015,7 @@ find them and how to show them well.""",
    offers to switch for you. No account or subscription is needed.</p>
    <p>Studio Unlock, a one-time purchase, adds festive frames (holly, cranberry, frosted silver and a green garland),
    falling snow and fairy lights.</p>"""),
-   ("Make it your Christmas TV screensaver", """<p>Set Art Frame TV as the TV's screensaver and the Christmas gallery appears
+   ("Set it as your Christmas screensaver", """<p>Set Art Frame TV as the TV's screensaver and the Christmas gallery appears
    by itself whenever the TV is idle, with no YouTube adverts or autoplay. On Google TV the setting is hidden; our
    <a href="/articles/google-tv-screensaver">Google TV screensaver guide</a> shows how. For a cosy evening, switch to the
    free <a href="/articles/fireplace-screensaver-for-tv">fireplace screensaver</a>, a looping log fire with an optional
@@ -1047,6 +1047,10 @@ find them and how to show them well.""",
   faq=[
    ("Is there a free Christmas screensaver for TV?",
     "Yes. Art Frame TV is free on Google TV and Android TV and includes a 20-image Christmas gallery and a fireplace screensaver."),
+   ("Is there a Christmas screensaver with falling snow?",
+    "Yes. Art Frame TV adds falling snow and fairy lights over its Christmas gallery with Studio Unlock, a one-time purchase."),
+   ("Is this a Christmas screensaver for PC or Mac?",
+    "No. Art Frame TV is a screensaver for Google TV and Android TV, including Google TV streamers and Google TV models from Sony, TCL and Hisense."),
    ("Is there free Christmas art for my TV?",
     "Yes. Many Nativity and winter paintings are in the public domain, and Google TV's Art gallery in Ambient Mode is free."),
    ("Where can I download Christmas paintings?",
