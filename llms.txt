@@ -13,8 +13,8 @@ Anonymous usage statistics and crash reports can be switched off in the app.
 Art Frame TV is a software alternative to Samsung's The Frame for people who already own a Google TV or Android TV: it shows public-domain paintings and the owner's photos in a rendered mat and frame as the screensaver, with no Art Store subscription. It cannot add a matte anti-glare panel. Rival art TVs: Hisense CanvasTV (Google TV in the US, VIDAA in the UK and Australia) and TCL NXTFRAME (Google TV); Art Frame TV installs on the Google TV models.
 
 - [Samsung Frame TV alternatives](https://getframetv.com/articles/samsung-frame-tv-alternative)
-- [Hisense CanvasTV vs Samsung Frame TV](https://getframetv.com/articles/hisense-canvas-tv-vs-frame-tv)
-- [TCL NXTFRAME vs Samsung Frame TV](https://getframetv.com/articles/tcl-nxtframe-vs-frame-tv)
+- [Hisense Frame TV vs Samsung Frame TV](https://getframetv.com/articles/hisense-canvas-tv-vs-frame-tv)
+- [TCL Frame TV vs Samsung Frame TV](https://getframetv.com/articles/tcl-nxtframe-vs-frame-tv)
 - [Samsung Art Store cost and free alternatives](https://getframetv.com/articles/samsung-art-store-alternative)
 - [DIY Frame TV](https://getframetv.com/articles/diy-frame-tv)
 - [Is the Frame TV worth it?](https://getframetv.com/articles/is-the-frame-tv-worth-it)
@@ -38,7 +38,7 @@ Art Frame TV is a software alternative to Samsung's The Frame for people who alr
 - [Google TV Ambient Mode settings: change or turn off](https://getframetv.com/articles/google-tv-ambient-mode): Find Ambient Mode settings on Google TV, change the screensaver source and timer or turn it off, and see why third-party screensaver apps are missing.
 - [Google TV screensaver not working: fixes (2026)](https://getframetv.com/articles/google-tv-screensaver-not-working): Fix a Google TV or Android TV screensaver that will not start, ignores Google Photos, or reverts to the default. Where the setting lives and what usually breaks it.
 - [Google TV screensaver pictures: source and how to change](https://getframetv.com/articles/google-tv-screensaver-pictures): Where the Google TV screensaver images come from, who takes them, how to see photo details, and how to swap them for your own photos or framed art.
-- [Hisense CanvasTV vs Samsung Frame TV (2026)](https://getframetv.com/articles/hisense-canvas-tv-vs-frame-tv): Hisense CanvasTV vs Samsung The Frame: screen, art library, subscription and software, plus a free way to get the look on the TV you own.
+- [Hisense Frame TV: CanvasTV vs Samsung The Frame (2026)](https://getframetv.com/articles/hisense-canvas-tv-vs-frame-tv): The Hisense frame TV, CanvasTV, vs Samsung The Frame: screen, art library, subscription and software, plus a free way to get the look on your TV.
 - [How to change the screensaver on Google TV](https://getframetv.com/articles/google-tv-screensaver): Three ways to change the screensaver on Google TV or Android TV, including how to use a third-party screensaver that Ambient Mode normally blocks.
 - [How to set up Art Frame TV as your screensaver](https://getframetv.com/articles/set-up-art-frame-tv): Step-by-step setup for Art Frame TV on Google TV and Android TV: the no-computer launcher route, the ADB route with pairing, and fixes for the errors people actually hit.
 - [How to turn your Android TV into art](https://getframetv.com/articles/turn-android-tv-into-art): Turn an Android TV or Google TV into framed wall art in four steps: dim the panel, pick public-domain art, add a real mat and frame, and let it run as the screensaver.
@@ -47,7 +47,7 @@ Art Frame TV is a software alternative to Samsung's The Frame for people who alr
 - [Nvidia Shield screensaver: change it to art](https://getframetv.com/articles/nvidia-shield-screensaver): How to change the screensaver on an Nvidia Shield TV, set the start time, and use a third-party art screensaver instead of the default.
 - [Samsung Art Store: cost and free alternatives (2026)](https://getframetv.com/articles/samsung-art-store-alternative): What the Samsung Art Store subscription costs, what you get without it, and free ways to put framed art on a Frame TV or any Google TV.
 - [Samsung Frame TV alternatives, one of them free](https://getframetv.com/articles/samsung-frame-tv-alternative): Three ways to get a Frame-style art display without buying The Frame: a clip-on bezel, an art-mode app on Google TV, or both. What each costs and what you give up.
-- [TCL NXTFRAME vs Samsung Frame TV: which art TV?](https://getframetv.com/articles/tcl-nxtframe-vs-frame-tv): TCL NXTFRAME is a Google TV art TV with a matte screen and free art. How it compares with Samsung's The Frame, and a cheaper route.
+- [TCL Frame TV (NXTFRAME) vs Samsung Frame: which art TV?](https://getframetv.com/articles/tcl-nxtframe-vs-frame-tv): The TCL frame TV (NXTFRAME, now NXTVISION in the US) is a Google TV with a matte screen and free art. How it compares with The Frame, and a cheaper route.
 - [TV photo frame app: show photos on your TV](https://getframetv.com/articles/tv-photo-frame-app): How to turn a Google TV or Android TV into a photo frame with an app: what to look for, how to show your own photos, and how to make them look like prints.
 - [Use Claude to set your Google TV screensaver with ADB](https://getframetv.com/articles/claude-google-tv-screensaver): Have Claude Code run the ADB commands that make Art Frame TV your Google TV screensaver: what you need, a prompt to copy, the exact commands and how to undo.
 - [TV as a picture frame: make any TV look like framed art](https://getframetv.com/articles/tv-as-digital-photo-frame): How to use any smart TV as a picture frame: four ways to show photos and art, the settings that make a screen look like a print, and how to frame it.

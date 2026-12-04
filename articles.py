@@ -1608,9 +1608,9 @@ adb shell settings get secure screensaver_components</code></pre>
     # ---- Frame TV alternatives (keyword data: store/seo in the app repo, 2026-12-04) --------
     dict(slug="hisense-canvas-tv-vs-frame-tv", kw="hisense canvas tv", vol=18100, kd=0,
          published="2026-12-04", updated="2026-12-04",
-         title="Hisense CanvasTV vs Samsung Frame TV (2026)",
-         desc="Hisense CanvasTV vs Samsung The Frame: screen, art library, subscription and software, plus a free way to get the look on the TV you own.",
-         intro="""The Hisense CanvasTV is the most direct rival to Samsung's The Frame: a matte-screen TV that hangs flat
+         title="Hisense Frame TV: CanvasTV vs Samsung The Frame (2026)",
+         desc="The Hisense frame TV, CanvasTV, vs Samsung The Frame: screen, art library, subscription and software, plus a free way to get the look on your TV.",
+         intro="""Hisense's frame TV, the CanvasTV, is the most direct rival to Samsung's The Frame: a matte-screen TV that hangs flat
 and shows art when you are not watching. The biggest practical differences are the art library, whether it costs extra,
 and which operating system your region's model runs. If you already own a Google TV, you may not need either.""",
          sections=[
@@ -1644,6 +1644,7 @@ and which operating system your region's model runs. If you already own a Google
    <a href="/articles/diy-frame-tv">making any TV look like a Frame TV</a> covers the settings and the bezel.</p>"""),
          ],
          faq=[
+          ("Does Hisense make a frame TV?", "Yes. Hisense's frame TV is the CanvasTV: a matte-screen TV that mounts flush to the wall, takes magnetic frames and shows art when you are not watching. Hisense launched it in 2024 and added larger sizes in 2025."),
           ("Is the Hisense CanvasTV better than the Samsung Frame?", "It depends on region and budget. In the US the CanvasTV runs Google TV and Hisense says its art needs no subscription. The Frame has the larger curated art library and a motion sensor, but the full Art Store is a subscription."),
           ("Does the Hisense CanvasTV run Google TV?", "In the US, yes, according to Hisense's 2025 spec sheet. In the UK and Australia it runs Hisense's VIDAA system, which does not install Android apps."),
           ("Does the Hisense CanvasTV need an art subscription?", "Hisense's US spec sheet lists over 1,000 artworks with no subscription required. A UK review found a smaller free selection and a paid VIDAA Art tier."),
@@ -1652,16 +1653,17 @@ and which operating system your region's model runs. If you already own a Google
          ]),
     dict(slug="tcl-nxtframe-vs-frame-tv", kw="tcl frame tv", vol=5400, kd=7,
          published="2026-12-04", updated="2026-12-04",
-         title="TCL NXTFRAME vs Samsung Frame TV: which art TV?",
-         desc="TCL NXTFRAME is a Google TV art TV with a matte screen and free art. How it compares with Samsung's The Frame, and a cheaper route.",
+         title="TCL Frame TV (NXTFRAME) vs Samsung Frame: which art TV?",
+         desc="The TCL frame TV (NXTFRAME, now NXTVISION in the US) is a Google TV with a matte screen and free art. How it compares with The Frame, and a cheaper route.",
          intro="""TCL's answer to The Frame is NXTFRAME, a Google TV with a matte, anti-glare screen, a flush wall mount and a
-free art collection. Because it runs Google TV, it is also the art TV that works best with Android art apps. Here is how it
+free art collection. TCL's US site now sells its frame TVs under the NXTVISION name; elsewhere, and on many retailer
+listings, they are still NXTFRAME. Because they run Google TV, they are also the art TVs that work best with Android art apps. Here is how it
 compares, and what you can do if you do not want a new TV.""",
          sections=[
           ("The short answer", """<p>NXTFRAME suits someone who wants Google TV and a matte art TV without an art
    subscription. The Frame suits someone who wants Samsung's larger curated catalogue and its motion sensor and does not mind
    paying for the Art Store. Both cost more than an ordinary TV of the same size.</p>"""),
-          ("What NXTFRAME includes", """<ul>
+          ("What the TCL frame TV includes", """<ul>
      <li><strong>Google TV.</strong> The full Google Play Store, so art and screensaver apps install as normal.</li>
      <li><strong>Ultra matte anti-glare screen</strong> and a <strong>flush wall mount included</strong>, according to TCL's US listing.</li>
      <li><strong>Free art.</strong> At launch in 2024, TCL said the whole collection, a few hundred works plus animated scenes
@@ -1689,6 +1691,7 @@ compares, and what you can do if you do not want a new TV.""",
    <a href="/articles/samsung-frame-tv-alternative">all the Frame TV alternatives</a>.</p>"""),
          ],
          faq=[
+          ("Does TCL make a frame TV?", "Yes. TCL's frame TV is sold as NXTFRAME, and in the US now as NXTVISION: a Google TV with a matte anti-glare screen, a flush wall mount, magnetic frames and a free art collection."),
           ("Is TCL NXTFRAME a good alternative to the Samsung Frame?", "Yes, if you want Google TV and free art. It has a matte anti-glare screen and a flush mount like The Frame. The Frame has the longer track record and a larger curated art store."),
           ("Does TCL NXTFRAME run Google TV?", "Yes. TCL sells it as a Google TV, so apps from Google Play, including art apps, install on it."),
           ("Is the art on TCL NXTFRAME free?", "At launch TCL said its whole art collection was free, unlike Samsung's subscription Art Store. Check the current model's listing."),
