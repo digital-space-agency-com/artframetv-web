@@ -390,14 +390,15 @@ digitise them, and nothing stops you putting those on a television.""",
   ]),
  dict(
   slug="tv-as-digital-photo-frame",
-  kw="digital photo frame app for tv", vol=140, kd=16,
-  title="Use your TV as a digital picture frame",
-  desc="Four ways to use a smart TV as a digital picture frame, what each one costs you in picture quality, and the TV settings that make a screen look like a print.",
-  intro="""A television is a far better digital photo frame than most digital photo frames — it
-is bigger, it is already on the wall, and it is already paid for. What stops it looking like one is
-usually brightness and framing, not resolution.""",
+  kw="tv as a picture frame", vol=33100, kd=22,
+  updated="2026-12-04",
+  title="TV as a picture frame: make any TV look like framed art",
+  desc="How to use any smart TV as a picture frame: four ways to show photos and art, the settings that make a screen look like a print, and how to frame it.",
+  intro="""Using your TV as a picture frame makes more sense than buying a digital photo frame.
+A television is bigger, it is already on the wall, and it is already paid for. What stops it looking
+like a framed picture is usually brightness and framing, not resolution.""",
   sections=[
-   ("The four approaches", """<ol>
+   ("Four ways to use a TV as a picture frame", """<ol>
      <li><strong>The TV's built-in ambient mode.</strong> Easiest, no installation. Google TV and
      most manufacturer skins have one. Limited to the sources the maker allows, and generally
      requires a connection.</li>
@@ -425,12 +426,26 @@ usually brightness and framing, not resolution.""",
    <p>The third option is to treat the leftover area as mount board rather than dead space — a
    passe-partout, the way a framer would. A bevelled mat with a visible cut edge, slightly wider at
    the bottom than the top, is what makes the eye read "framed print" instead of "letterbox".</p>"""),
+   ("Adding a real frame around the TV", """<p>The picture on screen does most of the work, but a
+   physical frame finishes it. Clip-on and magnetic bezels are sold for most TV sizes, and a
+   wall-mounted TV sitting flush against the wall reads far more like a picture than one on a stand.
+   Hide the cables, too: a black wire running down the wall gives the game away faster than the screen
+   does. The <a href="/articles/diy-frame-tv">DIY Frame TV guide</a> covers bezels, mounts and cable
+   routing.</p>
+   <p>This is the same effect Samsung sells as The Frame, and Hisense and TCL now sell as their own
+   art TVs. You do not need a new television to get it. The
+   <a href="/articles/samsung-frame-tv-alternative">Samsung Frame TV alternatives</a> compare the
+   options, from buying an art TV to adding an app to the TV you have.</p>"""),
    ("Burn-in, if you have an OLED", """<p>A static image held for hours is the one thing OLED panels
    genuinely dislike. Any app you use for this should either move the image slightly over time or
    change it often enough that no edge sits on the same pixels. Combined with a low backlight — which
    you want anyway — the risk is small.</p>"""),
   ],
   faq=[
+   ("Can I use my TV as a picture frame?",
+    "Yes. Most smart TVs can show photos or art when idle, through an ambient mode, a picture frame app or a USB slideshow. Lower the backlight and mat the image, and it reads as a framed print."),
+   ("Do I need a Samsung Frame TV to use my TV as a picture frame?",
+    "No. The Frame does it out of the box, but any Google TV or Android TV can do the same with an art app, and a clip-on bezel adds the physical frame."),
    ("Can I use my LG TV as a photo frame?",
     "Yes. Any smart TV that can run a photo app or screensaver can show photos, though LG webOS lacks Google TV's Ambient mode, so check what your model offers."),
    ("Can I use my Samsung TV as a photo frame?",
@@ -800,7 +815,7 @@ show your own photos on a Google TV or Android TV, and how to make them look lik
    purchase. Nothing renews.</p>"""),
    ("Make the photos look like prints", """<p>Whatever app you use, three TV settings matter more than the app. Turn the
    backlight down to about 25 to 35%, switch the picture mode to Warm or Filmmaker Mode, and avoid stretching photos to
-   16:9. The full list is in <a href="/articles/tv-as-digital-photo-frame">how to use your TV as a digital picture frame</a>.</p>"""),
+   16:9. The full list is in <a href="/articles/tv-as-digital-photo-frame">how to use your TV as a picture frame</a>.</p>"""),
    ("Set it up as the screensaver", """<p>On Android TV, pick the app under <strong>Settings → Device Preferences → Screen
    saver</strong>. Google TV hides third-party screensavers behind Ambient Mode, so it needs one extra step. The
    <a href="/articles/set-up-art-frame-tv">setup guide</a> covers both routes.</p>"""),
