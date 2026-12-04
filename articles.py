@@ -339,11 +339,12 @@ silently fail to appear.""",
   kw="frame tv artwork", vol=3600, kd=0,
   updated="2026-12-04",
   title="Frame TV artwork: free art for the Samsung Frame and any TV",
-  desc="Where to get Frame TV artwork: free public-domain art, the Art Store and paid prints compared, plus the sizes and settings that make any TV look framed.",
+  desc="Where to get Samsung Frame TV art: free public-domain artwork, the Art Store and paid prints compared, how to upload it, and how to show it on any TV.",
   intro="""Frame TV artwork does not have to come from Samsung's Art Store, which is a
 subscription. Millions of works are in the public domain and available as high-resolution files from
 museums that paid to digitise them, and nothing stops you putting those on a television, a Samsung
-Frame or otherwise.""",
+Frame or otherwise. This guide covers where to find art for a Samsung Frame TV, how to get it on the
+screen, and how to do the same on any other TV.""",
   sections=[
    ("Where Frame TV artwork comes from", """<div class="table-wrap"><table>
      <thead><tr><th>Source</th><th>Cost</th><th>Good for</th></tr></thead>
@@ -375,7 +376,7 @@ Frame or otherwise.""",
      <li><strong>NASA image library</strong> — not art exactly, but free of copyright and
      spectacular on a large panel.</li>
    </ul>"""),
-   ("Sizing Frame TV art: resolution and aspect ratio", """<p>A 4K panel is 3840×2160. Anything smaller gets upscaled,
+   ("Sizing Samsung Frame TV art: resolution and aspect ratio", """<p>A 4K panel is 3840×2160. Anything smaller gets upscaled,
    and brush texture is the first thing to go. Aim for at least 1920 pixels on the long edge, and
    prefer 3840 where the museum offers it.</p>
    <p>Aspect ratio is the harder problem. Almost no painting is 16:9. You have three options: crop
@@ -383,6 +384,17 @@ Frame or otherwise.""",
    painting inside a border so the full work is visible and the leftover screen becomes mount board.
    Matting is what a real framer does, and it is the only one of the three that does not damage the
    picture.</p>"""),
+   ("How to put art on a Samsung Frame TV", """<ol>
+     <li><strong>From your phone.</strong> Save the images, open the SmartThings app, select the
+     Frame, open Art Mode and add them from your gallery. This is the easiest route for most people.</li>
+     <li><strong>From a USB stick.</strong> Copy the files to a USB drive, plug it into the Frame and
+     import them from the Art Mode menu.</li>
+     <li><strong>From the Art Store.</strong> Samsung's own catalogue, included with the subscription,
+     already sized for the screen.</li>
+   </ol>
+   <p>For your own uploads, the Frame lets you choose a mat style and colour per image and group them
+   into a collection that rotates on a timer. Images at 3840×2160 avoid any extra cropping. None of
+   this needs the subscription: Samsung Frame TV art you download yourself displays the same way.</p>"""),
    ("Seasonal and Christmas Frame TV art", """<p>Seasonal art is the most-bought category in
    the print shops, and the easiest to source free: winter landscapes, snow scenes and nativity
    paintings from the 1600s to the 1800s are all public domain. For twelve free festive paintings
@@ -402,6 +414,10 @@ Frame or otherwise.""",
   faq=[
    ("Where can I get Frame TV artwork?",
     "From the Samsung Art Store (a subscription), independent print shops that sell images pre-sized for the Frame, or free from museum open-access collections such as the Met, the Rijksmuseum and Wikimedia Commons. Your own photos work too."),
+   ("What is the best art for a Samsung Frame TV?",
+    "Paintings with mid to dark tones read most like a real print: landscapes, still lifes and Impressionist work. Very bright, high-contrast images give the game away. Show them in a mat, with the brightness turned down."),
+   ("How do I upload my own art to a Samsung Frame TV?",
+    "Save the images to your phone, open the SmartThings app, select the Frame, go to Art Mode and add them from your gallery. You can also import from a USB stick."),
    ("Is there free art for the Samsung Frame TV?",
     "Yes. The Art Store is a paid subscription, but public-domain works from Wikimedia Commons, the Met, the Rijksmuseum, the Art Institute of Chicago and Getty are free to download and display, and the Frame can show your own uploads."),
    ("What resolution should Frame TV art be?",
