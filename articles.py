@@ -556,6 +556,7 @@ are small enough that most people never consciously notice them.""",
  dict(
   slug="art-mode-without-a-frame-tv",
   kw="art mode tv", vol=260, kd=12,
+  updated="2026-12-04",
   title="Art mode without a Frame TV: how to get it",
   desc="What Samsung's The Frame actually gives you, which parts are hardware and which are software, and how close an ordinary Google TV can get.",
   intro="""The Frame made art mode mainstream, and it is a genuinely good product. But a lot of
@@ -571,7 +572,8 @@ already own. Here is an honest split.""",
      <li><strong>The flush wall mount.</strong> The Frame sits almost flat against the wall. A
      standard slim mount gets reasonably close.</li>
      <li><strong>The brightness and motion sensor.</strong> Dims to suit the room and turns off when
-     nobody is there. Some non-Samsung sets have equivalents.</li>
+     nobody is there. Some non-Samsung sets have equivalents. Our
+     <a href="/articles/samsung-frame-tv-art-mode">Samsung Frame Art Mode guide</a> covers these settings.</li>
    </ul>"""),
    ("What is just software", """<ul>
      <li><strong>Displaying art when idle.</strong> Every Google TV can do this.</li>
@@ -1120,6 +1122,73 @@ how to put them on the screen.""",
     "Yes. Any Google TV or Android TV can display the same images. Art Frame TV mats and frames them and has a free Christmas gallery."),
   ]),
  dict(
+  slug="samsung-frame-tv-art-mode",
+  kw="samsung frame tv art mode", vol=1300, kd=15,
+  published="2026-12-04", updated="2026-12-04",
+  title="Samsung Frame TV Art Mode: how to use it, settings and fixes",
+  desc="How Samsung Frame TV Art Mode works: turning it on, the brightness, colour and sleep settings that make art look real, and why Art Mode keeps turning off.",
+  intro="""Art Mode is what makes the Samsung Frame a Frame: when you are not watching, it shows a
+painting instead of a black rectangle. It is easy to switch on and easy to get wrong. Left at its
+defaults, Art Mode tends to look too bright, too cool and too obviously a screen. Here is how to use it,
+the settings that matter, and what to check when it misbehaves.""",
+  sections=[
+   ("How to turn on Art Mode", """<p>On the Frame, a <strong>short press of the power button</strong>
+   on the remote switches between TV and Art Mode. A long press turns the TV fully off. If the TV is
+   fully off, a short press usually brings it back to TV mode, and a second short press goes to Art Mode.</p>
+   <p>You can also switch from the <strong>SmartThings app</strong>: select the Frame and use the Art Mode
+   control. The app is the easier place to change Art Mode settings and to add your own images.</p>"""),
+   ("Samsung Frame Art Mode settings that matter", """<ul>
+     <li><strong>Brightness.</strong> Art Mode has its own brightness, separate from the TV picture.
+     Turn it well down. Paper does not glow, and most people find the default far too bright.</li>
+     <li><strong>Colour tone.</strong> Move it warmer. A slightly warm white reads as paper; a cool
+     one reads as a screen.</li>
+     <li><strong>Mat style and colour.</strong> Set per image. A mat is the single biggest step from
+     "TV showing a picture" to "framed print".</li>
+     <li><strong>Sleep timer and sensors.</strong> Depending on the model year, the Frame can switch
+     Art Mode off after a set time, when the room goes dark, or when nobody has moved nearby. These
+     save power but are the usual reason Art Mode seems to stop by itself.</li>
+     <li><strong>Slideshow.</strong> Group images into a collection and set how often they change.</li>
+   </ul>
+   <p>Exact menu names vary between model years, so if a setting is not where you expect, look in the
+   Art Mode section of the SmartThings app first.</p>"""),
+   ("What to show in Art Mode", """<p>Mid to dark paintings with texture look most convincing:
+   landscapes, still lifes and Impressionist work. Bright, high-contrast photographs give the game
+   away. The Art Store is a subscription, but your own uploads and public-domain paintings work in
+   Art Mode without it; see <a href="/articles/free-art-for-frame-tv">Frame TV artwork: free art for the
+   Samsung Frame</a>, and for December, <a href="/articles/christmas-frame-tv-art">free Christmas Frame
+   TV art</a>.</p>"""),
+   ("Art Mode keeps turning off, or will not appear", """<ul>
+     <li><strong>It turns off after a while.</strong> Check the sleep timer and any night or
+     motion-based setting in Art Mode settings. A dark room or an empty room can switch it off by
+     design.</li>
+     <li><strong>The power button turns the TV off instead.</strong> You are pressing too long. A
+     short tap toggles Art Mode; holding the button powers the TV down.</li>
+     <li><strong>Art Mode is missing.</strong> Make sure the TV is a Frame (or another Samsung model
+     that lists Art Mode in its specifications) and that its software is up to date.</li>
+     <li><strong>Art looks washed out or glowing.</strong> Lower Art Mode brightness, warm the colour
+     tone and add a mat.</li>
+   </ul>"""),
+   ("Art Mode on a TV that is not a Frame", """<p>Art Mode is a Samsung feature. On Google TV
+   and Android TV there is no built-in equivalent, but the software half of it is easy to reproduce:
+   <a href="/">Art Frame TV</a> shows paintings and your photos in a bevelled mat and frame, as a
+   screensaver or full-time display, with 30 artworks free. What you cannot copy in software is the
+   Frame's matte panel; see <a href="/articles/art-mode-without-a-frame-tv">art mode without a Frame
+   TV</a> for the honest split, and <a href="/articles/which-tvs-have-art-mode">which TVs have art
+   mode</a> if you are still choosing a TV.</p>"""),
+  ],
+  faq=[
+   ("How do I turn on Art Mode on a Samsung Frame TV?",
+    "With the TV on, give the power button on the remote a short press. That toggles between TV and Art Mode. A long press turns the TV fully off. You can also switch from the SmartThings app."),
+   ("Why does my Frame TV Art Mode keep turning off?",
+    "Usually a sleep timer, or a night or motion-based setting that turns Art Mode off when the room is dark or empty. Check Art Mode settings in the SmartThings app or on the TV."),
+   ("What are the best Art Mode settings on the Frame?",
+    "Low Art Mode brightness, a warmer colour tone, and a mat around each image. Together they make the screen read as a print rather than a display."),
+   ("Do I need the Art Store to use Art Mode?",
+    "No. Art Mode shows your own uploaded images and free public-domain paintings without a subscription. The Art Store adds Samsung's paid catalogue."),
+   ("Can I get Art Mode on a non-Samsung TV?",
+    "Not as a built-in feature, but on Google TV and Android TV an app such as Art Frame TV displays framed art when the TV is idle."),
+  ]),
+ dict(
   slug="fireplace-screensaver-for-tv",
   kw="fireplace screensaver", vol=1600, kd=4,
   published="2026-12-04", updated="2026-12-04",
@@ -1285,7 +1354,7 @@ to show. Work through them in this order.""",
  dict(
   slug="which-tvs-have-art-mode",
   kw="what tvs have art mode", vol=200, kd=10,
-  published="2026-11-22", updated="2026-11-30",
+  published="2026-11-22", updated="2026-12-04",
   title="Which TVs have art mode, and which have free art?",
   desc="Which TVs ship with an art mode, what the art costs, and how to get a similar framed-art look on any Google TV or Android TV for free.",
   intro="""Art mode means the TV shows artwork when idle, ideally with a matte screen and a frame. Only a few TV lines
@@ -1293,7 +1362,8 @@ are built around it, and the art supply is not always free. Here is the short ve
 everyone else.""",
   sections=[
    ("TVs built around an art mode", """<p><strong>Samsung The Frame</strong> is the best known, with a matte display and
-   an Art Store. Other makers sell similar lifestyle TVs, such as Hisense and TCL art-style models. Availability and
+   an Art Store (see <a href="/articles/samsung-frame-tv-art-mode">how Samsung Frame TV Art Mode works</a>).
+   Other makers sell similar lifestyle TVs, such as Hisense and TCL art-style models. Availability and
    features change by year and region, so check the maker's current page before buying.</p>"""),
    ("Is the art free?", """<p>It depends on the maker. Samsung includes some artwork and sells a larger catalogue as a
    subscription. Features differ by model and region, so confirm what your TV includes. Public-domain paintings from
