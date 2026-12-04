@@ -51,6 +51,7 @@
 {"@type":"Question","name":"Why does Start now do nothing on my TCL TV?","acceptedAnswer":{"@type":"Answer","text":"TCL's auto-start manager blocks apps from starting in the background unless they have the AUTO_START permission. Connect with ADB and run adb shell appops set team.dsa.artframetv AUTO_START allow, then press Start now again."}},
 {"@type":"Question","name":"Does it need root, and can I undo it?","acceptedAnswer":{"@type":"Answer","text":"It does not need root. The command only writes a normal secure setting. To undo it, run adb shell settings delete secure screensaver_components, or choose another screensaver in the TV's settings."}}]}
 ]}</script>
+<script src="/analytics.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
