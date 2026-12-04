@@ -942,10 +942,10 @@ Here is what is safe, what is reversible, and what to leave alone.""",
   ]),
  dict(
   slug="christmas-art-for-tv",
-  kw="christmas tv art", vol=90, kd=0,
-  published="2026-11-22", updated="2026-11-30",
-  title="Free Christmas art for your TV (2026)",
-  desc="Free Christmas and winter art for Google TV and Android TV: a 20-image Christmas gallery in a free app, plus public-domain paintings to download.",
+  kw="christmas screensaver for tv", vol=260, kd=2,
+  published="2026-11-22", updated="2026-12-04",
+  title="Free Christmas screensaver and art for your TV (2026)",
+  desc="A free Christmas screensaver for Google TV and Android TV: 20 festive paintings in a frame, falling snow, fairy lights and a crackling fireplace.",
   intro="""From late November, searches for Christmas art for the TV jump several-fold. You do not need a
 subscription for it: many classic Nativity and winter paintings are in the public domain. Here is where to
 find them and how to show them well.""",
@@ -956,6 +956,11 @@ find them and how to show them well.""",
    offers to switch for you. No account or subscription is needed.</p>
    <p>Studio Unlock, a one-time purchase, adds festive frames (holly, cranberry, frosted silver and a green garland),
    falling snow and fairy lights.</p>"""),
+   ("Make it your Christmas TV screensaver", """<p>Set Art Frame TV as the TV's screensaver and the Christmas gallery appears
+   by itself whenever the TV is idle, with no YouTube adverts or autoplay. On Google TV the setting is hidden; our
+   <a href="/articles/google-tv-screensaver">Google TV screensaver guide</a> shows how. For a cosy evening, switch to the
+   free <a href="/articles/fireplace-screensaver-for-tv">fireplace screensaver</a>, a looping log fire with an optional
+   crackle. After Christmas, the <a href="/articles/winter-screensaver-for-tv">winter screensaver</a> keeps the snow.</p>"""),
    ("Classic Christmas and winter paintings", """<p>These works are old enough to be in the public domain, and high-resolution
    scans are published by museums and on Wikimedia Commons:</p>
    <ul>
@@ -980,6 +985,8 @@ find them and how to show them well.""",
    on the TV for the season. The free version has 30 bundled images and no time limit.</p>"""),
   ],
   faq=[
+   ("Is there a free Christmas screensaver for TV?",
+    "Yes. Art Frame TV is free on Google TV and Android TV and includes a 20-image Christmas gallery and a fireplace screensaver."),
    ("Is there free Christmas art for my TV?",
     "Yes. Many Nativity and winter paintings are in the public domain, and Google TV's Art gallery in Ambient Mode is free."),
    ("Where can I download Christmas paintings?",
@@ -988,6 +995,94 @@ find them and how to show them well.""",
     "Dim the backlight to 25 to 35 percent, use a warm picture mode and put the image inside a mat and frame instead of stretching it."),
    ("Can I show my Christmas photos on Google TV?",
     "Yes. Google Photos in Ambient Mode shows full-screen photos, and Art Frame TV can show them framed with Studio Unlock."),
+  ]),
+ dict(
+  slug="fireplace-screensaver-for-tv",
+  kw="fireplace screensaver", vol=1600, kd=4,
+  published="2026-12-04", updated="2026-12-04",
+  title="Fireplace screensaver for TV: free on Google TV",
+  desc="A free crackling fireplace screensaver for Google TV and Android TV. A looping log fire with optional crackle sound, no YouTube video and no adverts.",
+  intro="""A log fire on the TV is the easiest way to make a room feel warm in winter. Most people put an
+eight-hour YouTube video on, which works until the adverts or the next autoplay start. On Google TV and Android TV
+you can make the fire the screensaver instead, so it appears by itself whenever the TV is idle.""",
+  sections=[
+   ("The quickest way: a free fireplace screensaver", """<p><a href="/">Art Frame TV</a> is free on Google TV and Android TV and
+   includes a <strong>fireplace screensaver</strong>: a real brick fireplace with burning logs, filmed and looped so the
+   join cannot be seen, with an optional crackle. It is free for everyone, with no account and no adverts.</p>
+   <ol>
+     <li>Install Art Frame TV from Google Play on the TV.</li>
+     <li>Open the app and press the remote's centre button to open the Studio.</li>
+     <li>Choose <strong>Fireplace</strong> at the top of the Studio, and turn the crackle sound on or off.</li>
+   </ol>
+   <p>From 1 December to 5 January the app also offers to switch to the fireplace for you.</p>"""),
+   ("Make it start by itself when the TV is idle", """<p>To have the fire appear without opening an app, set Art Frame TV as
+   the TV's screensaver. On most Android TV devices choose <strong>Settings → Device Preferences → Screen saver</strong> and
+   pick Art Frame TV. Google TV hides this list, so follow our
+   <a href="/articles/google-tv-screensaver">Google TV screensaver guide</a> to set it.</p>"""),
+   ("Fireplace screensaver or YouTube yule log?", """<p>YouTube has thousands of fireplace and yule log videos, and on
+   most TVs they are the default choice. They have three drawbacks: adverts can interrupt the fire, autoplay moves on to
+   something else, and the TV's own screensaver can cover the video after a while. A screensaver app has none of these,
+   and runs for as long as the TV is on. YouTube is still the better choice if you want Christmas music with the fire.</p>"""),
+   ("Get the look right", """<ul>
+     <li>Turn the backlight down to about 30 to 50% and use a Warm or Movie picture mode, so the flames look orange,
+     not white.</li>
+     <li>Switch off motion smoothing, which can make flames look artificial.</li>
+     <li>Keep the crackle low: it should fill a quiet room, not compete with conversation.</li>
+     <li>On an OLED TV, do not leave any single still image on for hours. The moving fire is gentler on the panel than a
+     still picture.</li>
+   </ul>"""),
+   ("Combine it with Christmas art", """<p>For the rest of the day, switch back to framed art. The free
+   <a href="/articles/christmas-art-for-tv">Christmas gallery</a> has 20 winter paintings, and
+   <a href="/articles/winter-screensaver-for-tv">winter screensavers</a> add falling snow.</p>"""),
+  ],
+  faq=[
+   ("Is there a free fireplace screensaver for Google TV?",
+    "Yes. Art Frame TV includes a looping fireplace with optional crackle sound, free for everyone, on Google TV and Android TV."),
+   ("Can I set a fireplace as my TV screensaver?",
+    "Yes. Choose Fireplace in Art Frame TV, then set Art Frame TV as the screensaver in the TV's settings, or over ADB on Google TV."),
+   ("Does the fireplace screensaver have sound?",
+    "Yes, a gentle crackle that you can turn off in the Studio."),
+   ("Will a fireplace screensaver burn in my OLED TV?",
+    "A moving fire is much gentler than a static image, but turn the brightness down and let the TV switch off when nobody is watching."),
+   ("Is this better than a YouTube fireplace video?",
+    "It has no adverts or autoplay and starts by itself when the TV is idle. A YouTube video is better if you want music with the fire."),
+  ]),
+ dict(
+  slug="winter-screensaver-for-tv",
+  kw="winter screensaver", vol=1900, kd=3,
+  published="2026-12-04", updated="2026-12-04",
+  title="Winter screensaver for TV: snow, art and a fire",
+  desc="Free winter screensavers for Google TV and Android TV: snowy paintings, falling snow, fairy lights and a crackling fireplace for the idle screen.",
+  intro="""Searches for winter screensavers rise from November and stay high until February, long after the Christmas
+decorations come down. On Google TV and Android TV you can turn the idle screen into a winter scene that lasts the whole
+season, not only December.""",
+  sections=[
+   ("Snowy paintings in a frame", """<p><a href="/">Art Frame TV</a> is free on Google TV and Android TV. Its Christmas Gallery has 20
+   winter paintings, snowy landscapes and bauble photographs, shown inside a mat and frame like a real picture. Many
+   are winter scenes rather than Christmas ones, so they still suit January. You can also add your own snow photos from
+   Google Photos.</p>"""),
+   ("Falling snow and fairy lights", """<p>With Studio Unlock, a one-time purchase, Art Frame TV adds gently falling snow over the
+   artwork and a string of fairy lights along the frame. Both are subtle enough to leave on all evening. Turn them on in the
+   Studio with your remote.</p>"""),
+   ("A crackling fireplace", """<p>For a cosy winter evening, choose the free
+   <a href="/articles/fireplace-screensaver-for-tv">fireplace screensaver</a>: a looping log fire with an optional
+   crackle.</p>"""),
+   ("Make it the TV's screensaver", """<p>Set Art Frame TV as the screensaver so the winter scene starts by itself when
+   the TV is idle. Our <a href="/articles/google-tv-screensaver">Google TV screensaver guide</a> shows how, including on
+   Google TV, which hides the setting.</p>"""),
+   ("Free winter paintings to download", """<p>Hunters in the Snow by Pieter Bruegel the Elder, Monet's The Magpie and
+   Snow at Argenteuil, and Caspar David Friedrich's winter landscapes are all in the public domain. See
+   <a href="/articles/free-art-for-frame-tv">free art for your TV</a> for the best sources.</p>"""),
+  ],
+  faq=[
+   ("Is there a free winter screensaver for Google TV?",
+    "Yes. Art Frame TV is free and includes winter paintings and a fireplace. Falling snow and fairy lights come with Studio Unlock."),
+   ("Can I add falling snow to my TV screensaver?",
+    "Yes. Art Frame TV's Studio Unlock adds falling snow over the framed artwork."),
+   ("How do I change the screensaver on Google TV?",
+    "Google TV only offers its own Ambient mode in settings. To use another app, set it as the screensaver over ADB, as our Google TV screensaver guide explains."),
+   ("Are winter paintings free to use on my TV?",
+    "Many are in the public domain, such as Bruegel's Hunters in the Snow and Monet's The Magpie. Check the licence note on each source page."),
   ]),
  dict(
   slug="digital-photo-frame-gift-google-tv",
