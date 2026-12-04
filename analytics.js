@@ -1,0 +1,104 @@
+/* Google Analytics 4 for getframetv.com, loaded only after consent.
+ *
+ * Property: artframe-tv (properties/565574749), web stream "getframetv.com website".
+ * Nothing is requested from Google and nothing is stored until the visitor presses Accept.
+ * The choice lives in localStorage under CONSENT_KEY; privacy.html can reset it.
+ * Runs only on the production hostname, so the Firebase mirror and local previews stay out
+ * of the data. */
+(function () {
+  "use strict";
+
+  var MEASUREMENT_ID = "G-XGDTBYNMNG";
+  var CONSENT_KEY = "afv-analytics-consent"; // "granted" | "denied"
+  var HOSTS = ["getframetv.com", "www.getframetv.com"];
+
+  if (HOSTS.indexOf(location.hostname) === -1) return;
+
+  function readChoice() {
+    try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; }
+  }
+  function saveChoice(v) {
+    try { localStorage.setItem(CONSENT_KEY, v); } catch (e) { /* private mode: ask again next visit */ }
+  }
+
+  var loaded = false;
+  function loadGa() {
+    if (loaded) return;
+    loaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    gtag("consent", "default", {
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      analytics_storage: "granted"
+    });
+    gtag("js", new Date());
+    gtag("config", MEASUREMENT_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + MEASUREMENT_ID;
+    document.head.appendChild(s);
+  }
+
+  // Clicks through to Google Play, as their own event so they can be marked as a key event.
+  document.addEventListener("click", function (e) {
+    if (!loaded) return;
+    var a = e.target.closest && e.target.closest('a[href*="play.google.com/store/apps"]');
+    if (!a) return;
+    gtag("event", "play_store_click", {
+      link_url: a.href,
+      link_text: (a.textContent || "").trim().slice(0, 100),
+      page_path: location.pathname
+    });
+  }, true);
+
+  function removeBanner() {
+    var b = document.getElementById("consent-banner");
+    if (b) b.remove();
+  }
+
+  function showBanner() {
+    if (document.getElementById("consent-banner")) return;
+    var b = document.createElement("div");
+    b.id = "consent-banner";
+    b.className = "consent";
+    b.setAttribute("role", "region");
+    b.setAttribute("aria-label", "Analytics consent");
+    b.innerHTML =
+      '<p>May we count visits with Google Analytics? It shows us which guides help. ' +
+      'No ads, no cross-site tracking. <a href="/privacy#website">Details</a></p>' +
+      '<div class="consent-actions">' +
+      '<button type="button" class="btn btn-ghost btn-sm" data-consent="denied">No thanks</button>' +
+      '<button type="button" class="btn btn-primary btn-sm" data-consent="granted">Accept</button>' +
+      '</div>';
+    b.addEventListener("click", function (e) {
+      var v = e.target.getAttribute && e.target.getAttribute("data-consent");
+      if (!v) return;
+      saveChoice(v);
+      removeBanner();
+      if (v !== "granted") return;
+      if (loaded) window.gtag("consent", "update", { analytics_storage: "granted" });
+      else loadGa();
+    });
+    document.body.appendChild(b);
+  }
+
+  // Lets privacy.html offer "change my choice".
+  window.afvResetConsent = function () {
+    try { localStorage.removeItem(CONSENT_KEY); } catch (e) { /* ignore */ }
+    if (loaded) {
+      // gtag cannot be unloaded from a running page; stop storage now, reload finishes the job.
+      window.gtag("consent", "update", { analytics_storage: "denied" });
+    }
+    showBanner();
+  };
+
+  var choice = readChoice();
+  if (choice === "granted") {
+    loadGa();
+  } else if (choice !== "denied") {
+    if (document.body) showBanner();
+    else document.addEventListener("DOMContentLoaded", showBanner);
+  }
+})();
