@@ -8,7 +8,7 @@
 (function () {
   "use strict";
 
-  var MEASUREMENT_ID = "G-XGDTBYNMNG";
+  var MEASUREMENT_ID = "G-D77M2K9DEJ";
   var CONSENT_KEY = "afv-analytics-consent"; // "granted" | "denied"
   var HOSTS = ["getframetv.com", "www.getframetv.com"];
 
