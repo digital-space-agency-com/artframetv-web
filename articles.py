@@ -1284,7 +1284,8 @@ you can make the fire the screensaver instead, so it appears by itself whenever 
    </ul>"""),
    ("Combine it with Christmas art", """<p>For the rest of the day, switch back to framed art. The free
    <a href="/articles/christmas-art-for-tv">Christmas gallery</a> has 20 winter paintings, and
-   <a href="/articles/winter-screensaver-for-tv">winter screensavers</a> add falling snow.</p>"""),
+   <a href="/articles/winter-screensaver-for-tv">winter screensavers</a> add falling snow. On New Year's Eve, the
+   <a href="/articles/new-year-screensaver-for-tv">New Year countdown</a> can count down to midnight over the fire.</p>"""),
   ],
   faq=[
    ("Is there a free fireplace screensaver for Google TV?",
@@ -1317,7 +1318,8 @@ season, not only December.""",
    Studio with your remote.</p>"""),
    ("A crackling fireplace", """<p>For a cosy winter evening, choose the free
    <a href="/articles/fireplace-screensaver-for-tv">fireplace screensaver</a>: a looping log fire with an optional
-   crackle.</p>"""),
+   crackle. On New Year's Eve, switch to the free
+   <a href="/articles/new-year-screensaver-for-tv">New Year countdown screensaver</a>.</p>"""),
    ("Make it the TV's screensaver", """<p>Set Art Frame TV as the screensaver so the winter scene starts by itself when
    the TV is idle. Our <a href="/articles/google-tv-screensaver">Google TV screensaver guide</a> shows how, including on
    Google TV, which hides the setting.</p>"""),
@@ -1334,6 +1336,58 @@ season, not only December.""",
     "Google TV only offers its own Ambient mode in settings. To use another app, set it as the screensaver over ADB, as our Google TV screensaver guide explains."),
    ("Are winter paintings free to use on my TV?",
     "Many are in the public domain, such as Bruegel's Hunters in the Snow and Monet's The Magpie. Check the licence note on each source page."),
+  ]),
+ dict(
+  slug="new-year-screensaver-for-tv",
+  kw="new year screensaver", vol=260, kd=0,
+  published="2026-12-04", updated="2026-12-04",
+  title="New Year screensaver for TV: a free countdown to midnight",
+  desc="A free New Year's Eve countdown screensaver for Google TV and Android TV. It counts down to midnight over fireworks or a crackling fire, then wishes everyone a Happy New Year.",
+  intro="""On New Year's Eve most people find a countdown video on YouTube a few minutes before midnight and hope it
+is in sync with their time zone. On Google TV and Android TV you can make the countdown the screensaver instead: it runs
+all evening, counts to your own local midnight and needs nobody to press play.""",
+  sections=[
+   ("A free New Year countdown screensaver", """<p><a href="/">Art Frame TV</a> is free on Google TV and Android TV and
+   includes a <strong>New Year countdown</strong>. Elegant gold-and-ivory numbers count the days, hours, minutes and
+   seconds to midnight over a looping fireworks film. In the last minute only the seconds remain, large enough to read
+   across the room. At midnight it shows <strong>Happy New Year</strong> and the new year for 30 minutes, then goes back
+   to your art. It is free for everyone, with no account and no adverts.</p>
+   <ol>
+     <li>Install Art Frame TV from Google Play on the TV.</li>
+     <li>Open the app and press the remote's centre button to open the Studio.</li>
+     <li>Choose <strong>New Year countdown</strong>.</li>
+   </ol>
+   <p>The countdown is available throughout December. From 26 to 31 December the app also offers to switch to it for
+   you.</p>"""),
+   ("Counting down over the fireplace", """<p>Staying in? Turn on <strong>Countdown over the fireplace</strong> and the
+   numbers sit above the crackling log fire from our <a href="/articles/fireplace-screensaver-for-tv">fireplace
+   screensaver</a> instead of the fireworks, with the crackle sound if you want it.</p>"""),
+   ("Set it from your phone", """<p>If you are hosting, you do not need to find the remote. Open the app's phone page
+   from the code shown in the Studio and pick the countdown there, with or without the fireplace. The TV switches
+   straight away.</p>"""),
+   ("Make it start by itself", """<p>Set Art Frame TV as the TV's screensaver and the countdown appears whenever the TV
+   is idle, so it is already running when guests arrive. On most Android TV devices choose <strong>Settings → Device
+   Preferences → Screen saver</strong>. Google TV hides this list, so follow our
+   <a href="/articles/google-tv-screensaver">Google TV screensaver guide</a>.</p>"""),
+   ("Countdown screensaver or YouTube countdown video?", """<p>A YouTube countdown is set to one time zone, often
+   New York or London, and it only works if you start it at the right moment. Adverts can also land at the worst
+   time. A screensaver counts to midnight on your TV's own clock, wherever you are, and runs all evening. YouTube is
+   still the better choice if you want the Times Square broadcast or music with the countdown.</p>"""),
+   ("Gentle on OLED TVs", """<p>The numbers move to a slightly different spot every minute and the fireworks are
+   always moving, so nothing sits in one place all evening. That matters on OLED panels, which can retain a static
+   image left on for hours.</p>"""),
+  ],
+  faq=[
+   ("Is there a free New Year countdown screensaver for Google TV?",
+    "Yes. Art Frame TV includes a New Year countdown over fireworks or a fireplace, free for everyone, on Google TV and Android TV."),
+   ("Does the countdown use my local time zone?",
+    "Yes. It counts down to midnight on the TV's own clock, so it is right wherever you are."),
+   ("What happens at midnight?",
+    "It shows Happy New Year and the new year for 30 minutes, then goes back to your art or fireplace."),
+   ("Can I show the countdown over a fireplace?",
+    "Yes. Turn on Countdown over the fireplace in the Studio or on the phone page."),
+   ("When is the New Year countdown available?",
+    "Throughout December. From 26 to 31 December the app also offers to switch to it for you."),
   ]),
  dict(
   slug="digital-photo-frame-gift-google-tv",
@@ -2026,6 +2080,41 @@ def slug(text):
     """Stable heading anchor, so the table of contents and the <h2> ids agree."""
     return re.sub(r'[^a-z0-9]+', '-', text.lower()).strip('-')
 
+# Pages that show the festive picture instead of the everyday one.
+FESTIVE = {"christmas-art-for-tv", "christmas-frame-tv-art", "winter-screensaver-for-tv",
+           "new-year-screensaver-for-tv"}
+
+def install_card(slug):
+    """Picture of the app and a Play button, right under the intro."""
+    if slug in FESTIVE:
+        img = "tv-christmas-frame-960.jpg"
+        alt = "Bruegel's Hunters in the Snow on a TV in a green frame with falling snow"
+        note = "Free with a Christmas gallery. The festive frame and snow shown need Studio Unlock."
+    else:
+        img = "tv-framed-art-960.jpg"
+        alt = "Seurat's La Grande Jatte on a TV in a dark walnut frame with a cream mat"
+        note = "Free on Google TV and Android TV. No account, no ads."
+    hint = "" if slug == "install-app-on-google-tv-from-phone" else (
+        '        <p class="install-hint">On a phone or computer? '
+        '<a href="/articles/install-app-on-google-tv-from-phone">Send it to your TV</a>.</p>\n')
+    return f"""    <aside class="install-card" aria-label="Get Art Frame TV">
+      <img src="/images/{img}" width="960" height="540" alt="{html.escape(alt, quote=True)}">
+      <div>
+        <p class="install-title">Art Frame TV</p>
+        <p>{note}</p>
+        <a class="btn btn-primary btn-sm" href="{PLAY}">Get it on Google Play</a>
+{hint}      </div>
+    </aside>
+"""
+
+# Written with a placeholder campaign; tag() swaps in the page it is on, so Play Console
+# can show which guide an install came from.
+PLAY = ("https://play.google.com/store/apps/details?id=team.dsa.artframetv&amp;referrer="
+        "utm_source%3Dgetframetv%26utm_medium%3Dwebsite%26utm_campaign%3Darticle")
+
+def tag(page, campaign):
+    return re.sub(r"utm_campaign%3D(?:article|claude)", "utm_campaign%3D" + campaign, page)
+
 os.makedirs(OUT, exist_ok=True)
 
 for a in ARTICLES:
@@ -2063,6 +2152,7 @@ for a in ARTICLES:
       </div>
     </div>
 
+{install_card(a['slug'])}
     <div class="doc-body">
       <aside class="toc" aria-label="On this page">
         <h4>On this page</h4>
@@ -2096,7 +2186,7 @@ for a in ARTICLES:
 </main>
 """
     page += FOOT
-    open(os.path.join(OUT, a["slug"] + ".html"), "w").write(page)
+    open(os.path.join(OUT, a["slug"] + ".html"), "w").write(tag(page, a["slug"]))
 
 # ---- hub ----------------------------------------------------------------
 cards = "\n".join(f"""        <article class="craft-cell">
@@ -2130,6 +2220,6 @@ hub += f"""
 </main>
 """
 hub += FOOT
-open(os.path.join(OUT, "index.html"), "w").write(hub)
+open(os.path.join(OUT, "index.html"), "w").write(tag(hub, "guides-index"))
 print("\n".join(a["slug"] for a in ARTICLES))
 print("index.html")
