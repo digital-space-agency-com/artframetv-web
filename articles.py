@@ -1284,8 +1284,8 @@ you can make the fire the screensaver instead, so it appears by itself whenever 
    </ul>"""),
    ("Combine it with Christmas art", """<p>For the rest of the day, switch back to framed art. The free
    <a href="/articles/christmas-art-for-tv">Christmas gallery</a> has 20 winter paintings, and
-   <a href="/articles/winter-screensaver-for-tv">winter screensavers</a> add falling snow. On New Year's Eve, the
-   <a href="/articles/new-year-screensaver-for-tv">New Year countdown</a> can count down to midnight over the fire.</p>"""),
+   <a href="/articles/winter-screensaver-for-tv">winter screensavers</a> add falling snow. On New Year's Eve, Studio Unlock adds a
+   <a href="/articles/new-year-screensaver-for-tv">New Year countdown</a> over fireworks.</p>"""),
   ],
   faq=[
    ("Is there a free fireplace screensaver for Google TV?",
@@ -1318,7 +1318,7 @@ season, not only December.""",
    Studio with your remote.</p>"""),
    ("A crackling fireplace", """<p>For a cosy winter evening, choose the free
    <a href="/articles/fireplace-screensaver-for-tv">fireplace screensaver</a>: a looping log fire with an optional
-   crackle. On New Year's Eve, switch to the free
+   crackle. On New Year's Eve, Studio Unlock adds a
    <a href="/articles/new-year-screensaver-for-tv">New Year countdown screensaver</a>.</p>"""),
    ("Make it the TV's screensaver", """<p>Set Art Frame TV as the screensaver so the winter scene starts by itself when
    the TV is idle. Our <a href="/articles/google-tv-screensaver">Google TV screensaver guide</a> shows how, including on
@@ -1341,29 +1341,25 @@ season, not only December.""",
   slug="new-year-screensaver-for-tv",
   kw="new year screensaver", vol=260, kd=0,
   published="2026-12-04", updated="2026-12-04",
-  title="New Year screensaver for TV: a free countdown to midnight",
-  desc="A free New Year's Eve countdown screensaver for Google TV and Android TV. It counts down to midnight over fireworks or a crackling fire, then wishes everyone a Happy New Year.",
+  title="New Year screensaver for TV: a countdown to midnight",
+  desc="A New Year's Eve countdown screensaver for Google TV and Android TV. It counts down to midnight over fireworks, then wishes everyone a Happy New Year.",
   intro="""On New Year's Eve most people find a countdown video on YouTube a few minutes before midnight and hope it
 is in sync with their time zone. On Google TV and Android TV you can make the countdown the screensaver instead: it runs
 all evening, counts to your own local midnight and needs nobody to press play.""",
   sections=[
-   ("A free New Year countdown screensaver", """<p><a href="/">Art Frame TV</a> is free on Google TV and Android TV and
-   includes a <strong>New Year countdown</strong>. Elegant gold-and-ivory numbers count the days, hours, minutes and
+   ("A New Year countdown screensaver", """<p><a href="/">Art Frame TV</a> is a free app for Google TV and Android TV. Its
+   one-time Studio Unlock includes a <strong>New Year countdown</strong>. Elegant gold-and-ivory numbers count the days, hours, minutes and
    seconds to midnight over a looping fireworks film. In the last minute only the seconds remain, large enough to read
    across the room. At midnight it shows <strong>Happy New Year</strong> and the new year for 30 minutes, then goes back
-   to your art. It is free for everyone, with no account and no adverts.</p>
+   to your art. There is no subscription, account or advert.</p>
    <ol>
      <li>Install Art Frame TV from Google Play on the TV.</li>
-     <li>Open the app and press the remote's centre button to open the Studio.</li>
+     <li>Open the app, press the remote's centre button to open the Studio, and buy Studio Unlock.</li>
      <li>Choose <strong>New Year countdown</strong>.</li>
    </ol>
-   <p>The countdown is available throughout December. From 26 to 31 December the app also offers to switch to it for
-   you.</p>"""),
-   ("Counting down over the fireplace", """<p>Staying in? Turn on <strong>Countdown over the fireplace</strong> and the
-   numbers sit above the crackling log fire from our <a href="/articles/fireplace-screensaver-for-tv">fireplace
-   screensaver</a> instead of the fireworks, with the crackle sound if you want it.</p>"""),
+   <p>The countdown is available throughout December. From 26 to 31 December the app also offers Studio users the switch.</p>"""),
    ("Set it from your phone", """<p>If you are hosting, you do not need to find the remote. Open the app's phone page
-   from the code shown in the Studio and pick the countdown there, with or without the fireplace. The TV switches
+   from the code shown in the Studio and pick the countdown there. The TV switches
    straight away.</p>"""),
    ("Make it start by itself", """<p>Set Art Frame TV as the TV's screensaver and the countdown appears whenever the TV
    is idle, so it is already running when guests arrive. On most Android TV devices choose <strong>Settings → Device
@@ -1378,16 +1374,14 @@ all evening, counts to your own local midnight and needs nobody to press play.""
    image left on for hours.</p>"""),
   ],
   faq=[
-   ("Is there a free New Year countdown screensaver for Google TV?",
-    "Yes. Art Frame TV includes a New Year countdown over fireworks or a fireplace, free for everyone, on Google TV and Android TV."),
+   ("Is the New Year countdown screensaver free?",
+    "The Art Frame TV app is free, and the countdown is part of its one-time Studio Unlock. There is no subscription."),
    ("Does the countdown use my local time zone?",
     "Yes. It counts down to midnight on the TV's own clock, so it is right wherever you are."),
    ("What happens at midnight?",
-    "It shows Happy New Year and the new year for 30 minutes, then goes back to your art or fireplace."),
-   ("Can I show the countdown over a fireplace?",
-    "Yes. Turn on Countdown over the fireplace in the Studio or on the phone page."),
+    "It shows Happy New Year and the new year for 30 minutes, then goes back to your art or fireplace, whichever you had before."),
    ("When is the New Year countdown available?",
-    "Throughout December. From 26 to 31 December the app also offers to switch to it for you."),
+    "Throughout December. From 26 to 31 December the app also offers Studio users the switch."),
   ]),
  dict(
   slug="digital-photo-frame-gift-google-tv",
@@ -2090,6 +2084,8 @@ def install_card(slug):
         img = "tv-christmas-frame-960.jpg"
         alt = "Bruegel's Hunters in the Snow on a TV in a green frame with falling snow"
         note = "Free with a Christmas gallery. The festive frame and snow shown need Studio Unlock."
+        if slug == "new-year-screensaver-for-tv":
+            note = "Free app. The New Year countdown needs the one-time Studio Unlock."
     else:
         img = "tv-framed-art-960.jpg"
         alt = "Seurat's La Grande Jatte on a TV in a dark walnut frame with a cream mat"
