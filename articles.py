@@ -13,9 +13,9 @@ ARTICLES = [
  dict(
   slug="google-tv-screensaver",
   kw="android tv screensaver", vol=390, kd=2,
-  updated="2026-11-30",
-  title="How to change the screensaver on Google TV",
-  desc="Three ways to change the screensaver on Google TV or Android TV, including how to use a third-party screensaver that Ambient Mode normally blocks.",
+  updated="2026-12-08",
+  title="Custom screensaver on Google TV and Android TV",
+  desc="Set a custom screensaver on Google TV or Android TV, including a third-party app that Ambient Mode does not list. Launcher and ADB methods.",
   intro="""Google TV and Android TV handle screensavers differently, and the setting most
 people look for — pick any installed app as the screensaver — is hidden on Google TV. Here is
 what works on each, in order of how much effort it takes.""",
@@ -23,8 +23,9 @@ what works on each, in order of how much effort it takes.""",
    ("Google TV: Ambient Mode is the screensaver", """<p>On Google TV there is no "screensaver"
    menu. What idles on screen is <strong>Ambient Mode</strong>, and Google reserves it for its own
    sources.</p>
-   <p>Go to <strong>Settings → System → Ambient mode → Source</strong>. You get three choices:
-   Google Photos, Art gallery (Google's own curated set), and an Experimental option. Third-party
+   <p>Go to <strong>Settings → System → Ambient mode → Settings → Source</strong>. You get Google Photos,
+   Art gallery and Custom AI Art (<a href="/articles/google-tv-ambient-mode">how to change the ambient
+   screensaver on Google TV</a>). Third-party
    apps do not appear in that list, which is the single most common reason people conclude their
    screensaver app is broken when it is installed correctly.</p>"""),
    ("Android TV: the classic screensaver menu", """<p>Older Android TV builds keep the standard
@@ -52,15 +53,16 @@ adb shell settings put secure screensaver_enabled 1</code></pre>
    somewhere you can find it again.</p>
    <p>Prefer to have it done for you? <a href="/articles/claude-google-tv-screensaver">Use Claude to run the ADB
    commands</a>.</p>"""),
-   ("Turning the screensaver off", """<p>On Google TV, <strong>Settings → System → Ambient mode</strong>
-   and set the timer to Off, or set the source to something you do not mind seeing. On Android TV,
-   <strong>Settings → Device Preferences → Screen saver → When to start</strong> and choose Never.
+   ("Turning the screensaver off", """<p>Google TV has no documented off switch; see
+   <a href="/articles/google-tv-ambient-mode#turn-off-the-ambient-screensaver">how to turn off the ambient
+   screensaver</a>. On Android TV,
+   go to <strong>Settings → Device Preferences → Screen saver → When to start</strong> and choose the longest delay, or Never where offered.
    Note that many TVs have a separate panel-level sleep timer; turning off the screensaver does not
    stop the TV switching itself off.</p>"""),
   ],
   faq=[
    ("Why can't I select my screensaver app on Google TV?",
-    "Google TV replaced the Android screensaver picker with Ambient Mode, which only accepts Google Photos, Google's Art gallery, or the experimental source. Third-party apps are not listed. Use a launcher with a screensaver override, such as Projectivy or FLauncher, or set it once over ADB."),
+    "Google TV replaced the Android screensaver picker with Ambient Mode, which only accepts Google Photos, Google's Art gallery or Custom AI Art. Third-party apps are not listed. Use a launcher with a screensaver override, such as Projectivy or FLauncher, or set it once over ADB."),
    ("How do I change the screensaver on Android TV?",
     "Settings → Device Preferences → Screen saver. Any installed app that provides a DreamService appears in the list, and you can also set the idle delay there."),
    ("Does changing the screensaver over ADB survive a reboot?",
@@ -291,6 +293,7 @@ adb connect 127.0.0.1:55002</code></pre>
  dict(
   slug="google-photos-on-tv",
   kw="google tv screensaver photos", vol=90, kd=27,
+  updated="2026-12-08",
   title="Google Photos as a Google TV screensaver",
   desc="Set Google Photos as your Google TV or Android TV screensaver, choose a specific album, and fix the common problem of photos not showing.",
   intro="""Google TV can idle on your own photos instead of stock landscapes. The setup takes
@@ -298,8 +301,8 @@ a minute; the part that trips people up is album selection and the handful of re
 silently fail to appear.""",
   sections=[
    ("Setting it up", """<p>On the Google TV home screen go to <strong>Settings → System →
-   Ambient mode</strong>. Choose <strong>Google Photos</strong> as the source, then sign in with the
-   account that holds the photos. By default it will show a mix from your whole library.</p>
+   Ambient mode → Settings → Source</strong>. Choose <strong>Google Photos</strong> and confirm it is you, with the
+   alert on your phone or your Google Account PIN.</p>
    <p>To narrow it down, pick <strong>albums</strong> and select the ones you want. Creating an album
    specifically for the TV is worth the two minutes — it is the only reliable way to control exactly
    what the room sees.</p>"""),
@@ -326,7 +329,7 @@ silently fail to appear.""",
   ],
   faq=[
    ("How do I add photos to the Google TV screensaver?",
-    "Settings → System → Ambient mode → Source → Google Photos, then sign in and choose which albums to use."),
+    "Settings → System → Ambient mode → Settings → Source → Google Photos, then confirm it is you and choose which albums to use."),
    ("Why is my Google TV screensaver not showing my Google Photos?",
     "Usually the TV is signed in to a different Google account, the album is shared rather than owned, or the manufacturer's own backdrop setting is overriding Ambient mode."),
    ("Can I show only one album on the TV screensaver?",
@@ -653,48 +656,100 @@ costs nothing. Here is how they compare, including the one thing none of them ca
   ]),
  dict(
   slug="google-tv-ambient-mode",
-  kw="google tv ambient mode", vol=140, kd=6,
-  updated="2026-11-30",
-  title="Google TV Ambient Mode settings: change or turn off",
-  desc="Find Ambient Mode settings on Google TV, change the screensaver source and timer or turn it off, and see why third-party screensaver apps are missing.",
-  intro="""Ambient Mode is what Google TV shows when you stop using it. It is easy to find once you
-know where to look, and easy to get stuck on the wrong source. Here is how it works and how to change
-what it shows.""",
+  kw="how to change ambient screensaver google tv", vol=140, kd=6,
+  updated="2026-12-08",
+  title="How to change the ambient screensaver on Google TV",
+  desc="Change the Google TV ambient screensaver: Settings > System > Ambient mode > Settings > Source. Pick Google Photos, Art gallery or Custom AI Art.",
+  intro="""To change the ambient screensaver on Google TV, open <strong>Settings → System → Ambient mode →
+Settings → Source</strong> and choose <strong>Google Photos</strong>, <strong>Art gallery</strong> or
+<strong>Custom AI Art</strong>. You can do it with the TV remote. The steps are below, with photo albums,
+slideshow speed, older Chromecasts and Android TV.""",
   sections=[
-   ("What Ambient Mode is", """<p>On Google TV, Ambient Mode replaces the classic screensaver. It starts
-   after a period of inactivity and shows photos, art or other content full screen until you press a
-   button on the remote.</p>"""),
-   ("Where to find it", """<p>Go to <strong>Settings → System → Ambient mode</strong>. Menu names shift a
-   little between TV makers and software versions, so if you do not see it, check
-   <strong>Settings → Display &amp; Sound</strong> as well.</p>"""),
-   ("Choosing a source", """<p>Under <strong>Source</strong> you get Google Photos, Art gallery, and an
-   Experimental option.</p>
+   ("Change the screensaver in 5 steps", """<ol>
+     <li>On the Google TV home screen, open <strong>Settings</strong>.</li>
+     <li>Select <strong>System</strong>.</li>
+     <li>Select <strong>Ambient mode</strong>.</li>
+     <li>Select <strong>Settings</strong>, then <strong>Source</strong>.</li>
+     <li>Choose Google Photos, Art gallery or Custom AI Art.</li>
+   </ol>
+   <p><strong>Ambient mode</strong> is Google TV's name for the screensaver, so there is no separate menu
+   called "Screensaver". Menu names can differ a little between TV makers and software versions.</p>"""),
+   ("Which screensaver source to choose", """<div class="table-wrap"><table>
+     <thead><tr><th>Source</th><th>What you see</th><th>Choose it if</th></tr></thead>
+     <tbody>
+       <tr><td><strong>Google Photos</strong></td><td>Albums from your Google Account</td><td>You want family and holiday photos</td></tr>
+       <tr><td><strong>Art gallery</strong></td><td>Featured photos, fine art and more, picked by Google</td><td>You want something good with no setup</td></tr>
+       <tr><td><strong>Custom AI Art</strong></td><td>Images made with generative AI from your description</td><td>You want something nobody else has</td></tr>
+     </tbody>
+   </table></div>"""),
+   ("Show your Google Photos", """<ol>
+     <li>Go to <strong>Settings → System → Ambient mode → Settings → Source → Google Photos</strong>.</li>
+     <li>Confirm it is you, with the alert on your phone or your Google Account PIN.</li>
+     <li>Select the albums you want, then <strong>Confirm</strong>.</li>
+   </ol>
+   <p>Shared albums can be hidden by your Google Photos privacy settings. If the pictures never appear, see
+   <a href="/articles/google-photos-on-tv">Google Photos not showing on the TV</a>.</p>"""),
+   ("Create a Custom AI Art screensaver", """<ol>
+     <li>Go to <strong>Settings → System → Ambient mode → Custom AI Art → Create new</strong>.</li>
+     <li>Choose <strong>Describe your idea</strong> (type it, or hold the microphone button and say it),
+     <strong>Inspire me</strong> or one of the suggested templates.</li>
+     <li>Pick <strong>Set all as screensaver</strong>.</li>
+   </ol>
+   <p>To remove images later, open <strong>Manage images</strong>, select them and choose
+   <strong>Delete</strong>.</p>"""),
+   ("Slideshow speed, clock and weather", """<p>While the screensaver is running, press the
+   <strong>down arrow</strong> on the remote to open its settings. You can change:</p>
    <ul>
-     <li><strong>Google Photos</strong> shows your own albums, which you pick in the Google Home app.</li>
-     <li><strong>Art gallery</strong> is Google's curated set.</li>
-     <li><strong>Experimental</strong> is a fallback if the others do not work for you.</li>
-   </ul>
-   <p>If your photos do not appear, see <a href="/articles/google-photos-on-tv">Google Photos on TV</a>.</p>"""),
-   ("Changing or turning off the timer", """<p>In the same Ambient mode screen you can set how long the TV
-   waits before it starts, or turn it off. A separate panel sleep timer can still switch the TV off
-   independently, so check both if the screen goes dark sooner than you expect.</p>"""),
-   ("Using your own screensaver instead", """<p>Third-party apps do not appear in the Ambient mode source
-   list on Google TV, which is why many people think their screensaver app is broken. There are two
-   working routes: a launcher that exposes the setting, or a one-time ADB command. Both are explained in
-   <a href="/articles/google-tv-screensaver">how to change the screensaver on Google TV</a>, and the full
-   walkthrough for Art Frame TV is in <a href="/articles/set-up-art-frame-tv">the setup guide</a>.</p>
-   <p>Prefer to have it done for you? <a href="/articles/claude-google-tv-screensaver">Use Claude to run the ADB
-   commands</a>.</p>"""),
+     <li><strong>Slideshow speed</strong>: how long each photo stays on screen.</li>
+     <li><strong>Slideshow style</strong> (Google Photos): <em>Dynamic</em>, with animations and collages on
+     eligible devices with at least 2 GB of RAM, or <em>Basic</em>, one full-screen image.</li>
+     <li><strong>On-screen info</strong>: time, weather in °C, °F or both, photo attribution and device
+     info.</li>
+   </ul>"""),
+   ("Chromecast and Android TV", """<h3>Chromecast and Chromecast Ultra</h3>
+   <p>These have no on-screen settings menu, so use your phone. Open the <strong>Google Home</strong> app,
+   touch and hold your Chromecast, tap <strong>Settings</strong>, then <strong>Ambient mode</strong>.
+   Chromecast with Google TV and Google TV Streamer use the TV steps at the top of this page.</p>
+   <h3>Android TV</h3>
+   <p>On the TV, go to <strong>Settings → Device Preferences → Screen saver</strong> and pick one. You can
+   also open your TV in the Google Home app and choose <strong>Settings → Ambient mode</strong>. Options
+   vary by manufacturer.</p>"""),
+   ("Turn off the ambient screensaver", """<p>Google's help pages for Google TV list no off switch and no
+   start-delay setting, and Google says the Chromecast ambient screensaver cannot be turned off. Check the
+   Ambient mode screen first, because some TV makers add their own timer or Off option.</p>
+   <p>If yours has none, a common workaround is <strong>Stay awake</strong>:</p>
+   <ol>
+     <li>Go to <strong>Settings → System → About</strong> and press OK on <strong>Android TV OS
+     build</strong> seven times to unlock Developer options.</li>
+     <li>Go to <strong>Settings → System → Developer options</strong> and turn on <strong>Stay
+     awake</strong>.</li>
+   </ol>
+   <p>The trade-off: the screen no longer goes idle by itself, so a paused picture can sit there for hours.
+   That wastes power and risks burn-in on OLED panels. Turn the TV off when you are done.</p>
+   <p>On Android TV, open <strong>Screen saver → When to start</strong> and choose the longest delay, or
+   Never where it is offered.</p>"""),
+   ("Use a screensaver that is not in the list", """<p>Third-party apps do not appear under Source on Google
+   TV, even when they are installed correctly. A launcher with a screensaver override, or a one-time ADB
+   command, gets around that. See
+   <a href="/articles/google-tv-screensaver">how to set a custom screensaver on Google TV</a>.</p>
+   <p>If you want framed art, <a href="/articles/set-up-art-frame-tv">set up Art Frame TV as your
+   screensaver</a>. It is our app: free, with optional one-time purchases.</p>"""),
   ],
   faq=[
-   ("Where is Ambient Mode on Google TV?",
-    "Settings, then System, then Ambient mode. On some TVs it sits under Display and Sound."),
-   ("How do I turn off Ambient Mode?",
-    "Open Ambient mode in Settings and set the timer to Off, or choose a source you are happy to see."),
-   ("Why can't I choose my own screensaver app?",
-    "Google TV limits the Ambient mode source list to Google's own options. A launcher with a screensaver override or one ADB command sets a third-party screensaver."),
-   ("Why are my Google Photos not showing in Ambient Mode?",
-    "Albums are chosen in the Google Home app, not on the TV. See our Google Photos on TV guide for the usual fixes."),
+   ("How do I change the ambient screensaver on Google TV?",
+    "Open Settings, then System, Ambient mode, Settings, Source. Choose Google Photos, Art gallery or Custom AI Art."),
+   ("Where are the screensaver settings on Google TV?",
+    "They are under Settings, System, Ambient mode. You can also press the down arrow on the remote while the screensaver is showing."),
+   ("Can you turn off the screensaver on Google TV?",
+    "Google's help pages list no off switch. Check Ambient mode for a timer on your model. Otherwise, turning on Stay awake in Developer options stops the TV going idle, at the cost of power use and possible OLED burn-in."),
+   ("How do I stop Google TV going to the screensaver while paused?",
+    "Turn on Stay awake in Developer options, and remember to turn the TV off yourself afterwards."),
+   ("Why are my Google Photos not showing in the screensaver?",
+    "Check that Google Photos is selected under Source, that the right albums are ticked and that the TV uses the same Google Account. Shared albums can be hidden by Google Photos privacy settings."),
+   ("How do I change the screensaver on my Chromecast?",
+    "On Chromecast with Google TV, use Settings, System, Ambient mode on the TV. On Chromecast and Chromecast Ultra, use the Google Home app: hold your device, then Settings, Ambient mode."),
+   ("What is ambient mode on a TV?",
+    "It is what the TV shows when it is idle: photos, art and information such as the time and weather. On Google TV it is the screensaver."),
   ]),
  dict(
   slug="turn-android-tv-into-art",
@@ -796,7 +851,7 @@ taste, plus where Art Frame TV fits.""",
    ("1. Can it be your actual screensaver?", """<p>On Google TV, Ambient Mode only lists Google's sources, so a
    third-party app needs a launcher override or an ADB command to become the screensaver. Check that the app tells
    you how. If it also works when opened from its icon, you lose nothing by trying it first. See
-   <a href="/articles/google-tv-screensaver">how to change the screensaver on Google TV</a>.</p>"""),
+   <a href="/articles/google-tv-screensaver">how to set a custom screensaver on Google TV</a>.</p>"""),
    ("2. Where does the art come from?", """<p>Look for public-domain or properly licensed images. Art from museum
    open-access collections is free to show on your wall. If an app does not say where its images come from, assume
    you cannot use them commercially, and ask.</p>"""),
@@ -827,7 +882,7 @@ taste, plus where Art Frame TV fits.""",
  dict(
   slug="tv-photo-frame-app",
   kw="tv photo frame", vol=5400, kd=18,
-  published="2026-11-22", updated="2026-11-22",
+  published="2026-11-22", updated="2026-12-08",
   title="TV photo frame app: show photos on your TV",
   desc="How to turn a Google TV or Android TV into a photo frame with an app: what to look for, how to show your own photos, and how to make them look like prints.",
   intro="""A television is a large, sharp screen that is idle most of the day, which makes it a good photo
@@ -837,7 +892,7 @@ show your own photos on a Google TV or Android TV, and how to make them look lik
    ("The three ways to show photos on a TV", """<p>On a Google TV or Android TV you have three realistic options:</p>
    <ul>
      <li><strong>Google Photos in Ambient Mode.</strong> Built in and free, but it only shows full-screen photos and
-     only from albums you pick in the Google Home app. See <a href="/articles/google-photos-on-tv">Google Photos on TV</a>.</li>
+     only from albums you pick. See <a href="/articles/google-photos-on-tv">Google Photos on TV</a>.</li>
      <li><strong>A photo frame app.</strong> An app that runs on the TV and shows your photos with its own layout,
      borders and timing.</li>
      <li><strong>Casting from a phone.</strong> Works for a one-off, but the phone has to stay on and connected.</li>
@@ -865,7 +920,7 @@ show your own photos on a Google TV or Android TV, and how to make them look lik
    ("What is the best photo frame app for a TV?",
     "One that runs as a screensaver, frames the photo instead of stretching it, keeps photos on the TV and does not need a subscription. Art Frame TV meets all four on Google TV and Android TV."),
    ("Can I show my own photos on Google TV?",
-    "Yes. Google Photos in Ambient Mode shows full-screen photos from albums you choose in the Google Home app. Art Frame TV can show your Google Photos and shared albums inside a mat and frame with Studio Unlock."),
+    "Yes. Google Photos in Ambient Mode shows full-screen photos from albums you choose. Art Frame TV can show your Google Photos and shared albums inside a mat and frame with Studio Unlock."),
    ("Do I need to leave my phone connected?",
     "Not for an app that runs on the TV. Casting needs the phone connected, an app does not."),
    ("Will a photo frame app harm my TV screen?",
@@ -874,13 +929,13 @@ show your own photos on a Google TV or Android TV, and how to make them look lik
  dict(
   slug="art-screensaver-for-tv",
   kw="tv art screensaver", vol=210, kd=3,
-  published="2026-11-22", updated="2026-11-22",
+  published="2026-11-22", updated="2026-12-08",
   title="Art screensaver for TV: free ways to get one",
   desc="How to put famous paintings on your TV as a screensaver: Google's Art gallery source, public-domain art, and an app that frames each painting like a print.",
   intro="""Turning your TV into a rotating art gallery when it is idle is easy and can be free. There are
 two good routes on Google TV and Android TV, and they suit different tastes. Here is what each one gives you.""",
   sections=[
-   ("Route 1: Google's Art gallery", """<p>On Google TV, open <strong>Settings → System → Ambient mode → Source</strong> and
+   ("Route 1: Google's Art gallery", """<p>On Google TV, open <strong>Settings → System → Ambient mode → Settings → Source</strong> and
    choose <strong>Art gallery</strong>. Google supplies the images, they rotate automatically, and it costs nothing. The
    trade-offs are that you cannot choose the artworks and nothing is framed or matted. See
    <a href="/articles/google-tv-ambient-mode">Google TV Ambient Mode</a> for the menu.</p>"""),
@@ -902,7 +957,7 @@ two good routes on Google TV and Android TV, and they suit different tastes. Her
    ("Is there a free art screensaver for my TV?",
     "Yes. Google TV's Ambient Mode has a free Art gallery source, and Art Frame TV is free to install with 30 bundled images and no account."),
    ("Where do I find the Art gallery option?",
-    "On Google TV: Settings, then System, then Ambient mode, then Source, and choose Art gallery."),
+    "On Google TV: Settings, then System, then Ambient mode, then Settings, then Source, and choose Art gallery."),
    ("Can I choose which paintings appear?",
     "Not in Google's Art gallery. An app such as Art Frame TV lets you pick from its bundled images and add art packs."),
    ("Does the art screensaver work on Android TV too?",
@@ -984,7 +1039,7 @@ Here is what is safe, what is reversible, and what to leave alone.""",
    install apps. If unsure, disable instead of uninstalling.</p>"""),
    ("Replace the ambient screensaver while you are at it", """<p>Since you already have ADB working, it is also the way to
    use a third-party screensaver on Google TV, where Ambient Mode only lists Google's own sources. See
-   <a href="/articles/google-tv-screensaver">how to change the screensaver on Google TV</a>, or install
+   <a href="/articles/google-tv-screensaver">how to set a custom screensaver on Google TV</a>, or install
    <a href="/">Art Frame TV</a> for a framed art display with no ads and no account.</p>
    <p>Prefer to have it done for you? <a href="/articles/claude-google-tv-screensaver">Use Claude to run the ADB
    commands</a>.</p>"""),
@@ -1283,7 +1338,7 @@ season, not only December.""",
  dict(
   slug="digital-photo-frame-gift-google-tv",
   kw="digital photo frame for grandparents", vol=5400, kd=17,
-  published="2026-11-22", updated="2026-11-22",
+  published="2026-11-22", updated="2026-12-08",
   title="Digital photo frame gift: use the TV they own",
   desc="A digital photo frame for grandparents or parents at Christmas, without buying hardware: set up a shared Google Photos album that shows on their Google TV or Android TV.",
   intro="""A dedicated digital photo frame costs money, needs wifi set-up and adds another screen. If the person you are
@@ -1297,7 +1352,7 @@ family album that plays on the TV when it is idle, and that you can add to from 
    ("How to set it up as a gift", """<ol>
      <li>Create a shared album in Google Photos and add family photos.</li>
      <li>Share it with the recipient's Google account and let relatives add their own photos.</li>
-     <li>On their TV, open <strong>Settings → System → Ambient mode → Source → Google Photos</strong> and pick the album.
+     <li>On their TV, open <strong>Settings → System → Ambient mode → Settings → Source → Google Photos</strong> and pick the album.
      This is free and shows photos full screen.</li>
      <li>For a framed look, install <a href="/">Art Frame TV</a>. Studio Unlock (one-time purchase, no subscription)
      shows shared albums inside a mat and frame.</li>
@@ -1322,7 +1377,7 @@ family album that plays on the TV when it is idle, and that you can add to from 
  dict(
   slug="google-tv-screensaver-not-working",
   kw="google tv screensaver not showing google photos", vol=30, kd=5,
-  published="2026-11-22", updated="2026-11-22",
+  published="2026-11-22", updated="2026-12-08",
   title="Google TV screensaver not working: fixes (2026)",
   desc="Fix a Google TV or Android TV screensaver that will not start, ignores Google Photos, or reverts to the default. Where the setting lives and what usually breaks it.",
   intro="""A screensaver that never starts, or shows the wrong pictures, is usually one of four things: the setting is
@@ -1336,12 +1391,12 @@ to show. Work through them in this order.""",
    albums to show. The albums must exist in the Google account signed in on the TV, and shared albums need to be added to
    that account's library first. If the TV shows the default art or clock, the selection is empty or the account has
    no photos available to it.</p>"""),
-   ("It never starts", """<p>Check the idle timer under <strong>Start time</strong> or <strong>When to start</strong> and set a
-   short delay such as 5 minutes to test. A TV that is playing video, or an HDMI input that keeps the screen active,
+   ("It never starts", """<p>On Android TV, check <strong>When to start</strong> and set a short delay such as 5 minutes to test. On Google TV,
+   make sure <strong>Stay awake</strong> is off under Developer options, and set a start time if your model offers one. A TV that is playing video, or an HDMI input that keeps the screen active,
    will not trigger the screensaver.</p>"""),
    ("It reverts to the default", """<p>Some Google TV versions only offer built-in screensavers in Ambient mode. To use a
    third-party screensaver you can change the setting with ADB or a launcher, covered in
-   <a href="/articles/google-tv-screensaver">how to change the screensaver on Google TV</a>.</p>"""),
+   <a href="/articles/google-tv-screensaver">how to set a custom screensaver on Google TV</a>.</p>"""),
    ("Use art instead", """<p>If you want framed art rather than a photo slideshow, <a href="/">Art Frame TV</a> adds a mat
    and frame and works as a screensaver. See the <a href="/articles/set-up-art-frame-tv">setup guide</a>.</p>"""),
   ],
@@ -1351,7 +1406,7 @@ to show. Work through them in this order.""",
    ("Where is the screensaver setting on Google TV?",
     "Settings, then System, then Ambient mode. On older Android TV it is Settings, then Device Preferences, then Screen saver."),
    ("Why does my TV screensaver never start?",
-    "The idle timer may be off or very long, or an active video or HDMI input is keeping the screen awake."),
+    "The start delay may be very long, Stay awake may be on in Developer options, or an active video or HDMI input is keeping the screen awake."),
    ("Can I use a custom screensaver on Google TV?",
     "Yes, but newer Google TV versions hide the option. It can be changed with ADB or a launcher."),
   ]),
@@ -1491,7 +1546,7 @@ slideshow. We make Art Frame TV, one of the apps below, so read this as the make
     "Yes, for the software side: art, mats and frames. An app cannot add the matte anti-glare panel of a lifestyle TV such as Samsung The Frame."),
   ]),
     dict(slug="google-tv-screensaver-pictures", kw="google tv screensaver images", vol=210, kd=11,
-         published="2026-11-30", updated="2026-11-30",
+         published="2026-11-30", updated="2026-12-08",
          title="Google TV screensaver pictures: source and how to change",
          desc="Where the Google TV screensaver images come from, who takes them, how to see photo details, and how to swap them for your own photos or framed art.",
          intro="""The default Google TV screensaver pictures are Google's own rotating set, and you can
@@ -1501,7 +1556,7 @@ swap them for your Google Photos, an art gallery or AI art. Here is where they c
    snapshots by its own employees. Once a year, staff submit their best shots, a panel of volunteers picks the winners,
    and the new photos join the rotation in January. Google explains this in its
    <a href="https://blog.google/products-and-platforms/platforms/google-tv/google-devices-screensavers-photography/">article about the screensaver photographers</a>.</p>"""),
-          ("How to change the pictures", """<p>Go to <strong>Settings → System → Ambient mode</strong> and open
+          ("How to change the pictures", """<p>Go to <strong>Settings → System → Ambient mode → Settings</strong> and open
    <strong>Source</strong>. Google lists these choices:</p>
    <ul>
      <li><strong>Google Photos</strong>: photos or albums from your account.</li>
@@ -1524,7 +1579,7 @@ swap them for your Google Photos, an art gallery or AI art. Here is where they c
          ],
          faq=[
           ("Where do Google TV screensaver pictures come from?", "Google says most are snapshots taken by its own employees, chosen once a year by a panel of volunteers."),
-          ("How do I change the screensaver pictures on Google TV?", "Open Settings, then System, then Ambient mode, then Source, and pick Google Photos, Art gallery or Custom AI Art if your device offers it."),
+          ("How do I change the screensaver pictures on Google TV?", "Open Settings, then System, then Ambient mode, then Settings, then Source, and pick Google Photos, Art gallery or Custom AI Art if your device offers it."),
           ("Can I use my own pictures as the Google TV screensaver?", "Yes. Choose Google Photos as the source and select the albums you want."),
           ("Can I see who took the photo?", "With Google Photos as the source, the Attribution setting shows or hides the owner's name and album name."),
          ]),
