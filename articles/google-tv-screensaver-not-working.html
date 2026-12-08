@@ -34,7 +34,7 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"Article","headline":"Google TV screensaver not working: fixes (2026)","description":"Fix a Google TV or Android TV screensaver that will not start, ignores Google Photos, or reverts to the default. Where the setting lives and what usually breaks it.",
  "mainEntityOfPage":"https://getframetv.com/articles/google-tv-screensaver-not-working","image":"https://getframetv.com/images/social-1200x630.png",
- "datePublished":"2026-11-22","dateModified":"2026-11-22",
+ "datePublished":"2026-11-22","dateModified":"2026-12-08",
  "author":{"@type":"Organization","name":"Digital Space Agency UG","url":"https://getframetv.com/"},
  "publisher":{"@type":"Organization","name":"Art Frame TV","url":"https://getframetv.com/",
   "logo":{"@type":"ImageObject","url":"https://getframetv.com/images/icon-192.png"}}},
@@ -45,7 +45,7 @@
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Why is my Google TV screensaver not showing my Google Photos?","acceptedAnswer":{"@type":"Answer","text":"Usually the Google Photos source or albums are not selected in Ambient mode, or the signed-in account has no albums available to it."}},
 {"@type":"Question","name":"Where is the screensaver setting on Google TV?","acceptedAnswer":{"@type":"Answer","text":"Settings, then System, then Ambient mode. On older Android TV it is Settings, then Device Preferences, then Screen saver."}},
-{"@type":"Question","name":"Why does my TV screensaver never start?","acceptedAnswer":{"@type":"Answer","text":"The idle timer may be off or very long, or an active video or HDMI input is keeping the screen awake."}},
+{"@type":"Question","name":"Why does my TV screensaver never start?","acceptedAnswer":{"@type":"Answer","text":"The start delay may be very long, Stay awake may be on in Developer options, or an active video or HDMI input is keeping the screen awake."}},
 {"@type":"Question","name":"Can I use a custom screensaver on Google TV?","acceptedAnswer":{"@type":"Answer","text":"Yes, but newer Google TV versions hide the option. It can be changed with ADB or a launcher."}}]}
 ]}</script>
 <script src="/analytics.js" defer></script>
@@ -79,7 +79,7 @@
 in a different menu than you expect, the source is not selected, the idle timer is off, or the account has no photos
 to show. Work through them in this order.</p>
       <div class="doc-meta">
-        <span><strong style="color:var(--muted)">Updated</strong> <time datetime="2026-11-22">22 November 2026</time></span>
+        <span><strong style="color:var(--muted)">Updated</strong> <time datetime="2026-12-08">8 December 2026</time></span>
         <span><strong style="color:var(--muted)">For</strong> Google TV &amp; Android TV</span>
       </div>
     </div>
@@ -113,15 +113,15 @@ to show. Work through them in this order.</p>
         </section>
         <section>
         <h2 id="it-never-starts">It never starts</h2>
-        <p>Check the idle timer under <strong>Start time</strong> or <strong>When to start</strong> and set a
-   short delay such as 5 minutes to test. A TV that is playing video, or an HDMI input that keeps the screen active,
+        <p>On Android TV, check <strong>When to start</strong> and set a short delay such as 5 minutes to test. On Google TV,
+   make sure <strong>Stay awake</strong> is off under Developer options, and set a start time if your model offers one. A TV that is playing video, or an HDMI input that keeps the screen active,
    will not trigger the screensaver.</p>
         </section>
         <section>
         <h2 id="it-reverts-to-the-default">It reverts to the default</h2>
         <p>Some Google TV versions only offer built-in screensavers in Ambient mode. To use a
    third-party screensaver you can change the setting with ADB or a launcher, covered in
-   <a href="/articles/google-tv-screensaver">how to change the screensaver on Google TV</a>.</p>
+   <a href="/articles/google-tv-screensaver">how to set a custom screensaver on Google TV</a>.</p>
         </section>
         <section>
         <h2 id="use-art-instead">Use art instead</h2>
@@ -141,7 +141,7 @@ to show. Work through them in this order.</p>
         </details>
         <details>
           <summary>Why does my TV screensaver never start?</summary>
-          <div class="answer">The idle timer may be off or very long, or an active video or HDMI input is keeping the screen awake.</div>
+          <div class="answer">The start delay may be very long, Stay awake may be on in Developer options, or an active video or HDMI input is keeping the screen awake.</div>
         </details>
         <details>
           <summary>Can I use a custom screensaver on Google TV?</summary>
@@ -157,7 +157,7 @@ to show. Work through them in this order.</p>
 
         <h2 id="more">More guides</h2>
         <ul>
-            <li><a href="/articles/google-tv-screensaver">How to change the screensaver on Google TV</a></li>
+            <li><a href="/articles/google-tv-screensaver">Custom screensaver on Google TV and Android TV</a></li>
             <li><a href="/articles/set-up-art-frame-tv">How to set up Art Frame TV as your screensaver</a></li>
             <li><a href="/articles/google-photos-on-tv">Google Photos as a Google TV screensaver</a></li>
             <li><a href="/articles/free-art-for-frame-tv">Frame TV artwork: free art for the Samsung Frame and any TV</a></li>
@@ -165,7 +165,7 @@ to show. Work through them in this order.</p>
             <li><a href="/articles/what-is-a-passe-partout">What is a passe-partout? Mat board, bevels and the 18% rule</a></li>
             <li><a href="/articles/art-mode-without-a-frame-tv">Art mode without a Frame TV: how to get it</a></li>
             <li><a href="/articles/samsung-frame-tv-alternative">Samsung Frame TV alternatives, one of them free</a></li>
-            <li><a href="/articles/google-tv-ambient-mode">Google TV Ambient Mode settings: change or turn off</a></li>
+            <li><a href="/articles/google-tv-ambient-mode">How to change the ambient screensaver on Google TV</a></li>
             <li><a href="/articles/turn-android-tv-into-art">How to turn your Android TV into art</a></li>
             <li><a href="/articles/free-art-screensaver-android-tv">Free art screensaver for Android TV and Google TV</a></li>
             <li><a href="/articles/best-android-tv-screensaver-art">Choosing an art screensaver for Android TV: what to look for</a></li>
