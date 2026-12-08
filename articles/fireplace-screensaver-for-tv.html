@@ -34,7 +34,7 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"Article","headline":"Fireplace screensaver for TV: free on Google TV","description":"A free crackling fireplace screensaver for Google TV and Android TV. A looping log fire with optional crackle sound, no YouTube video and no adverts.",
  "mainEntityOfPage":"https://getframetv.com/articles/fireplace-screensaver-for-tv","image":"https://getframetv.com/images/social-1200x630.png",
- "datePublished":"2026-12-04","dateModified":"2026-12-04",
+ "datePublished":"2026-12-04","dateModified":"2026-12-08",
  "author":{"@type":"Organization","name":"Digital Space Agency UG","url":"https://getframetv.com/"},
  "publisher":{"@type":"Organization","name":"Art Frame TV","url":"https://getframetv.com/",
   "logo":{"@type":"ImageObject","url":"https://getframetv.com/images/icon-192.png"}}},
@@ -80,7 +80,7 @@
 eight-hour YouTube video on, which works until the adverts or the next autoplay start. On Google TV and Android TV
 you can make the fire the screensaver instead, so it appears by itself whenever the TV is idle.</p>
       <div class="doc-meta">
-        <span><strong style="color:var(--muted)">Updated</strong> <time datetime="2026-12-04">4 December 2026</time></span>
+        <span><strong style="color:var(--muted)">Updated</strong> <time datetime="2026-12-08">8 December 2026</time></span>
         <span><strong style="color:var(--muted)">For</strong> Google TV &amp; Android TV</span>
       </div>
     </div>
@@ -121,6 +121,13 @@ you can make the fire the screensaver instead, so it appears by itself whenever 
    </ol>
    <p>From 1 December to 5 January the app also offers to switch to the fireplace for you.</p>
         </section>
+        <figure class="video">
+          <a href="https://youtu.be/jaJ2wkMuOh8" data-video="jaJ2wkMuOh8" aria-label="Play video: One hour Christmas fireplace">
+            <img src="/images/video-christmas-fireplace.jpg" width="1280" height="720" alt="" loading="lazy">
+            <span class="video-play" aria-hidden="true"></span>
+          </a>
+          <figcaption>An hour of log fire with its own crackle, to play from YouTube. Playing it loads YouTube (<a href="/privacy#website">details</a>).</figcaption>
+        </figure>
         <section>
         <h2 id="make-it-start-by-itself-when-the-tv-is-idle">Make it start by itself when the TV is idle</h2>
         <p>To have the fire appear without opening an app, set Art Frame TV as
@@ -238,5 +245,11 @@ you can make the fire the screensaver instead, so it appears by itself whenever 
 </footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();
 const nav=document.getElementById('nav');const f=()=>{nav.dataset.stuck=String(scrollY>12)};f();addEventListener('scroll',f,{passive:true});</script>
+<script>document.querySelectorAll('a[data-video]').forEach(a=>a.addEventListener('click',e=>{
+if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();const f=document.createElement('iframe');
+f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.video+'?autoplay=1&rel=0';f.title=a.getAttribute('aria-label');
+f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+f.referrerPolicy='strict-origin-when-cross-origin';a.replaceWith(f);f.focus();
+if(window.gtag)gtag('event','video_play',{video_id:a.dataset.video,page_path:location.pathname})}));</script>
 </body>
 </html>

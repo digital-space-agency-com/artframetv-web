@@ -34,7 +34,7 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"Article","headline":"Free Christmas Screensaver for TV: art, snow and fireplace (2026)","description":"A free Christmas screensaver for your TV: 20 festive paintings in a frame, falling snow, fairy lights and a crackling fireplace, on Google TV and Android TV.",
  "mainEntityOfPage":"https://getframetv.com/articles/christmas-art-for-tv","image":"https://getframetv.com/images/social-1200x630.png",
- "datePublished":"2026-11-22","dateModified":"2026-12-04",
+ "datePublished":"2026-11-22","dateModified":"2026-12-08",
  "author":{"@type":"Organization","name":"Digital Space Agency UG","url":"https://getframetv.com/"},
  "publisher":{"@type":"Organization","name":"Art Frame TV","url":"https://getframetv.com/",
   "logo":{"@type":"ImageObject","url":"https://getframetv.com/images/icon-192.png"}}},
@@ -82,7 +82,7 @@
 a subscription or a ten-hour YouTube video for it: a free app can do it on Google TV and Android TV, and many classic
 Nativity and winter paintings are in the public domain. Here is how to set one up and how to make it look its best.</p>
       <div class="doc-meta">
-        <span><strong style="color:var(--muted)">Updated</strong> <time datetime="2026-12-04">4 December 2026</time></span>
+        <span><strong style="color:var(--muted)">Updated</strong> <time datetime="2026-12-08">8 December 2026</time></span>
         <span><strong style="color:var(--muted)">For</strong> Google TV &amp; Android TV</span>
       </div>
     </div>
@@ -121,6 +121,13 @@ Nativity and winter paintings are in the public domain. Here is how to set one u
    <p>Studio Unlock, a one-time purchase, adds festive frames (holly, cranberry, frosted silver and a green garland),
    falling snow and fairy lights.</p>
         </section>
+        <figure class="video">
+          <a href="https://youtu.be/MKwRyT9ts_E" data-video="MKwRyT9ts_E" aria-label="Play video: One hour of Christmas TV art">
+            <img src="/images/video-christmas-art.jpg" width="1280" height="720" alt="" loading="lazy">
+            <span class="video-play" aria-hidden="true"></span>
+          </a>
+          <figcaption>No app yet? Play an hour of our Christmas gallery from YouTube. It is silent. Playing it loads YouTube (<a href="/privacy#website">details</a>).</figcaption>
+        </figure>
         <section>
         <h2 id="set-it-as-your-christmas-screensaver">Set it as your Christmas screensaver</h2>
         <p>Set Art Frame TV as the TV's screensaver and the Christmas gallery appears
@@ -257,5 +264,11 @@ Nativity and winter paintings are in the public domain. Here is how to set one u
 </footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();
 const nav=document.getElementById('nav');const f=()=>{nav.dataset.stuck=String(scrollY>12)};f();addEventListener('scroll',f,{passive:true});</script>
+<script>document.querySelectorAll('a[data-video]').forEach(a=>a.addEventListener('click',e=>{
+if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();const f=document.createElement('iframe');
+f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.video+'?autoplay=1&rel=0';f.title=a.getAttribute('aria-label');
+f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+f.referrerPolicy='strict-origin-when-cross-origin';a.replaceWith(f);f.focus();
+if(window.gtag)gtag('event','video_play',{video_id:a.dataset.video,page_path:location.pathname})}));</script>
 </body>
 </html>

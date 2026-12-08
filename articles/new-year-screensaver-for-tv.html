@@ -34,7 +34,7 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"Article","headline":"New Year screensaver for TV: a countdown to midnight","description":"A New Year's Eve countdown screensaver for Google TV and Android TV. It counts down to midnight over fireworks, then wishes everyone a Happy New Year.",
  "mainEntityOfPage":"https://getframetv.com/articles/new-year-screensaver-for-tv","image":"https://getframetv.com/images/social-1200x630.png",
- "datePublished":"2026-12-04","dateModified":"2026-12-04",
+ "datePublished":"2026-12-04","dateModified":"2026-12-08",
  "author":{"@type":"Organization","name":"Digital Space Agency UG","url":"https://getframetv.com/"},
  "publisher":{"@type":"Organization","name":"Art Frame TV","url":"https://getframetv.com/",
   "logo":{"@type":"ImageObject","url":"https://getframetv.com/images/icon-192.png"}}},
@@ -79,7 +79,7 @@
 is in sync with their time zone. On Google TV and Android TV you can make the countdown the screensaver instead: it runs
 all evening, counts to your own local midnight and needs nobody to press play.</p>
       <div class="doc-meta">
-        <span><strong style="color:var(--muted)">Updated</strong> <time datetime="2026-12-04">4 December 2026</time></span>
+        <span><strong style="color:var(--muted)">Updated</strong> <time datetime="2026-12-08">8 December 2026</time></span>
         <span><strong style="color:var(--muted)">For</strong> Google TV &amp; Android TV</span>
       </div>
     </div>
@@ -122,6 +122,13 @@ all evening, counts to your own local midnight and needs nobody to press play.</
    </ol>
    <p>The countdown is available throughout December. From 26 to 31 December the app also offers Studio users the switch.</p>
         </section>
+        <figure class="video">
+          <a href="https://youtu.be/j15WzKf52NQ" data-video="j15WzKf52NQ" aria-label="Play video: New Year&#x27;s Eve countdown 2027, 10 minutes">
+            <img src="/images/video-new-year-countdown.jpg" width="1280" height="720" alt="" loading="lazy">
+            <span class="video-play" aria-hidden="true"></span>
+          </a>
+          <figcaption>Our free 10-minute countdown video: press play at exactly 11:50 pm. Playing it loads YouTube (<a href="/privacy#website">details</a>).</figcaption>
+        </figure>
         <section>
         <h2 id="set-it-from-your-phone">Set it from your phone</h2>
         <p>If you are hosting, you do not need to find the remote. Open the app's phone page
@@ -229,5 +236,11 @@ all evening, counts to your own local midnight and needs nobody to press play.</
 </footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();
 const nav=document.getElementById('nav');const f=()=>{nav.dataset.stuck=String(scrollY>12)};f();addEventListener('scroll',f,{passive:true});</script>
+<script>document.querySelectorAll('a[data-video]').forEach(a=>a.addEventListener('click',e=>{
+if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();const f=document.createElement('iframe');
+f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.video+'?autoplay=1&rel=0';f.title=a.getAttribute('aria-label');
+f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+f.referrerPolicy='strict-origin-when-cross-origin';a.replaceWith(f);f.focus();
+if(window.gtag)gtag('event','video_play',{video_id:a.dataset.video,page_path:location.pathname})}));</script>
 </body>
 </html>
