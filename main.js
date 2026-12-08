@@ -51,7 +51,7 @@ const PRESETS = [
    portrait print on it is honest but unrepresentative of how the app is used,
    so the Vermeer, the Friedrich and the square Klimt are left to the app. */
 const ART = [
-  { title: 'The Starry Night',            artist: 'Vincent van Gogh',   year: '1889', ar: 1.258, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg' },
+  { title: 'The Starry Night',            artist: 'Vincent van Gogh',   year: '1889', ar: 1.267, url: 'images/starry-night.jpg' },
   { title: 'The Great Wave off Kanagawa', artist: 'Katsushika Hokusai', year: '1831', ar: 1.488, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg' },
   { title: 'A Sunday on La Grande Jatte', artist: 'Georges Seurat',     year: '1884', ar: 1.516, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg/1280px-A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg' },
   { title: 'Water Lilies',                artist: 'Claude Monet',       year: '1916', ar: 1.065, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Claude_Monet_-_Water_Lilies_-_Google_Art_Project.jpg/1280px-Claude_Monet_-_Water_Lilies_-_Google_Art_Project.jpg' },
