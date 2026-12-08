@@ -1057,7 +1057,7 @@ Here is what is safe, what is reversible, and what to leave alone.""",
  dict(
   slug="christmas-art-for-tv",
   kw="christmas screensaver", vol=5400, kd=4,
-  published="2026-11-22", updated="2026-12-04",
+  published="2026-11-22", updated="2026-12-08",
   title="Free Christmas Screensaver for TV: art, snow and fireplace (2026)",
   desc="A free Christmas screensaver for your TV: 20 festive paintings in a frame, falling snow, fairy lights and a crackling fireplace, on Google TV and Android TV.",
   intro="""A Christmas screensaver turns an idle TV into festive art instead of a black rectangle. You do not need
@@ -1250,7 +1250,7 @@ the settings that matter, and what to check when it misbehaves.""",
  dict(
   slug="fireplace-screensaver-for-tv",
   kw="fireplace screensaver", vol=1600, kd=4,
-  published="2026-12-04", updated="2026-12-04",
+  published="2026-12-04", updated="2026-12-08",
   title="Fireplace screensaver for TV: free on Google TV",
   desc="A free crackling fireplace screensaver for Google TV and Android TV. A looping log fire with optional crackle sound, no YouTube video and no adverts.",
   intro="""A log fire on the TV is the easiest way to make a room feel warm in winter. Most people put an
@@ -1340,7 +1340,7 @@ season, not only December.""",
  dict(
   slug="new-year-screensaver-for-tv",
   kw="new year screensaver", vol=260, kd=0,
-  published="2026-12-04", updated="2026-12-04",
+  published="2026-12-04", updated="2026-12-08",
   title="New Year screensaver for TV: a countdown to midnight",
   desc="A New Year's Eve countdown screensaver for Google TV and Android TV. It counts down to midnight over fireworks, then wishes everyone a Happy New Year.",
   intro="""On New Year's Eve most people find a countdown video on YouTube a few minutes before midnight and hope it
@@ -2111,6 +2111,39 @@ PLAY = ("https://play.google.com/store/apps/details?id=team.dsa.artframetv&amp;r
 def tag(page, campaign):
     return re.sub(r"utm_campaign%3D(?:article|claude)", "utm_campaign%3D" + campaign, page)
 
+# Our own YouTube videos. Only a local thumbnail loads with the page; YouTube is contacted
+# when the visitor presses play. Without JavaScript it is an ordinary link.
+VIDEOS = {
+    "christmas-art-for-tv": ("MKwRyT9ts_E", "christmas-art",
+        "One hour of Christmas TV art",
+        "No app yet? Play an hour of our Christmas gallery from YouTube. It is silent."),
+    "fireplace-screensaver-for-tv": ("jaJ2wkMuOh8", "christmas-fireplace",
+        "One hour Christmas fireplace",
+        "An hour of log fire with its own crackle, to play from YouTube."),
+    "new-year-screensaver-for-tv": ("j15WzKf52NQ", "new-year-countdown",
+        "New Year's Eve countdown 2027, 10 minutes",
+        "Our free 10-minute countdown video: press play at exactly 11:50 pm."),
+}
+
+VIDEO_JS = """<script>document.querySelectorAll('a[data-video]').forEach(a=>a.addEventListener('click',e=>{
+if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();const f=document.createElement('iframe');
+f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.video+'?autoplay=1&rel=0';f.title=a.getAttribute('aria-label');
+f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+f.referrerPolicy='strict-origin-when-cross-origin';a.replaceWith(f);f.focus();
+if(window.gtag)gtag('event','video_play',{video_id:a.dataset.video,page_path:location.pathname})}));</script>
+"""
+
+def video_block(slug):
+    vid, img, title, caption = VIDEOS[slug]
+    label = html.escape("Play video: " + title, quote=True)
+    return f"""        <figure class="video">
+          <a href="https://youtu.be/{vid}" data-video="{vid}" aria-label="{label}">
+            <img src="/images/video-{img}.jpg" width="1280" height="720" alt="" loading="lazy">
+            <span class="video-play" aria-hidden="true"></span>
+          </a>
+          <figcaption>{html.escape(caption)} Playing it loads YouTube (<a href="/privacy#website">details</a>).</figcaption>
+        </figure>"""
+
 os.makedirs(OUT, exist_ok=True)
 
 for a in ARTICLES:
@@ -2119,9 +2152,12 @@ for a in ARTICLES:
         return f' data-route="{sec[2]}"' if len(sec) > 2 else ""
     toc = "\n".join(
         f'          <li{rattr(x)}><a href="#{slug(x[0])}">{x[0]}</a></li>' for x in a["sections"])
-    body = "\n".join(
+    parts = [
         f'        <section{rattr(x)}>\n        <h2 id="{slug(x[0])}">{x[0]}</h2>\n        {x[1].strip()}\n        </section>'
-        for x in a["sections"])
+        for x in a["sections"]]
+    if a["slug"] in VIDEOS:
+        parts.insert(1, video_block(a["slug"]))
+    body = "\n".join(parts)
     if a.get("picker"):
         body = PICKER + "\n" + body
     faq = "\n".join(
@@ -2182,6 +2218,8 @@ for a in ARTICLES:
 </main>
 """
     page += FOOT
+    if a["slug"] in VIDEOS:
+        page = page.replace("</body>", VIDEO_JS + "</body>")
     open(os.path.join(OUT, a["slug"] + ".html"), "w").write(tag(page, a["slug"]))
 
 # ---- hub ----------------------------------------------------------------
