@@ -656,13 +656,14 @@ costs nothing. Here is how they compare, including the one thing none of them ca
  dict(
   slug="google-tv-ambient-mode",
   kw="how to change ambient screensaver google tv", vol=140, kd=6,
-  updated="2026-12-08",
-  title="How to change the ambient screensaver on Google TV",
-  desc="Change the Google TV ambient screensaver: Settings > System > Ambient screensaver > Settings > Source. Pick Google Photos, Art gallery or Custom AI Art.",
-  intro="""To change the ambient screensaver on Google TV, open <strong>Settings → System → Ambient screensaver →
-Settings → Source</strong> and choose <strong>Google Photos</strong>, <strong>Art gallery</strong> or
-<strong>Custom AI Art</strong>. You can do it with the TV remote. The steps are below, with photo albums,
-slideshow speed, older Chromecasts and Android TV.""",
+  updated="2026-12-11",
+  title="Google TV ambient mode settings: change or turn off the screensaver",
+  desc="Google TV ambient settings are under Settings > System > Ambient screensaver. How to change the pictures, clock and speed, or stop the screensaver.",
+  intro="""<strong>Google TV ambient mode settings are under Settings → System → Ambient screensaver.</strong>
+To change the pictures, choose <strong>Settings → Source</strong>, then Google Photos, Art gallery or Custom AI Art.
+Jump to <a href="#change-the-screensaver-in-5-steps">the five steps</a>,
+<a href="#slideshow-speed-clock-and-weather">speed, clock and weather</a> or
+<a href="#turn-off-the-ambient-screensaver">how to turn it off</a>.""",
   sections=[
    ("Change the screensaver in 5 steps", """<ol>
      <li>On the Google TV home screen, open <strong>Settings</strong>.</li>
@@ -736,10 +737,10 @@ slideshow speed, older Chromecasts and Android TV.""",
    screensaver</a>. It is our app: free, with optional one-time purchases.</p>"""),
   ],
   faq=[
+   ("Where are the ambient mode settings on Google TV?",
+    "Open Settings, then System, then Ambient screensaver. Some TVs call it Ambient mode."),
    ("How do I change the ambient screensaver on Google TV?",
     "Open Settings, then System, Ambient screensaver, Settings, Source. Choose Google Photos, Art gallery or Custom AI Art."),
-   ("Where are the screensaver settings on Google TV?",
-    "They are under Settings, System, Ambient screensaver. You can also press the down arrow on the remote while the screensaver is showing."),
    ("Can you turn off the screensaver on Google TV?",
     "Google's help pages list no off switch. Check the Ambient screensaver menu for a timer on your model. Otherwise, turning on Stay awake in Developer options stops the TV going idle, at the cost of power use and possible OLED burn-in."),
    ("How do I stop Google TV going to the screensaver while paused?",
@@ -1057,13 +1058,21 @@ Here is what is safe, what is reversible, and what to leave alone.""",
  dict(
   slug="christmas-art-for-tv",
   kw="christmas screensaver", vol=5400, kd=4,
-  published="2026-11-22", updated="2026-12-08",
+  published="2026-11-22", updated="2026-12-11",
   title="Free Christmas Screensaver for TV: art, snow and fireplace (2026)",
-  desc="A free Christmas screensaver for your TV: 20 festive paintings in a frame, falling snow, fairy lights and a crackling fireplace, on Google TV and Android TV.",
-  intro="""A Christmas screensaver turns an idle TV into festive art instead of a black rectangle. You do not need
-a subscription or a ten-hour YouTube video for it: a free app can do it on Google TV and Android TV, and many classic
-Nativity and winter paintings are in the public domain. Here is how to set one up and how to make it look its best.""",
+  desc="How to get a Christmas screensaver on your TV in two minutes: free festive paintings and a crackling fireplace on Google TV and Android TV.",
+  intro="""To get a free Christmas screensaver on a Google TV or Android TV, install <strong>Art Frame TV</strong>
+from the Play Store on your TV and choose <strong>Christmas Gallery</strong>. You get 20 winter paintings and festive
+scenes in a frame, with no account and no adverts. On another kind of TV, play
+<a href="https://youtu.be/MKwRyT9ts_E">our one-hour Christmas art video</a> from YouTube.""",
   sections=[
+   ("How to get a Christmas screensaver on your TV", """<ol>
+     <li>On your Google TV or Android TV, open the <strong>Play Store</strong> and search for <strong>Art Frame TV</strong>.</li>
+     <li>Install it and open it.</li>
+     <li>Open the settings with your remote and choose <strong>Christmas Gallery</strong>.</li>
+     <li>To have it start by itself when the TV is idle,
+     <a href="/articles/set-up-art-frame-tv">set it as your screensaver</a>. Google TV needs one extra step for this.</li>
+   </ol>"""),
    ("The quickest way: a free Christmas gallery", """<p><a href="/">Art Frame TV</a> is free on Google TV and Android TV and
    includes a Christmas Gallery of 20 winter paintings, snowy landscapes and bauble photographs. Install it, open the
    settings with your remote and choose <strong>Christmas Gallery</strong>. From 1 December to 5 January the app also
@@ -1100,6 +1109,8 @@ Nativity and winter paintings are in the public domain. Here is how to set one u
    on the TV for the season. The free version has 30 bundled images and no time limit.</p>"""),
   ],
   faq=[
+   ("How do I get a Christmas screensaver on my TV?",
+    "On Google TV or Android TV, install Art Frame TV from the Play Store and choose Christmas Gallery. On other TVs, play a Christmas art video from YouTube."),
    ("Is there a free Christmas screensaver for TV?",
     "Yes. Art Frame TV is free on Google TV and Android TV and includes a 20-image Christmas gallery and a fireplace screensaver."),
    ("Is there a Christmas screensaver with falling snow?",
