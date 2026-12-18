@@ -1932,6 +1932,312 @@ screen, which a cheaper TV and an app can do. We make an art app, so weigh that,
           ("Do you have to pay for art on the Frame TV?", "No for your own photos and the included works. The full Samsung Art Store library is a subscription."),
           ("What is a cheaper alternative to the Frame TV?", "Hisense CanvasTV and TCL NXTFRAME are rival art TVs. To keep your current TV, add a bezel and use an art app such as Art Frame TV on Google TV."),
          ]),
+ dict(
+  slug="new-year-countdown-for-pubs-and-bars",
+  kw="new year countdown for pub tv", vol=0, kd=0,
+  published="2026-12-18", updated="2026-12-18",
+  title="New Year countdown for a pub or bar TV",
+  desc="Put a New Year countdown with fireworks on a pub or bar TV. It runs on Google TV or Android TV, counts to midnight in any time zone and needs no one to press play.",
+  intro="""<strong>To run a New Year countdown on a pub or bar TV, you need a Google TV or Android TV and the Art Frame TV app.</strong>
+The countdown is part of the app's one-time Studio Unlock, not the free version. It counts to midnight on the TV's own clock, so it is right in any
+time zone, and it shows over a fireworks film that nobody has to start.""",
+  sections=[
+   ("What you need", """<ul>
+     <li>A TV running <strong>Google TV or Android TV</strong>, or a streaming box such as Chromecast with Google TV or an Nvidia Shield plugged into it.</li>
+     <li><a href="/">Art Frame TV</a> from Google Play. The app is free, with 30 artworks.</li>
+     <li><strong>Studio Unlock</strong>, a one-time purchase of $4.99 in the US (the price varies by country) with no subscription. The New Year countdown is part of it. It is not included in the free version.</li>
+   </ul>
+   <p>A TV with no Google TV or Android TV, such as a Samsung Tizen or LG webOS set, cannot run the app. Plug in a Google TV streaming box instead.</p>"""),
+   ("Set it up before opening time", """<ol>
+     <li>Install Art Frame TV from Google Play on the TV, or <a href="/articles/install-app-on-google-tv-from-phone">send it from your phone</a>.</li>
+     <li>Open the app, press the remote's centre button to open the Studio and buy Studio Unlock.</li>
+     <li>Choose <strong>New Year countdown</strong>.</li>
+   </ol>
+   <p>Gold-and-ivory numbers count the days, hours, minutes and seconds to midnight. In the last minute only the seconds remain, large enough to
+   read from the far end of the bar. At midnight the TV shows <strong>Happy New Year</strong> and the new year for 30 minutes, then goes back to your art.</p>"""),
+   ("Make it run without anyone touching it", """<p>Set Art Frame TV as the TV's screensaver and the countdown appears whenever the screen is idle. Staff do not
+   need to find a remote at 11:55 pm. On most Android TV devices choose <strong>Settings → Device Preferences → Screen saver</strong>. Google TV hides this
+   list, so follow the <a href="/articles/set-up-art-frame-tv">setup guide</a>. You can also switch it from a phone, using the page whose code is
+   shown in the Studio.</p>
+   <p>The screensaver only starts when the TV is idle. If the TV is showing sport or a stream, switch to the home screen at the point you want the
+   countdown on show.</p>"""),
+   ("Why not a YouTube countdown?", """<p>A YouTube countdown is set to one time zone and has to be started at the right moment. Adverts can land at the
+   worst time. A countdown that runs from the TV counts to your own midnight, not New York's or London's. The trade-off: it has no Times Square
+   broadcast and no music. See <a href="/articles/new-year-countdown-screen-options">every way to put a countdown on a screen</a> and
+   <a href="/articles/new-year-screensaver-for-tv">the New Year screensaver in more detail</a>.</p>"""),
+   ("Before the big night", """<ul>
+     <li>Test it a few days ahead. Check that the TV's clock and time zone are right under <strong>Settings → System → Date &amp; time</strong>.</li>
+     <li>Install the app and check the screensaver start delay while the TV is on a stable Wi-Fi connection.</li>
+     <li>The countdown moves slightly every minute and the fireworks are always moving, so nothing sits in one place for long on a TV that stays on all evening.</li>
+     <li>Put the TV where the whole room can see it. See <a href="/articles/fireworks-on-tv-at-midnight">fireworks on a TV at midnight</a> for picture settings.</li>
+   </ul>"""),
+  ],
+  faq=[
+   ("Is the New Year countdown free?",
+    "No. Art Frame TV is free with 30 artworks, but the New Year countdown is part of the one-time Studio Unlock. There is no subscription."),
+   ("Does it work in any time zone?",
+    "Yes. It counts down to midnight on the TV's own clock, so it is correct wherever the pub or bar is."),
+   ("Does the TV need to be a Google TV?",
+    "It needs Google TV or Android TV. A streaming box that runs Google TV, plugged into any TV, works too."),
+   ("Does someone have to press play at midnight?",
+    "No. Once the countdown is chosen and the app is the screensaver, it starts when the TV goes idle and shows Happy New Year at midnight."),
+  ]),
+ dict(
+  slug="new-year-house-party-countdown-tv",
+  kw="new year party countdown tv", vol=0, kd=0,
+  published="2026-12-18", updated="2026-12-18",
+  title="New Year's Eve party countdown on your TV",
+  desc="Run a New Year house-party countdown on your TV: numbers to midnight over fireworks, set from your phone, with no video to find. Needs Google TV or Android TV.",
+  intro="""<strong>For a house party, put the countdown on the TV before guests arrive and leave it running.</strong>
+On a Google TV or Android TV, Art Frame TV counts down to your local midnight over a fireworks film, then wishes everyone a Happy New Year. The countdown is part of
+the one-time Studio Unlock, so it is a small purchase, not a free feature.""",
+  sections=[
+   ("The 5-minute setup", """<ol>
+     <li>Install <a href="/">Art Frame TV</a> from Google Play on the TV. The app is free, with 30 artworks.</li>
+     <li>Buy <strong>Studio Unlock</strong> in the Studio. It is a one-time purchase with no subscription.</li>
+     <li>Choose <strong>New Year countdown</strong>.</li>
+     <li>Optionally make the app the TV's screensaver so the countdown starts by itself. See the <a href="/articles/set-up-art-frame-tv">setup guide</a>.</li>
+   </ol>"""),
+   ("Be the host, not the remote", """<p>Open the app's phone page from the code shown in the Studio and pick the countdown from your phone. The TV switches
+   straight away, so you do not have to look for the remote while guests are arriving. The same page is handy for switching back to art afterwards.</p>"""),
+   ("Plan the evening", """<div class="table-wrap"><table>
+     <thead><tr><th>Time</th><th>On the TV</th></tr></thead>
+     <tbody>
+       <tr><td>Guests arrive</td><td>The countdown, already running, or your <a href="/articles/christmas-art-for-tv">festive art</a></td></tr>
+       <tr><td>11:50 pm</td><td>Turn the music down and check the TV is on the countdown</td></tr>
+       <tr><td>Last minute</td><td>Only the seconds are shown, large, for counting out loud</td></tr>
+       <tr><td>Midnight</td><td>Happy New Year and the new year, shown for 30 minutes</td></tr>
+       <tr><td>After</td><td>Back to your art or <a href="/articles/fireplace-screensaver-for-tv">fireplace</a></td></tr>
+     </tbody>
+   </table></div>"""),
+   ("If your guests are in another time zone", """<p>The countdown follows the TV's clock. If you also want to mark midnight for family
+   elsewhere, see our <a href="/articles/new-year-eve-time-zones-countdown">New Year's Eve time zones guide</a> for when each place reaches midnight.</p>"""),
+   ("Alternatives", """<p>If you do not want to buy anything, a free countdown video on YouTube works, as long as you start it at the right time. Compare
+   <a href="/articles/new-year-countdown-screen-options">the options</a>, or read about the
+   <a href="/articles/new-year-screensaver-for-tv">New Year countdown screensaver</a>.</p>"""),
+  ],
+  faq=[
+   ("Can I put a New Year countdown on my TV?",
+    "Yes, on Google TV or Android TV. Art Frame TV's New Year countdown counts to midnight over fireworks. It is part of the one-time Studio Unlock."),
+   ("Is it free?",
+    "The app is free with 30 artworks, but the countdown needs the one-time Studio Unlock."),
+   ("Can I start it from my phone?",
+    "Yes. Use the app's phone page, opened with the code shown in the Studio, and pick the countdown there."),
+   ("What happens after midnight?",
+    "The TV shows Happy New Year and the new year for 30 minutes, then goes back to your art."),
+  ]),
+ dict(
+  slug="new-year-countdown-screen-options",
+  kw="new year countdown screen for tv", vol=0, kd=0,
+  published="2026-12-18", updated="2026-12-18",
+  title="New Year's Eve countdown on a TV: 5 ways compared",
+  desc="Five ways to show a New Year countdown on a TV: YouTube, a live broadcast, casting, a website and Art Frame TV on Google TV. Cost, time zone and effort compared.",
+  intro="""<strong>The simplest countdown is a YouTube video. The most hands-off is an app that counts to your own midnight.</strong>
+Here are the five realistic ways to put a countdown on a TV, what each costs and where each can go wrong.""",
+  sections=[
+   ("The options at a glance", """<div class="table-wrap"><table>
+     <thead><tr><th>Option</th><th>Cost</th><th>Right time zone?</th><th>Effort</th></tr></thead>
+     <tbody>
+       <tr><td>YouTube countdown video</td><td>Free, may show adverts</td><td>Only if made for your zone</td><td>Find it and press play on time</td></tr>
+       <tr><td>Live TV broadcast</td><td>Free to air in most places</td><td>Usually your country</td><td>Tune in, no choice of look</td></tr>
+       <tr><td>Cast from a phone or laptop</td><td>Free</td><td>Depends on the page</td><td>Phone must stay awake</td></tr>
+       <tr><td>A countdown website in the TV browser</td><td>Free</td><td>Uses the device clock</td><td>Type the address, keep the screen on</td></tr>
+       <tr><td><strong>Art Frame TV</strong> on Google TV or Android TV</td><td>App free; countdown needs Studio Unlock</td><td>Yes, TV clock</td><td>Set once, runs by itself</td></tr>
+     </tbody>
+   </table></div>"""),
+   ("1. A YouTube countdown video", """<p>Free, and fine for a short countdown. The risks are the ones that bite at midnight:
+   it was made for one time zone, you must press play at the right moment, and adverts can interrupt. We publish a free 10-minute countdown video
+   for people without Google TV, and the <a href="/articles/new-year-screensaver-for-tv">New Year screensaver guide</a> has it.</p>"""),
+   ("2. A live broadcast", """<p>Best if you want the real thing: a presenter, the crowd and fireworks from the city. You cannot choose the look and it only
+   suits the zone it is broadcast in.</p>"""),
+   ("3. Casting from a phone or laptop", """<p>Works with a site or video on the screen, but the phone has to stay awake and connected, and notifications can
+   appear on the big screen.</p>"""),
+   ("4. A countdown website", """<p>A web page in the TV's browser uses the device clock, so the time is right. TV browsers can be fiddly, the screen
+   may go idle, and you rely on the page staying up.</p>"""),
+   ("5. An app that counts to your midnight", """<p><a href="/">Art Frame TV</a> counts days, hours, minutes and seconds to midnight on the TV's own clock,
+   over a fireworks film, then shows Happy New Year for 30 minutes. It needs a Google TV or Android TV and the one-time Studio Unlock. It is
+   not free, and it has no live broadcast. Setup is in the guide for
+   <a href="/articles/new-year-countdown-for-pubs-and-bars">pubs and bars</a> and for a
+   <a href="/articles/new-year-house-party-countdown-tv">house party</a>.</p>"""),
+   ("Which should you choose?", """<ul>
+     <li><strong>Want the broadcast:</strong> tune in to it.</li>
+     <li><strong>No Google TV and no budget:</strong> a YouTube video, tested earlier.</li>
+     <li><strong>Hosting, or a venue, and want it hands-off:</strong> a countdown that runs on the TV.</li>
+   </ul>
+   <p>Read <a href="/articles/new-year-eve-time-zones-countdown">the time zones guide</a> before picking any video made for one place.</p>"""),
+  ],
+  faq=[
+   ("What is the easiest way to show a New Year countdown on a TV?",
+    "Play a countdown video on YouTube, as long as you start it at the right moment and it matches your time zone."),
+   ("What is the most hands-off way?",
+    "An app on Google TV or Android TV that counts to the TV's own midnight and runs as the screensaver, such as Art Frame TV with Studio Unlock."),
+   ("Is Art Frame TV's countdown free?",
+    "No. The app is free, with 30 artworks, but the New Year countdown is part of the one-time Studio Unlock."),
+   ("Do I need a smart TV?",
+    "For an app, you need Google TV or Android TV. For a video, any TV that can play YouTube or cast will do."),
+  ]),
+ dict(
+  slug="fireworks-on-tv-at-midnight",
+  kw="fireworks on tv new year", vol=0, kd=0,
+  published="2026-12-18", updated="2026-12-18",
+  title="Fireworks on your TV at midnight: how to set it up",
+  desc="Show fireworks on your TV at New Year's midnight on Google TV or Android TV: a looping fireworks film behind a countdown, what to set on the TV and what is free.",
+  intro="""<strong>For fireworks on the TV at midnight, run the New Year countdown on Google TV or Android TV.</strong>
+Art Frame TV shows a looping fireworks film behind the numbers, then Happy New Year at midnight. The countdown is part of the one-time Studio Unlock; the rest of the app is free.""",
+  sections=[
+   ("What you get", """<p>A looping fireworks film runs behind gold-and-ivory numbers counting to midnight. In the last minute only the seconds remain. At midnight the TV shows
+   <strong>Happy New Year</strong> and the new year for 30 minutes, then returns to your art. Set up is in the
+   <a href="/articles/new-year-screensaver-for-tv">New Year screensaver guide</a>.</p>"""),
+   ("Get the picture right", """<ul>
+     <li>Try a <strong>Cinema or Movie</strong> picture mode if the fireworks look washed out, and a brighter one if the room is bright.</li>
+     <li>Turn off motion smoothing if fast bursts look unnatural.</li>
+     <li>Keep the TV's backlight up for an evening party and lower it afterwards.</li>
+   </ul>
+   <p>Menu names differ between TV makers.</p>"""),
+   ("Make it work without a remote", """<p>Make the app the screensaver (<a href="/articles/set-up-art-frame-tv">how</a>) so the fireworks begin when the TV
+   is idle. You can also pick the countdown from your phone.</p>"""),
+   ("A free option", """<p>If you do not have Studio Unlock, YouTube has plenty of fireworks videos. Pick one and start it early so adverts do not hit at midnight. Our
+   <a href="/articles/new-year-countdown-screen-options">countdown options guide</a> compares the ways to do it.</p>"""),
+   ("For pubs and parties", """<p>The same setup works for a venue, see
+   <a href="/articles/new-year-countdown-for-pubs-and-bars">pubs and bars</a>, or a <a href="/articles/new-year-house-party-countdown-tv">house party</a>.</p>"""),
+  ],
+  faq=[
+   ("How do I show fireworks on my TV at midnight?",
+    "Use a New Year countdown over a fireworks film. On Google TV or Android TV, Art Frame TV's countdown does this and shows Happy New Year at midnight."),
+   ("Is it free?",
+    "The countdown with fireworks is part of the one-time Studio Unlock. The app itself is free with 30 artworks."),
+   ("Does it work in my time zone?",
+    "Yes. It counts down to midnight on the TV's own clock."),
+   ("What happens after midnight?",
+    "It shows Happy New Year for 30 minutes, then goes back to your art."),
+  ]),
+ dict(
+  slug="new-year-eve-time-zones-countdown",
+  kw="new year time zones", vol=0, kd=0,
+  published="2026-12-18", updated="2026-12-18",
+  title="New Year's Eve time zones: when is midnight where?",
+  desc="When midnight arrives in each time zone on New Year's Eve, in London time, and how to get a TV countdown that is right for yours.",
+  intro="""<strong>New Year arrives first in Kiribati's Line Islands and last at Baker Island, 26 hours later.</strong>
+This table gives midnight in major cities as London time (GMT), and then shows how to get a TV countdown that matches your own clock.""",
+  sections=[
+   ("Midnight around the world, in London time", """<div class="table-wrap"><table>
+     <thead><tr><th>Place</th><th>UTC offset</th><th>Midnight is at this London time</th></tr></thead>
+     <tbody>
+       <tr><td>Kiritimati (Kiribati)</td><td>UTC+14</td><td>10:00 on 31 Dec</td></tr>
+       <tr><td>Auckland</td><td>UTC+13</td><td>11:00 on 31 Dec</td></tr>
+       <tr><td>Sydney</td><td>UTC+11</td><td>13:00 on 31 Dec</td></tr>
+       <tr><td>Tokyo</td><td>UTC+9</td><td>15:00 on 31 Dec</td></tr>
+       <tr><td>Delhi</td><td>UTC+5:30</td><td>18:30 on 31 Dec</td></tr>
+       <tr><td>Dubai</td><td>UTC+4</td><td>20:00 on 31 Dec</td></tr>
+       <tr><td>Berlin, Paris</td><td>UTC+1</td><td>23:00 on 31 Dec</td></tr>
+       <tr><td>London</td><td>UTC+0</td><td>00:00 on 1 Jan</td></tr>
+       <tr><td>São Paulo</td><td>UTC-3</td><td>03:00 on 1 Jan</td></tr>
+       <tr><td>New York</td><td>UTC-5</td><td>05:00 on 1 Jan</td></tr>
+       <tr><td>Chicago</td><td>UTC-6</td><td>06:00 on 1 Jan</td></tr>
+       <tr><td>Los Angeles</td><td>UTC-8</td><td>08:00 on 1 Jan</td></tr>
+       <tr><td>Honolulu</td><td>UTC-10</td><td>10:00 on 1 Jan</td></tr>
+       <tr><td>Baker Island</td><td>UTC-12</td><td>12:00 on 1 Jan</td></tr>
+     </tbody>
+   </table></div>
+   <p>These are standard-time offsets, which apply on 31 December. Some places use half-hour or 45-minute offsets, so check your own.</p>"""),
+   ("Why a video can be wrong for you", """<p>A countdown video is made for one time zone. Started at the wrong moment, it ends at someone else's midnight.
+   A countdown that counts to the time on your own TV avoids the problem.</p>"""),
+   ("A countdown that follows your TV's clock", """<p>On Google TV or Android TV, <a href="/">Art Frame TV</a> counts to midnight on the TV's own clock, over fireworks, then shows
+   Happy New Year for 30 minutes. It is part of the one-time Studio Unlock. See the
+   <a href="/articles/new-year-screensaver-for-tv">New Year screensaver guide</a>.</p>
+   <p>Check <strong>Settings → System → Date &amp; time</strong> on the TV: the time zone should be set automatically or to your place.</p>"""),
+   ("If you celebrate with family elsewhere", """<p>Use the table to see when they reach midnight, and plan a call at that moment. Compare
+   <a href="/articles/new-year-countdown-screen-options">the ways to show a countdown</a> or use a
+   <a href="/articles/new-year-house-party-countdown-tv">house party setup</a>.</p>"""),
+  ],
+  faq=[
+   ("Where does New Year arrive first?",
+    "In Kiribati's Line Islands, such as Kiritimati, at UTC+14, which is 10:00 London time on 31 December."),
+   ("Where does New Year arrive last?",
+    "At Baker Island, at UTC-12, which is 12:00 London time on 1 January."),
+   ("Will a TV countdown be right in my time zone?",
+    "Art Frame TV counts down to midnight on the TV's own clock, so it is right wherever the TV is set."),
+   ("Is the countdown free?",
+    "The app is free with 30 artworks. The New Year countdown is part of the one-time Studio Unlock."),
+  ]),
+ dict(
+  slug="samsung-frame-vs-art-frame-tv",
+  kw="samsung frame tv vs art frame tv app", vol=0, kd=0,
+  published="2026-12-18", updated="2026-12-18",
+  title="Samsung Frame TV vs the Art Frame TV app",
+  desc="Samsung's The Frame is the original art TV. Art Frame TV is an app that brings a similar framed-art look to any Google TV or Android TV. What each is and what differs.",
+  intro="""<strong>The Samsung Frame is the original art TV; Art Frame TV is an app that gives a similar framed-art look on a Google TV or Android TV.</strong>
+They are different things at different prices. We are not affiliated with Samsung, and this page says where The Frame is better.""",
+  sections=[
+   ("The short comparison", """<div class="table-wrap"><table>
+     <thead><tr><th></th><th>Samsung The Frame</th><th>Art Frame TV app</th></tr></thead>
+     <tbody>
+       <tr><td>What it is</td><td>A TV with an art mode</td><td>An app for Google TV and Android TV</td></tr>
+       <tr><td>Hardware</td><td>Matte anti-glare panel, slim design, motion sensor</td><td>Uses the TV you own</td></tr>
+       <tr><td>Art</td><td>Samsung Art Store plus your own</td><td>30 artworks free, your photos with Studio Unlock</td></tr>
+       <tr><td>Price</td><td>The cost of a TV</td><td>Free; Studio Unlock is a one-time purchase</td></tr>
+       <tr><td>Subscription</td><td>For the full Art Store</td><td>None</td></tr>
+     </tbody>
+   </table></div>"""),
+   ("Where The Frame is better", """<p>The matte anti-glare screen is the real hardware advantage, most of all opposite a window.
+   The Frame also has the slim mount and a motion sensor. An app cannot add these. See
+   <a href="/articles/is-the-frame-tv-worth-it">whether The Frame is worth it</a>.</p>"""),
+   ("Where an app makes sense", """<p>If you already own a Google TV or Android TV, you can have framed art on the idle screen for little or no cost.
+   Art Frame TV places artworks in a rendered frame and mat, and works as the screensaver. Studio Unlock adds your own photos and extras such as the
+   <a href="/articles/new-year-screensaver-for-tv">New Year countdown</a>.</p>"""),
+   ("Which should you pick?", """<ul>
+     <li><strong>Buying a new TV for a bright room:</strong> The Frame is worth a look.</li>
+     <li><strong>Already own a Google TV or Android TV:</strong> try the app first.</li>
+   </ul>
+   <p>For all the options, see <a href="/articles/samsung-frame-tv-alternative">Samsung Frame TV alternatives</a> and
+   <a href="/articles/samsung-frame-alternative-any-google-tv">a Samsung Frame alternative for any Google TV</a>.</p>"""),
+  ],
+  faq=[
+   ("Is Art Frame TV made by Samsung?",
+    "No. Art Frame TV is an independent app and is not affiliated with Samsung. It runs on Google TV and Android TV."),
+   ("Can the Art Frame TV app replace a Samsung Frame?",
+    "It gives a similar framed-art look on a TV you own. It cannot replace the matte panel or motion sensor."),
+   ("Is the app free?",
+    "Yes, with 30 artworks. Studio Unlock is a one-time purchase that adds your own photos and extras. There is no subscription."),
+   ("Does it run on a Samsung TV?",
+    "Samsung TVs use Tizen, not Google TV or Android TV, so the app does not run on them directly."),
+  ]),
+ dict(
+  slug="samsung-frame-alternative-any-google-tv",
+  kw="samsung frame alternative google tv", vol=0, kd=0,
+  published="2026-12-18", updated="2026-12-18",
+  title="A Samsung Frame alternative for any Google TV or Android TV",
+  desc="Get a Samsung Frame-style art display on any Google TV or Android TV with the free Art Frame TV app: install, set it as the screensaver and choose a frame.",
+  intro="""<strong>The Samsung Frame is the original art TV. If you have a Google TV or Android TV, Art Frame TV is a free alternative that frames art on the idle screen.</strong>
+It is not made by or affiliated with Samsung. Here is how to set it up in a few minutes.""",
+  sections=[
+   ("What you get for free", """<p>Art Frame TV is free, with 30 artworks, no account and no ads. Each is shown in a rendered frame with a passe-partout mat.
+   Studio Unlock, a one-time purchase with no subscription, adds your own photos and extras. See the
+   <a href="/articles/what-is-a-passe-partout">mat guide</a> to understand the look.</p>"""),
+   ("Set it up", """<ol>
+     <li>Install <a href="/">Art Frame TV</a> from Google Play, or <a href="/articles/install-app-on-google-tv-from-phone">send it from your phone</a>.</li>
+     <li>Open it and pick an artwork and frame.</li>
+     <li>Make it the screensaver so it appears when the TV is idle. See the <a href="/articles/set-up-art-frame-tv">setup guide</a>.</li>
+   </ol>"""),
+   ("Make the TV look the part", """<p>Lower the backlight, use a warm picture mode and consider a clip-on bezel. The
+   <a href="/articles/art-mode-without-a-frame-tv">art mode without a Frame TV guide</a> and the
+   <a href="/articles/diy-frame-tv">DIY Frame TV guide</a> go through each step.</p>"""),
+   ("What you give up", """<p>No matte panel and no motion sensor, so reflections stay in a bright room. If that matters, see
+   <a href="/articles/samsung-frame-vs-art-frame-tv">Samsung Frame vs the Art Frame TV app</a> and
+   <a href="/articles/samsung-frame-tv-alternative">the other alternatives</a>.</p>"""),
+   ("Seasonal extras", """<p>The same TV can show a <a href="/articles/fireplace-screensaver-for-tv">fireplace</a> in winter, and
+   Studio Unlock adds the <a href="/articles/new-year-screensaver-for-tv">New Year countdown</a>.</p>"""),
+  ],
+  faq=[
+   ("What is a good Samsung Frame alternative for Google TV?",
+    "Art Frame TV frames artworks and photos on the idle screen of any Google TV or Android TV. It is free with 30 artworks."),
+   ("Is it affiliated with Samsung?",
+    "No. Art Frame TV is independent and not affiliated with Samsung or Google."),
+   ("Do I need to buy a new TV?",
+    "No. It runs on a Google TV or Android TV you already own."),
+   ("What does Studio Unlock add?",
+    "A one-time purchase with no subscription that adds your own photos and extras such as the New Year countdown."),
+  ]),
 ]
 
 HEAD = """<!doctype html>
@@ -2087,7 +2393,10 @@ def slug(text):
 
 # Pages that show the festive picture instead of the everyday one.
 FESTIVE = {"christmas-art-for-tv", "christmas-frame-tv-art", "winter-screensaver-for-tv",
-           "new-year-screensaver-for-tv"}
+           "new-year-screensaver-for-tv",
+           "new-year-countdown-for-pubs-and-bars", "new-year-house-party-countdown-tv",
+           "new-year-countdown-screen-options", "fireworks-on-tv-at-midnight",
+           "new-year-eve-time-zones-countdown"}
 
 def install_card(slug):
     """Picture of the app and a Play button, right under the intro."""
@@ -2095,7 +2404,7 @@ def install_card(slug):
         img = "tv-christmas-frame-960.jpg"
         alt = "Bruegel's Hunters in the Snow on a TV in a green frame with falling snow"
         note = "Free with a Christmas gallery. The festive frame and snow shown need Studio Unlock."
-        if slug == "new-year-screensaver-for-tv":
+        if slug.startswith(("new-year", "fireworks")):
             note = "Free app. The New Year countdown needs the one-time Studio Unlock."
     else:
         img = "tv-framed-art-960.jpg"
