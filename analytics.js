@@ -28,8 +28,10 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     gtag("consent", "default", {
-      ad_storage: "denied",
-      ad_user_data: "denied",
+      // Accepted visitors only (this runs after Accept): ad_storage and ad_user_data let Google
+      // Ads measure whether a Google ad click led to a Play click. Personalised ads stay off.
+      ad_storage: "granted",
+      ad_user_data: "granted",
       ad_personalization: "denied",
       analytics_storage: "granted"
     });
@@ -64,10 +66,10 @@
     b.id = "consent-banner";
     b.className = "consent";
     b.setAttribute("role", "region");
-    b.setAttribute("aria-label", "Analytics consent");
+    b.setAttribute("aria-label", "Analytics and ad measurement consent");
     b.innerHTML =
-      '<p>May we count visits with Google Analytics? It shows us which guides help. ' +
-      'No ads, no cross-site tracking. <a href="/privacy#website">Details</a></p>' +
+      '<p>May we count visits with Google Analytics, and tell Google Ads if a click on our ad led to Google Play? ' +
+      'No personalised ads, no cross-site profiles. <a href="/privacy#website">Details</a></p>' +
       '<div class="consent-actions">' +
       '<button type="button" class="btn btn-ghost btn-sm" data-consent="denied">No thanks</button>' +
       '<button type="button" class="btn btn-primary btn-sm" data-consent="granted">Accept</button>' +
@@ -78,7 +80,7 @@
       saveChoice(v);
       removeBanner();
       if (v !== "granted") return;
-      if (loaded) window.gtag("consent", "update", { analytics_storage: "granted" });
+      if (loaded) window.gtag("consent", "update", { analytics_storage: "granted", ad_storage: "granted", ad_user_data: "granted" });
       else loadGa();
     });
     document.body.appendChild(b);
@@ -89,7 +91,7 @@
     try { localStorage.removeItem(CONSENT_KEY); } catch (e) { /* ignore */ }
     if (loaded) {
       // gtag cannot be unloaded from a running page; stop storage now, reload finishes the job.
-      window.gtag("consent", "update", { analytics_storage: "denied" });
+      window.gtag("consent", "update", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied" });
     }
     showBanner();
   };
