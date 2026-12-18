@@ -1576,7 +1576,7 @@ slideshow. We make Art Frame TV, one of the apps below, so read this as the make
    </ul>"""),
    ("Art Frame TV", """<p><a href="/">Art Frame TV</a> mounts public-domain masterworks and your own photos in a
    passe-partout mat and frame. Free with 30 artworks and a screensaver, no account and no ads. Studio Unlock is a one-time
-   $4.99 purchase that adds Google Photos and more mats and frames. It has no subscription. Its catalogue is much smaller
+   $5.49 purchase that adds Google Photos and more mats and frames. It has no subscription. Its catalogue is much smaller
    than the streaming services below.</p>"""),
    ("Gallery Mode", """<p>Gallery Mode: Turn TV Into Art describes itself as an art gallery and photo frame for Android TV,
    with 4K artwork, Google Photos albums, collage and clock layouts, background music, and local and USB files. Google Play
@@ -1945,7 +1945,7 @@ time zone, and it shows over a fireworks film that nobody has to start.""",
    ("What you need", """<ul>
      <li>A TV running <strong>Google TV or Android TV</strong>, or a streaming box such as Chromecast with Google TV or an Nvidia Shield plugged into it.</li>
      <li><a href="/">Art Frame TV</a> from Google Play. The app is free, with 30 artworks.</li>
-     <li><strong>Studio Unlock</strong>, a one-time purchase of $4.99 in the US (the price varies by country) with no subscription. The New Year countdown is part of it. It is not included in the free version.</li>
+     <li><strong>Studio Unlock</strong>, a one-time purchase of $5.49 in the US (the price varies by country) with no subscription. The New Year countdown is part of it. It is not included in the free version.</li>
    </ul>
    <p>A TV with no Google TV or Android TV, such as a Samsung Tizen or LG webOS set, cannot run the app. Plug in a Google TV streaming box instead.</p>"""),
    ("Set it up before opening time", """<ol>
