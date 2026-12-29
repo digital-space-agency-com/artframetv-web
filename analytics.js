@@ -14,6 +14,36 @@
 
   if (HOSTS.indexOf(location.hostname) === -1) return;
 
+  // Visitors from an ad carry the campaign into the Play referrer, so Play Console can tell their
+  // installs from other website installs. Only rewrites links: nothing is stored or sent, so it
+  // does not wait for consent. The page slug moves from utm_campaign to utm_content.
+  function tagAdVisit() {
+    var page = new URLSearchParams(location.search);
+    if (page.get("utm_medium") !== "cpc") return;
+    Array.prototype.forEach.call(document.querySelectorAll("a[href]"), function (a) {
+      if (a.getAttribute("href").charAt(0) === "#") return;
+      var url = new URL(a.href);
+      if (url.hostname === "play.google.com" && url.searchParams.get("id") === "team.dsa.artframetv") {
+        var ref = new URLSearchParams(url.searchParams.get("referrer") || "");
+        ref.set("utm_content", ref.get("utm_campaign") || "");
+        ref.set("utm_source", "google");
+        ref.set("utm_medium", "cpc");
+        ref.set("utm_campaign", page.get("utm_campaign") || "ads");
+        url.searchParams.set("referrer", ref.toString());
+      } else if (url.origin === location.origin) {
+        // Keep the campaign when the visitor moves on, e.g. to "Send it to your TV".
+        ["utm_source", "utm_medium", "utm_campaign"].forEach(function (k) {
+          if (page.get(k)) url.searchParams.set(k, page.get(k));
+        });
+      } else {
+        return;
+      }
+      a.href = url.href;
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", tagAdVisit);
+  else tagAdVisit();
+
   function readChoice() {
     try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; }
   }
