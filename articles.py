@@ -292,12 +292,10 @@ adb connect 127.0.0.1:55002</code></pre>
  dict(
   slug="google-photos-on-tv",
   kw="google tv screensaver photos", vol=90, kd=27,
-  updated="2026-12-08",
-  title="Google Photos as a Google TV screensaver",
-  desc="Set Google Photos as your Google TV or Android TV screensaver, choose a specific album, and fix the common problem of photos not showing.",
-  intro="""Google TV can idle on your own photos instead of stock landscapes. The setup takes
-a minute; the part that trips people up is album selection and the handful of reasons photos
-silently fail to appear.""",
+  updated="2026-12-31",
+  title="Google Photos screensaver on Google TV: set up and fix",
+  desc="Put your own Google Photos on your TV: Settings > System > Ambient screensaver > Source. Pick albums, and fix photos that do not show up.",
+  intro="""<strong>To show your Google Photos on a Google TV, go to Settings → System → Ambient screensaver → Settings → Source and choose Google Photos.</strong> Then pick the albums you want. If your photos do not appear, the fixes are below.""",
   sections=[
    ("Setting it up", """<p>On the Google TV home screen go to <strong>Settings → System →
    Ambient screensaver → Settings → Source</strong>. Choose <strong>Google Photos</strong> and confirm it is you, with the
@@ -656,9 +654,9 @@ costs nothing. Here is how they compare, including the one thing none of them ca
  dict(
   slug="google-tv-ambient-mode",
   kw="how to change ambient screensaver google tv", vol=140, kd=6,
-  updated="2026-12-11",
-  title="Google TV ambient mode settings: change or turn off the screensaver",
-  desc="Google TV ambient settings are under Settings > System > Ambient screensaver. How to change the pictures, clock and speed, or stop the screensaver.",
+  updated="2026-12-31",
+  title="Google TV ambient mode: change the screensaver or turn it off",
+  desc="Find ambient mode on Google TV: Settings > System > Ambient screensaver. Change the pictures, clock and timing, or turn the screensaver off.",
   intro="""<strong>Google TV ambient mode settings are under Settings → System → Ambient screensaver.</strong>
 To change the pictures, choose <strong>Settings → Source</strong>, then Google Photos, Art gallery or Custom AI Art.
 Jump to <a href="#change-the-screensaver-in-5-steps">the five steps</a>,
@@ -1436,9 +1434,9 @@ family album that plays on the TV when it is idle, and that you can add to from 
  dict(
   slug="google-tv-screensaver-not-working",
   kw="google tv screensaver not showing google photos", vol=30, kd=5,
-  published="2026-11-22", updated="2026-12-08",
-  title="Google TV screensaver not working: fixes (2026)",
-  desc="Fix a Google TV or Android TV screensaver that will not start, ignores Google Photos, or reverts to the default. Where the setting lives and what usually breaks it.",
+  published="2026-11-22", updated="2026-12-31",
+  title="Google TV screensaver not working? 4 fixes to try (2026)",
+  desc="Screensaver never starts, shows the wrong pictures or keeps reverting? Check these Google TV and Android TV settings, one by one.",
   intro="""A screensaver that never starts, or shows the wrong pictures, is usually one of four things: the setting is
 in a different menu than you expect, the source is not selected, the idle timer is off, or the account has no photos
 to show. Work through them in this order.""",
